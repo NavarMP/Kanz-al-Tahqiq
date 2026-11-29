@@ -62,7 +62,7 @@ Kanz-al-Tahqiq/
 - **Drafting a Fest Speech:** Write in `speech/<Language>/`, incorporating vocal modulation cues and verified Quran/Hadith citations (Section 6).
 - **Preparing a Debate Script:** Write in `debate/malayalam/` using the 6-stage Munāḍharah master structure.
 - **Verifying Verses / Poetic Meters:** Use the CLI tool `.agents/skills/kanz-al-tahqiq/scripts/check_verse_meter.py`.
-- **Transliteration & Orthography Standard:** Consult `TRANSLITERATION_MASTER_SHEET.md` (also synced in `.agents/skills/kanz-al-tahqiq/`) for the comprehensive 40+ element matrix, universal `al-` non-assimilation rule, and Unicode NFC norms.
+- **Transliteration & Orthography Standard:** Consult `TRANSLITERATION_MASTER_SHEET.md` (also synced in `.agents/skills/kanz-al-tahqiq/`) for the comprehensive 40+ element matrix, universal `al-` non-assimilation rule, NFC for Latin transliteration, and Arabic-safe mark handling.
 - **Generating New Documents / Ingesting Files:** Consult `PROMPT_MASTER_SHEET.md` (also synced in `.agents/skills/kanz-al-tahqiq/`) for 15 specialized prompt templates covering PDFs, articles, speeches, DOCX creation, and classical Mutūn.
 
 ---
@@ -87,7 +87,7 @@ For inline Arabic phrases within Malayalam or English prose, wrap the text in an
 ### 2.2. Tashkīl (Vocalization) Preservation
 - **Classical Mutūn:** All core texts (*Matn*), poetic shawahid, and hadith texts must have full vocalization (*Tashkīl al-Tāmm*). Never remove existing harakat when editing.
 - **Rhyme & Meter Endings:** Ensure the rhyme letter (*Rawiyy*) in poetry explicitly indicates its vowel (e.g., dammah, fathah, kasrah, sukun) to avoid metrical ambiguity.
-- **Normalization:** Where OCR (e.g., from `ara.traineddata`) produces erroneous glyph splits (such as detached shaddah or isolated fathatan), normalize using standard NFC Unicode.
+- **Normalization:** Do not apply NFC to an entire Arabic passage: canonical reordering can move vowel marks after shaddah and alter the chosen Arabic mark order. Normalize Latin transliteration to NFC. Repair Arabic combining sequences locally against the source, preserving valid shaddah-before-vowel order.
 
 ---
 
@@ -140,7 +140,7 @@ The repository maintains standard 5-column lexicons bridging Arabic, translitera
      - **Definite Article:** Always non-assimilated `al-` before both solar and lunar letters (`al-shams`, `al-raḥmān`, `al-kitāb`).
      - **Tāʾ Marbūṭah:** Pausal `-ah` (*madrasah*, *risālah*) and construct `-at` (*Madīnat al-Munawwarah*, *Risālat al-Tawḥīd*).
      - **Hamzah & ʿAyn:** Strict glyph differentiation: `ʾ` (`U+02BE`) for Hamzah (omitted initially) and `ʿ` (`U+02BF`) for ʿAyn. Never use straight apostrophes `'` or backticks `` ` ``.
-     - **Unicode Normalization:** Always encode in precomposed **Unicode NFC Form** (`ā`, `ī`, `ū`, `ḥ`, `ṣ`, `ḍ`, `ṭ`, `ẓ`).
+     - **Unicode Normalization:** Encode Latin transliteration with precomposed **Unicode NFC** characters (`ā`, `ī`, `ū`, `ḥ`, `ṣ`, `ḍ`, `ṭ`, `ẓ`). Do not normalize Arabic text as a whole; preserve its valid combining-mark order.
 
 ---
 
@@ -241,7 +241,7 @@ python3 scripts/lint_transliteration.py --fix path/to/document.md
 Before finalizing any edit, addition, or refactoring in this repository, run through this checklist:
 - [ ] **Arabic Vocalization:** 100% complete tashkīl on all classical Matn, Hadith, and poetry.
 - [ ] **Directionality:** All Arabic blocks wrapped in `<div dir="rtl" lang="ar">` containers.
-- [ ] **Transliteration Compliance:** Run `python3 scripts/lint_transliteration.py <file>` (verify Unicode NFC, non-assimilated `al-`, pausal `-ah`, and strict `ʾ`/`ʿ`).
+- [ ] **Transliteration Compliance:** Run `python3 scripts/lint_transliteration.py <file>` (verify Latin transliteration NFC, non-assimilated `al-`, pausal `-ah`, and strict `ʾ`/`ʿ`; never apply whole-file NFC to Arabic).
 - [ ] **Citation Verification:** Run `python3 .agents/skills/kanz-al-tahqiq/scripts/validate_citations.py` to ensure all Quran, Sunnah, and Shamela links are active and canonical.
 - [ ] **RTL Linting:** Run `python3 .agents/skills/kanz-al-tahqiq/scripts/validate_markdown_rtl.py` to ensure clean tag balance and valid tables.
 

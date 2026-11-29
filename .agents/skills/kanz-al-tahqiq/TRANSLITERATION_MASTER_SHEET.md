@@ -7,7 +7,7 @@
 <div align="center">
 
 ![Standard: ALA-LC Compatible](https://img.shields.io/badge/Standard-ALA--LC%20%2F%20Universal-0D7682?style=flat-square)
-![Unicode: 15.0 NFC](https://img.shields.io/badge/Unicode-15.0%20NFC%20Pristine-brightgreen?style=flat-square)
+![Unicode: Latin NFC, Arabic mark-order safe](https://img.shields.io/badge/Unicode-Latin%20NFC%20%2F%20Arabic%20mark--safe-brightgreen?style=flat-square)
 ![Orthography: Tashkīl--Aware](https://img.shields.io/badge/Orthography-Tashkīl--Aware-blueviolet?style=flat-square)
 ![Licence: Open Scholarly](https://img.shields.io/badge/License-CC%20BY--SA%204.0-orange?style=flat-square)
 ![Repository: Kanz al-Tahqiq](https://img.shields.io/badge/Repository-Kanz%20al--Taḥqīq-darkgreen?style=flat-square)
@@ -35,7 +35,7 @@ Punctuation & Quotes:       ﴿  ﴾   «  »   —   ·
 > **Strict Homoglyph Prevention Rule:**
 > - **Hamzah (ء):** Use strictly `ʾ` (`U+02BE` Modifier Letter Right Half Ring). Never use `'` (ASCII apostrophe) or `’` (typographic right single quote).
 > - **ʿAyn (ع):** Use strictly `ʿ` (`U+02BF` Modifier Letter Left Half Ring). Never use `` ` `` (backtick) or `‘` (typographic left single quote).
-> - **Unicode Normalization:** Always use **Unicode NFC (Normalization Form C)** precomposed characters (e.g. `ā` `U+0101`, `ḥ` `U+1E25`), never combining diacritic pairs (e.g. `a` + `U+0304`).
+> - **Unicode Normalization:** Use precomposed **Unicode NFC** for Latin transliteration (e.g. `ā` `U+0101`, `ḥ` `U+1E25`). Do not apply NFC to a whole Arabic passage: canonical reordering can move vowel marks after shaddah. Preserve valid Arabic mark order and repair decomposed hamzah or maddah sequences locally against the source.
 
 ---
 
@@ -608,7 +608,7 @@ Wa-ālihi al-mustakmilīna al-sharafā
 
 ### 6.1. Unicode Normalization & Homoglyph Defense
 
-To maintain strict programmatic integrity, all documents in the repository must be normalized to **Unicode NFC Form** before committing.
+Use **Unicode NFC** for Latin transliteration. Do not normalize whole documents that contain Arabic: NFC may reorder Arabic combining marks, including the shaddah and its vowel. Preserve the source-backed Arabic mark order; normalize Arabic hamzah or maddah decompositions only as local grapheme repairs.
 
 #### The 5 Critical Homoglyph Traps:
 
@@ -653,7 +653,7 @@ python3 scripts/lint_transliteration.py --all
 ```
 
 The script verifies:
-1. Normalization to Unicode NFC.
+1. Latin transliteration is normalized to Unicode NFC without rewriting Arabic combining-mark order.
 2. Absence of straight quotes in place of `ʾ` (Hamzah) or `ʿ` (ʿAyn).
 3. Universal usage of lowercase `al-` (with sentence-start capitalization check).
 4. Replacement of colloquial slang spellings (*inshallah* $\rightarrow$ *in shāʾ Allāh*).
@@ -726,7 +726,7 @@ Use this rubric to score documents before finalizing pull requests or publishing
 | **1. ALA-LC Non-Assimilation Parity** | 15 | 15 | All solar articles strictly written as `al-` (e.g. `al-shams`, `al-raḥmān`). No irregular assimilation. |
 | **2. Hamzah & ʿAyn Precision** | 15 | 15 | `ʾ` (`U+02BE`) used for glottal stops; `ʿ` (`U+02BF`) used for pharyngeals. Zero straight quotes. |
 | **3. Tāʾ Marbūṭah Compliance** | 10 | 10 | Pausal `-ah` and construct `-at` applied with 100% syntactic consistency. |
-| **4. Unicode NFC Normalization** | 10 | 10 | File contains 0 combining decomposed diacritic sequences; all glyphs are precomposed NFC. |
+| **4. Unicode Normalization** | 10 | 10 | Latin transliteration uses precomposed NFC. Arabic text preserves source-backed combining-mark order; whole-file NFC is not applied. |
 | **5. Casing & Inseparable Particles** | 10 | 10 | Lowercase `al-` mid-sentence; Capital `Al-` sentence-initial; particles (`wa-`, `bi-`) properly hyphenated. |
 | **6. Full Tashkīl on Arabic Text** | 15 | 14 | All accompanying Arabic text (Matn, terms, Ayahs) vocalized with 100% complete tashkīl. |
 | **7. Bidirectional Wrapping (`dir="rtl"`)**| 10 | 10 | All Arabic blocks enclosed in `<div dir="rtl" lang="ar">` containers with zero directional bleed. |

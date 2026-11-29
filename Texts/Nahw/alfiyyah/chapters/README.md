@@ -53,7 +53,7 @@
 | 29 | [حُرُوفُ الْجَرِّ](29-huruf-al-jarr.md) | Prepositions (Huruf al-Jarr) | 21 | 364–384 | المجرورات والإضافة |
 | 30 | [الإضافة](30-al-idhafah.md) | The Genitive Annexation (Idhafah) | 35 | 385–419 | المجرورات والإضافة |
 | 31 | [المُضافُ إلى ياءِ المُتَكَلِّم](31-al-mudhaf-ila-ya-al-mutakallim.md) | Annexation to the First-Person Pronoun | 4 | 420–423 | المجرورات والإضافة |
-| 32 | [إعمال المصدر](32-imal-al-masdar.md) | Government of the Verbal Noun (Masdar) | 4 | 424–427 | إعمال المشتقات والأساليب الخاصة |
+| 32 | [إِعْمَالُ الْمَصْدَرِ](32-imal-al-masdar.md) | Government of the Verbal Noun (Masdar) | 4 | 424–427 | إِعْمَالُ الْمُشْتَقَّاتِ وَالْأَسَالِيبِ الْخَاصَّةِ |
 | 33 | [إعمال اسم الفاعل](33-imal-ism-al-fail.md) | Government of the Active Participle | 12 | 428–439 | إعمال المشتقات والأساليب الخاصة |
 | 34 | [أَبْنِيَةُ الْمَصَادِرِ](34-abniyat-al-masadir.md) | Morphological Forms of Verbal Nouns | 17 | 440–456 | إعمال المشتقات والأساليب الخاصة |
 | 35 | [أَبْنِيَةُ أَسْمَاءِ الْفَاعِلِينَ وَالْمَفْعُولِينَ وَالصِّفَاتِ الْمُشَبَّهَةِ بِهَا](35-abniyat-asma-al-failin-wa-al-mafulin.md) | Forms of Participles and Verbal Adjectives | 10 | 457–466 | إعمال المشتقات والأساليب الخاصة |
@@ -88,22 +88,22 @@
 | 64 | [الحِكَايَة](64-al-hikayah.md) | Quotation and Mimetic Echo (Al-Hikayah) | 8 | 750–757 | علم التصريف وأحكام البنية وأواخر الكلم |
 | 65 | [التأنيث](65-al-tanith.md) | The Feminine Gender (Al-Ta'nith) | 13 | 758–770 | علم التصريف وأحكام البنية وأواخر الكلم |
 | 66 | [المقصور والممدود](66-al-maqsur-wa-al-mamdud.md) | The Shortened and Prolonged Nouns | 7 | 771–777 | علم التصريف وأحكام البنية وأواخر الكلم |
-| 67 | [كيفية تثنية المقصور والممدود وجمعهما تصحيحًا](67-tathniyat-al-maqsur-wa-al-mamdud.md) | Dual and Plural Formation of Maqsur & Mamdud | 13 | 778–790 | علم التصريف وأحكام البنية وأواخر الكلم |
+| 67 | [كَيْفِيَّةُ تَثْنِيَةِ الْمَقْصُورِ وَالْمَمْدُودِ وَجَمْعِهِمَا تَصْحِيحًا](67-tathniyat-al-maqsur-wa-al-mamdud.md) | Dualization and sound pluralization of shortened and extended nouns | 13 | 778–790 | عِلْمُ التَّصْرِيفِ وَأَحْكَامُ الْبِنْيَةِ وَأَوَاخِرُ الْكَلِمِ |
 | 68 | [جَمْعُ التَّكْسِيرِ](68-jam-al-taksir.md) | Broken Plurals (Jam' al-Taksir) | 42 | 791–832 | علم التصريف وأحكام البنية وأواخر الكلم |
 | 69 | [التَّصْغِير](69-al-tasghir.md) | The Diminutive (Al-Tasghir) | 22 | 833–854 | علم التصريف وأحكام البنية وأواخر الكلم |
 | 70 | [النَّسَبُ](70-al-nasab.md) | Relational Adjectives (Al-Nasab) | 26 | 855–880 | علم التصريف وأحكام البنية وأواخر الكلم |
 | 71 | [الوَقْفُ](71-al-waqf.md) | Pausing Rules (Al-Waqf) | 19 | 881–899 | علم التصريف وأحكام البنية وأواخر الكلم |
 | 72 | [الإمالة](72-al-imalah.md) | Vowel Inclination (Al-Imalah) | 15 | 900–914 | علم التصريف وأحكام البنية وأواخر الكلم |
-| 73 | [التَّصْرِيفُ](73-al-tasrif.md) | Morphology and Root Extraction (Al-Tasrif) | 23 | 915–937 | علم التصريف وأحكام البنية وأواخر الكلم |
-| 74 | [فَصْلٌ فِي زِيَادَةِ هَمْزَةِ الْوَصْلِ](74-ziyadat-hamzat-al-wasl.md) | Augmentation of the Connecting Hamzah | 5 | 938–942 | علم التصريف وأحكام البنية وأواخر الكلم |
+| 73 | [التَّصْرِيفُ](73-al-tasrif.md) | Morphology and Root Extraction (Al-Tasrif) | 23 | 915–937 | عِلْمُ التَّصْرِيفِ وَأَحْكَامُ الْبِنْيَةِ وَأَوَاخِرُ الْكَلِمِ |
+| 74 | [فَصْلٌ فِي زِيَادَةِ هَمْزَةِ الْوَصْلِ](74-ziyadat-hamzat-al-wasl.md) | Augmentation of the Connecting Hamzah | 5 | 938–942 | عِلْمُ التَّصْرِيفِ وَأَحْكَامُ الْبِنْيَةِ وَأَوَاخِرُ الْكَلِمِ |
 | 75 | [الإبدال](75-al-ibdal.md) | Phonological Substitution (Al-Ibdal) | 21 | 943–963 | علم التصريف وأحكام البنية وأواخر الكلم |
-| 76 | [فصل](76-ibdal-al-waw-wa-al-ya-alifan.md) | Substitution of Waw and Ya into Alif | 2 | 964–965 | علم التصريف وأحكام البنية وأواخر الكلم |
+| 76 | [فَصْلُ لَامِ «فَعْلَى» اسْمًا وَوَصْفًا](76-ibdal-al-waw-wa-al-ya-alifan.md) | Final weak letter in nominal and adjectival faʿlā | 2 | 964–965 | عِلْمُ التَّصْرِيفِ وَأَحْكَامُ الْبِنْيَةِ وَأَوَاخِرُ الْكَلِمِ |
 | 77 | [فَصْلٌ](77-ibdal-fa-al-iftial-taan.md) | Substitution of Fa al-Ifti'al into Ta' | 10 | 966–975 | علم التصريف وأحكام البنية وأواخر الكلم |
 | 78 | [فَصْلٌ](78-naql-harakat-al-mutall.md) | Vowel Transfer in Weak Roots (I'lal bi-l-Naql) | 10 | 976–985 | علم التصريف وأحكام البنية وأواخر الكلم |
-| 79 | [فصل](79-ilal-fa-al-mithal.md) | Assimilation in Assimilated Verbs (Mithal) | 2 | 986–987 | علم التصريف وأحكام البنية وأواخر الكلم |
+| 79 | [فَصْلٌ](79-ilal-fa-al-mithal.md) | Assimilation in Assimilated Verbs (Mithal) | 2 | 986–987 | عِلْمُ التَّصْرِيفِ وَأَحْكَامُ الْبِنْيَةِ وَأَوَاخِرُ الْكَلِمِ |
 | 80 | [فَصْلٌ](80-al-hadhf-wa-al-sukun.md) | Ellipsis of Weak Radicals (Al-Hadhf) | 3 | 988–990 | علم التصريف وأحكام البنية وأواخر الكلم |
 | 81 | [الإِدْغَامُ](81-al-idgham.md) | Gemination and Assimilation (Al-Idgham) | 8 | 991–998 | علم التصريف وأحكام البنية وأواخر الكلم |
-| 82 | [خَاتِمَةٌ](82-al-khatimah.md) | Epilogue of the Alfiyyah | 4 | 999–1002 | علم التصريف وأحكام البنية وأواخر الكلم |
+| 82 | [خَاتِمَةٌ](82-al-khatimah.md) | Epilogue of the Alfiyyah | 4 | 999–1002 | عِلْمُ التَّصْرِيفِ وَأَحْكَامُ الْبِنْيَةِ وَأَوَاخِرُ الْكَلِمِ |
 
 ---
 

@@ -4,7 +4,7 @@ lint_transliteration.py - Academic Arabic Transliteration Linter & Normalizer
 Part of the Kanz al-Taḥqīq Digital Humanities Skill (.agents/skills/kanz-al-tahqiq/)
 
 Enforces the Kanz al-Taḥqīq Arabic-English Transliteration Master Standard:
-1. Normalizes Unicode to Form C (NFC) - eliminates Latin decomposed combining marks.
+1. Normalizes Latin transliteration to Form C (NFC) without reordering Arabic marks.
 2. Flags ASCII straight quotes (') and backticks (`) used for Hamzah (ʾ U+02BE) or ʿAyn (ʿ U+02BF).
 3. Flags colloquial contractions in running text (e.g. inshallah, mashallah, alhamdulillah, saw, pbuh).
 4. Verifies universal definite article hyphenation (al-noun) and flags unhyphenated 'al noun'.
@@ -53,14 +53,51 @@ TARGET_EXTENSIONS = {".md", ".txt"}
 TARGET_DIRS = ["Texts", "Fest", "debate", "speech", "Conversation", "Articles", "Poem", "Song"]
 
 
-def is_latin_combining(ch):
-    """Check if character is a combining diacritic outside Arabic and Malayalam blocks."""
-    code = ord(ch)
-    # Arabic blocks: 0x0600-0x06FF, 0x0750-0x077F, 0x08A0-0x08FF
-    # Malayalam block: 0x0D00-0x0D7F
-    if (0x0600 <= code <= 0x06FF) or (0x0750 <= code <= 0x077F) or (0x08A0 <= code <= 0x08FF) or (0x0D00 <= code <= 0x0D7F):
-        return False
-    return unicodedata.combining(ch) > 0
+def is_latin_letter(ch):
+    """Return whether a character is a Latin-script letter."""
+    return unicodedata.category(ch).startswith("L") and unicodedata.name(ch, "").startswith("LATIN ")
+
+
+def normalize_latin_nfc(text):
+    """Normalize Latin letters and their combining marks, preserving Arabic text."""
+    normalized = []
+    changed_sequences = 0
+    index = 0
+
+    while index < len(text):
+        if not is_latin_letter(text[index]):
+            normalized.append(text[index])
+            index += 1
+            continue
+
+        end = index + 1
+        while end < len(text) and unicodedata.combining(text[end]):
+            end += 1
+
+        sequence = text[index:end]
+        nfc_sequence = unicodedata.normalize("NFC", sequence)
+        if nfc_sequence != sequence:
+            changed_sequences += 1
+        normalized.append(nfc_sequence)
+        index = end
+
+    return "".join(normalized), changed_sequences
+
+
+def normalize_arabic_hamza_madda(text):
+    """Compose only Arabic base-letter + hamzah/maddah pairs; preserve mark order."""
+    normalized = text
+    changed_sequences = 0
+    for base in "اويى":
+        for mark in "\u0653\u0654\u0655":
+            sequence = base + mark
+            composed = unicodedata.normalize("NFC", sequence)
+            if len(composed) == 1 and composed != sequence:
+                count = normalized.count(sequence)
+                if count:
+                    normalized = normalized.replace(sequence, composed)
+                    changed_sequences += count
+    return normalized, changed_sequences
 
 
 def is_doc_or_rule_context(line):
@@ -79,15 +116,22 @@ def check_and_lint_content(content, filepath="", fix=False):
     fixed_content = content
     changes_made = False
 
-    # 1. Unicode NFC Normalization check
-    nfc_content = unicodedata.normalize('NFC', content)
-    latin_combining_count = sum(1 for ch in content if is_latin_combining(ch))
-
-    if content != nfc_content:
-        if latin_combining_count > 0:
-            errors.append(f"Unicode NFD detected ({latin_combining_count} Latin decomposed combining marks). Normalize to NFC.")
+    # Normalize Latin transliteration and only known Arabic base+hamzah/maddah
+    # pairs. Whole-file NFC can reorder Arabic shaddah and vowel marks.
+    fixed_content, latin_nfd_count = normalize_latin_nfc(content)
+    if latin_nfd_count:
+        errors.append(
+            f"Unicode NFD detected in {latin_nfd_count} Latin transliteration sequence(s). Normalize those sequences to NFC."
+        )
         if fix:
-            fixed_content = nfc_content
+            changes_made = True
+
+    fixed_content, arabic_pair_count = normalize_arabic_hamza_madda(fixed_content)
+    if arabic_pair_count:
+        errors.append(
+            f"Decomposed Arabic hamzah/maddah found in {arabic_pair_count} grapheme sequence(s). Compose those pairs without reordering other Arabic marks."
+        )
+        if fix:
             changes_made = True
 
     lines = (fixed_content if fix else content).splitlines(keepends=True)
@@ -198,7 +242,7 @@ def main():
     )
     parser.add_argument("paths", nargs="*", help="File or directory paths to audit")
     parser.add_argument("--all", action="store_true", help="Audit all Markdown files in the repository")
-    parser.add_argument("--fix", action="store_true", help="Automatically normalize Unicode NFC and fix errors")
+    parser.add_argument("--fix", action="store_true", help="Normalize Latin transliteration to NFC and apply available text fixes")
     parser.add_argument("-v", "--verbose", action="store_true", help="Display non-critical warnings")
 
     args = parser.parse_args()
@@ -254,7 +298,7 @@ def main():
     print(f"Audit Complete: {len(unique_files)} files scanned | {total_errors} errors | {total_warnings} warnings.")
 
     if total_errors > 0 and not args.fix:
-        print("\n💡 Run with '--fix' to automatically resolve Unicode NFC and standard contractions.")
+        print("\n💡 Run with '--fix' to normalize Latin transliteration and apply available text fixes.")
         sys.exit(1)
 
     sys.exit(0)

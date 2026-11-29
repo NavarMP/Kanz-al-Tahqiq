@@ -245,7 +245,7 @@ Strictly enforce these 6 foundational rules:
    - Every single Arabic word of the core text (*Matn*), commentary (*Sharḥ*), chapter titles, and poetic verses MUST be rendered with 100% COMPLETE, ACCURATE ARABIC TASHKĪL (fatḥah, ḍammah, kasrah, sukūn, shaddah, tanwīn, and correct inflectional i'rāb on endings).
    - EVEN IF THE ORIGINAL SCAN OR OCR TEXT IS ENTIRELY UNVOCALIZED OR DEFECTIVE, you must supply grammatically sound classical vocalization based on standard Naḥw and Ṣarf rules.
    - Poetic hemistichs must have vocalized rhyme letters (*Rawiyy*) matching their classical meter.
-   - Normalize all Unicode characters to canonical NFC standard (correcting isolated shaddahs, split tanwīns, or broken hamzahs).
+   - Normalize Latin transliteration to NFC. Do not apply whole-text NFC to Arabic: it can reorder shaddah and vowel marks. Repair detached or decomposed Arabic marks locally against the source, preserving the source-backed sequence.
 
 3. DIRECTIONALITY & RTL ENGINEERING:
    - Wrap all Arabic sections inside `<div dir="rtl" lang="ar"> ... </div>`.
@@ -785,7 +785,7 @@ Mandatory Standards:
    - Every single word of the Matn, Sharḥ, poetic verses, and section titles MUST have 100% COMPLETE, ACCURATE ARABIC TASHKĪL (fatḥah, ḍammah, kasrah, sukūn, shaddah, tanwīn, and inflectional i'rāb).
    - EVEN IF THE INPUT TEXT HAS ZERO HARAKAT, you must vocalize it fully according to classical Naḥw and Ṣarf rules.
    - Poetic hemistichs must have vocalized rhyme letters (*Rawiyy*) matching their classical meter.
-   - Normalize Unicode to canonical NFC standard.
+   - Normalize Latin transliteration to NFC. Preserve Arabic combining-mark order; never run whole-text NFC over Arabic passages.
 
 3. ADVANCED CLASSICAL NUMBERED HIERARCHICAL INDEX:
    Wrap the document in RTL and open with an interactive, numbered Table of Contents:
