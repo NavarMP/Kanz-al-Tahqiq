@@ -1,10 +1,10 @@
 ---
 surah_number: 47
-name_arabic: "مُحَمَّد"
+name_arabic: "مُحَمَّد"
 name_transliterated: "Muḥammad"
 name_english: "Muhammad"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 95
 total_verses: 38
 juz: [26]
@@ -12,14 +12,14 @@ pages: [507, 510]
 sajdah_verses: []
 ---
 
-# سُورَةُ مُحَمَّد
+# سُورَةُ مُحَمَّد
 ### Muḥammad — Muhammad
 
 <div align="center">
 
-**سُورَةُ مُحَمَّد** (Muḥammad - Muhammad)
+**سُورَةُ مُحَمَّد** (Muḥammad - Muhammad)
 
-**رقم السورة**: 47 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 38 | **ترتيب النزول**: 95 | **الجزء**: 26 | **الصفحة**: 507-510
+**رقم السورة**: 47 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 38 | **ترتيب النزول**: 95 | **الجزء**: 26 | **الصفحة**: 507-510
 
 [⬅️ السورة السابقة: الأَحْقَاف (Al-Aḥqāf)](046-al-ahqaf.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الفَتْح (Al-Fatḥ) ➡️](048-al-fath.md)
 

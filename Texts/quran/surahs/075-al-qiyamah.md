@@ -4,7 +4,7 @@ name_arabic: "القِيَامَة"
 name_transliterated: "Al-Qiyāmah"
 name_english: "The Resurrection"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 31
 total_verses: 40
 juz: [29]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ القِيَامَة** (Al-Qiyāmah - The Resurrection)
 
-**رقم السورة**: 75 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 40 | **ترتيب النزول**: 31 | **الجزء**: 29 | **الصفحة**: 577-578
+**رقم السورة**: 75 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 40 | **ترتيب النزول**: 31 | **الجزء**: 29 | **الصفحة**: 577-578
 
-[⬅️ السورة السابقة: المُدَّثِّر (Al-Muddaththir)](074-al-muddaththir.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الإِنْسَان (Al-Insān) ➡️](076-al-insan.md)
+[⬅️ السورة السابقة: المُدَّثِّر (Al-Muddaththir)](074-al-muddaththir.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الإِنْسَان (Al-Insān) ➡️](076-al-insan.md)
 
 ---
 
@@ -64,6 +64,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: المُدَّثِّر](074-al-muddaththir.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-075) • [السورة التالية: الإِنْسَان ➡️](076-al-insan.md)
+[⬅️ السورة السابقة: المُدَّثِّر](074-al-muddaththir.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-075) • [السورة التالية: الإِنْسَان ➡️](076-al-insan.md)
 
 </div>

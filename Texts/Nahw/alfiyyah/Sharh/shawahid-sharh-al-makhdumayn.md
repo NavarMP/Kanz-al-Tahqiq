@@ -450,7 +450,7 @@
 </article>
 <article id="shahid-063" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
 <h3>الشاهد ٦٣</h3>
-<p><strong>النص:</strong> تَمََّوْا إِلَى المُوْتِ الَّذِي يَشْعَبُ الْفَتَى * وَكُلُّ امْرِءٍ وَالْمُؤْت يَلْتَقِيَانِ</p>
+<p><strong>النص:</strong> تَمََّوْا إِلَى المُوْتِ الَّذِي يَشْعَبُ الْفَتَى * وَكُلُّ امْرِءٍ وَالْمُؤْت يَلْتَقِيَانِ</p>
 <p><strong>المراجع:</strong> <a href="https://shamela.ws/search?q=%D8%AA%D9%85%D9%88%D8%A7%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%88%D8%AA%20%D8%A7%D9%84%D8%B0%D9%8A">بحث بالمطلع في الشاملة</a> · <a href="https://www.google.com/search?q=site%3Aaldiwan.net+%22%D8%AA%D9%85%D9%88%D8%A7+%D8%A5%D9%84%D9%89+%D8%A7%D9%84%D9%85%D9%88%D8%AA+%D8%A7%D9%84%D8%B0%D9%8A%22">بحث في صفحات الديوان</a> · <a href="https://www.google.com/search?q=site%3Aadabworld.com+%22%D8%AA%D9%85%D9%88%D8%A7+%D8%A5%D9%84%D9%89+%D8%A7%D9%84%D9%85%D9%88%D8%AA+%D8%A7%D9%84%D8%B0%D9%8A%22">بحث في عالم الأدب</a> · <a href="./chapters/09-al-ibtida.md">موضع الباب في الشرح المحلي</a></p>
 </article>
 </section>
@@ -509,7 +509,7 @@
 </article>
 <article id="shahid-074" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
 <h3>الشاهد ٧٤</h3>
-<p><strong>النص:</strong> قَنَافِدُ هَدَّاجُونَ حَوْلَ بُيُوتِهِمْ * بِمَا كَانَ إِيَّاهُمْ عَطَِّةُ عَوَّدَا</p>
+<p><strong>النص:</strong> قَنَافِدُ هَدَّاجُونَ حَوْلَ بُيُوتِهِمْ * بِمَا كَانَ إِيَّاهُمْ عَطَِّةُ عَوَّدَا</p>
 <p><strong>المراجع:</strong> <a href="https://shamela.ws/search?q=%D9%82%D9%86%D8%A7%D9%81%D8%AF%20%D9%87%D8%AF%D8%A7%D8%AC%D9%88%D9%86%20%D8%AD%D9%88%D9%84%20%D8%A8%D9%8A%D9%88%D8%AA%D9%87%D9%85">بحث بالمطلع في الشاملة</a> · <a href="https://www.google.com/search?q=site%3Aaldiwan.net+%22%D9%82%D9%86%D8%A7%D9%81%D8%AF+%D9%87%D8%AF%D8%A7%D8%AC%D9%88%D9%86+%D8%AD%D9%88%D9%84+%D8%A8%D9%8A%D9%88%D8%AA%D9%87%D9%85%22">بحث في صفحات الديوان</a> · <a href="https://www.google.com/search?q=site%3Aadabworld.com+%22%D9%82%D9%86%D8%A7%D9%81%D8%AF+%D9%87%D8%AF%D8%A7%D8%AC%D9%88%D9%86+%D8%AD%D9%88%D9%84+%D8%A8%D9%8A%D9%88%D8%AA%D9%87%D9%85%22">بحث في عالم الأدب</a> · <a href="./chapters/10-kana-wa-akhwatuha.md">موضع الباب في الشرح المحلي</a></p>
 </article>
 <article id="shahid-075" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
@@ -622,7 +622,7 @@
 </article>
 <article id="shahid-095" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
 <h3>الشاهد ٩٥</h3>
-<p><strong>النص:</strong> يُوشِكُ مَنْ فَرَّ مِنْ مَنَِّتِهِ * فِي بَعْضِ غِرَّاتِهِ يُوَافِقُهَا</p>
+<p><strong>النص:</strong> يُوشِكُ مَنْ فَرَّ مِنْ مَنَِّتِهِ * فِي بَعْضِ غِرَّاتِهِ يُوَافِقُهَا</p>
 <p><strong>المراجع:</strong> <a href="https://shamela.ws/search?q=%D9%8A%D9%88%D8%B4%D9%83%20%D9%85%D9%86%20%D9%81%D8%B1%20%D9%85%D9%86">بحث بالمطلع في الشاملة</a> · <a href="https://www.google.com/search?q=site%3Aaldiwan.net+%22%D9%8A%D9%88%D8%B4%D9%83+%D9%85%D9%86+%D9%81%D8%B1+%D9%85%D9%86%22">بحث في صفحات الديوان</a> · <a href="https://www.google.com/search?q=site%3Aadabworld.com+%22%D9%8A%D9%88%D8%B4%D9%83+%D9%85%D9%86+%D9%81%D8%B1+%D9%85%D9%86%22">بحث في عالم الأدب</a> · <a href="./chapters/12-afal-al-muqarabah.md">موضع الباب في الشرح المحلي</a></p>
 </article>
 <article id="shahid-096" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
@@ -874,7 +874,7 @@
 </article>
 <article id="shahid-143" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
 <h3>الشاهد ١٤٣</h3>
-<p><strong>النص:</strong> وَلَقَدْ عَلِمْتُ لَتَأْتِينَّ مَنَِّتِي * إِنَّ المُنَايَا لَا تَطِيشُ سِهَامُهَا</p>
+<p><strong>النص:</strong> وَلَقَدْ عَلِمْتُ لَتَأْتِينَّ مَنَِّتِي * إِنَّ المُنَايَا لَا تَطِيشُ سِهَامُهَا</p>
 <p><strong>المراجع:</strong> <a href="https://shamela.ws/search?q=%D9%88%D9%84%D9%82%D8%AF%20%D8%B9%D9%84%D9%85%D8%AA%20%D9%84%D8%AA%D8%A3%D8%AA%D9%8A%D9%86%20%D9%85%D9%86%D8%AA%D9%8A">بحث بالمطلع في الشاملة</a> · <a href="https://www.google.com/search?q=site%3Aaldiwan.net+%22%D9%88%D9%84%D9%82%D8%AF+%D8%B9%D9%84%D9%85%D8%AA+%D9%84%D8%AA%D8%A3%D8%AA%D9%8A%D9%86+%D9%85%D9%86%D8%AA%D9%8A%22">بحث في صفحات الديوان</a> · <a href="https://www.google.com/search?q=site%3Aadabworld.com+%22%D9%88%D9%84%D9%82%D8%AF+%D8%B9%D9%84%D9%85%D8%AA+%D9%84%D8%AA%D8%A3%D8%AA%D9%8A%D9%86+%D9%85%D9%86%D8%AA%D9%8A%22">بحث في عالم الأدب</a> · <a href="./chapters/15-zanna-wa-akhwatuha.md">موضع الباب في الشرح المحلي</a></p>
 </article>
 <article id="shahid-144" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
@@ -899,7 +899,7 @@
 </article>
 <article id="shahid-148" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
 <h3>الشاهد ١٤٨</h3>
-<p><strong>النص:</strong> أَجَُّالًا تَقُولُ بَنِي لُؤَيِّ * لَعَمْرُ أَبِيكَ أَمْ مُتَجَاهِلِينَا</p>
+<p><strong>النص:</strong> أَجَُّالًا تَقُولُ بَنِي لُؤَيِّ * لَعَمْرُ أَبِيكَ أَمْ مُتَجَاهِلِينَا</p>
 <p><strong>المراجع:</strong> <a href="https://shamela.ws/search?q=%D8%A3%D8%AC%D8%A7%D9%84%D8%A7%20%D8%AA%D9%82%D9%88%D9%84%20%D8%A8%D9%86%D9%8A%20%D9%84%D8%A4%D9%8A">بحث بالمطلع في الشاملة</a> · <a href="https://www.google.com/search?q=site%3Aaldiwan.net+%22%D8%A3%D8%AC%D8%A7%D9%84%D8%A7+%D8%AA%D9%82%D9%88%D9%84+%D8%A8%D9%86%D9%8A+%D9%84%D8%A4%D9%8A%22">بحث في صفحات الديوان</a> · <a href="https://www.google.com/search?q=site%3Aadabworld.com+%22%D8%A3%D8%AC%D8%A7%D9%84%D8%A7+%D8%AA%D9%82%D9%88%D9%84+%D8%A8%D9%86%D9%8A+%D9%84%D8%A4%D9%8A%22">بحث في عالم الأدب</a> · <a href="./chapters/15-zanna-wa-akhwatuha.md">موضع الباب في الشرح المحلي</a></p>
 </article>
 <article id="shahid-149" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
@@ -1043,7 +1043,7 @@
 <h2>الباب ٢٢ — المَفْعُولُ المُطْلَقُ</h2>
 <article id="shahid-171" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
 <h3>الشاهد ١٧١</h3>
-<p><strong>النص:</strong> عَلَى حِينَ أَهُى النَّّاسَ جُلُّ أُمُورِهِمْ * فَنَدْلًا زُرَيْقُ المَالَ نَدْلَ التَّعَالِبِ</p>
+<p><strong>النص:</strong> عَلَى حِينَ أَهُى النَّّاسَ جُلُّ أُمُورِهِمْ * فَنَدْلًا زُرَيْقُ المَالَ نَدْلَ التَّعَالِبِ</p>
 <p><strong>المراجع:</strong> <a href="https://shamela.ws/search?q=%D8%B9%D9%84%D9%89%20%D8%AD%D9%8A%D9%86%20%D8%A3%D9%87%D9%89%20%D8%A7%D9%84%D9%86%D8%A7%D8%B3">بحث بالمطلع في الشاملة</a> · <a href="https://www.google.com/search?q=site%3Aaldiwan.net+%22%D8%B9%D9%84%D9%89+%D8%AD%D9%8A%D9%86+%D8%A3%D9%87%D9%89+%D8%A7%D9%84%D9%86%D8%A7%D8%B3%22">بحث في صفحات الديوان</a> · <a href="https://www.google.com/search?q=site%3Aadabworld.com+%22%D8%B9%D9%84%D9%89+%D8%AD%D9%8A%D9%86+%D8%A3%D9%87%D9%89+%D8%A7%D9%84%D9%86%D8%A7%D8%B3%22">بحث في عالم الأدب</a> · <a href="./chapters/22-al-masadir-wa-al-maraji.md">موضع الباب في الشرح المحلي</a></p>
 </article>
 </section>
@@ -1145,7 +1145,7 @@
 </article>
 <article id="shahid-188" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
 <h3>الشاهد ١٨٨</h3>
-<p><strong>النص:</strong> رَأَيْتُ النَّاسَ مَا حَاشَا قُرَيْشًا * فََّا نَحْنُ أَفْضَلُهُمْ فَعَلًا</p>
+<p><strong>النص:</strong> رَأَيْتُ النَّاسَ مَا حَاشَا قُرَيْشًا * فََّا نَحْنُ أَفْضَلُهُمْ فَعَلًا</p>
 <p><strong>المراجع:</strong> <a href="https://shamela.ws/search?q=%D8%B1%D8%A3%D9%8A%D8%AA%20%D8%A7%D9%84%D9%86%D8%A7%D8%B3%20%D9%85%D8%A7%20%D8%AD%D8%A7%D8%B4%D8%A7">بحث بالمطلع في الشاملة</a> · <a href="https://www.google.com/search?q=site%3Aaldiwan.net+%22%D8%B1%D8%A3%D9%8A%D8%AA+%D8%A7%D9%84%D9%86%D8%A7%D8%B3+%D9%85%D8%A7+%D8%AD%D8%A7%D8%B4%D8%A7%22">بحث في صفحات الديوان</a> · <a href="https://www.google.com/search?q=site%3Aadabworld.com+%22%D8%B1%D8%A3%D9%8A%D8%AA+%D8%A7%D9%84%D9%86%D8%A7%D8%B3+%D9%85%D8%A7+%D8%AD%D8%A7%D8%B4%D8%A7%22">بحث في عالم الأدب</a> · <a href="../chapters/26-al-istithna.md">باب الألفية</a></p>
 </article>
 </section>
@@ -1806,7 +1806,7 @@
 </article>
 <article id="shahid-302" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
 <h3>الشاهد ٣٠٢</h3>
-<p><strong>النص:</strong> تَضِلُّ منْهُ ابِلِي بِالهُوْجَلِ * فِي لََّجَةِ أَمْسِكْ فُلَاناً عَنْ فُلِ</p>
+<p><strong>النص:</strong> تَضِلُّ منْهُ ابِلِي بِالهُوْجَلِ * فِي لََّجَةِ أَمْسِكْ فُلَاناً عَنْ فُلِ</p>
 <p><strong>المراجع:</strong> <a href="https://shamela.ws/search?q=%D8%AA%D8%B6%D9%84%20%D9%85%D9%86%D9%87%20%D8%A7%D8%A8%D9%84%D9%8A%20%D8%A8%D8%A7%D9%84%D9%87%D9%88%D8%AC%D9%84">بحث بالمطلع في الشاملة</a> · <a href="https://www.google.com/search?q=site%3Aaldiwan.net+%22%D8%AA%D8%B6%D9%84+%D9%85%D9%86%D9%87+%D8%A7%D8%A8%D9%84%D9%8A+%D8%A8%D8%A7%D9%84%D9%87%D9%88%D8%AC%D9%84%22">بحث في صفحات الديوان</a> · <a href="https://www.google.com/search?q=site%3Aadabworld.com+%22%D8%AA%D8%B6%D9%84+%D9%85%D9%86%D9%87+%D8%A7%D8%A8%D9%84%D9%8A+%D8%A8%D8%A7%D9%84%D9%87%D9%88%D8%AC%D9%84%22">بحث في عالم الأدب</a> · <a href="../chapters/48-asma-lazimat-al-nida.md">باب الألفية</a></p>
 </article>
 <article id="shahid-303" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
@@ -2029,7 +2029,7 @@
 </article>
 <article id="shahid-340" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
 <h3>الشاهد ٣٤٠</h3>
-<p><strong>النص:</strong> وَيَوْمَ دَخَلْتُ الخِدْرَ خِدْرَ عُنَيْزَةٍ * فَقَالَتْ لَكَ الوَبِلَاتُ إِنَّّكَ مُرْجِلِي</p>
+<p><strong>النص:</strong> وَيَوْمَ دَخَلْتُ الخِدْرَ خِدْرَ عُنَيْزَةٍ * فَقَالَتْ لَكَ الوَبِلَاتُ إِنَّّكَ مُرْجِلِي</p>
 <p><strong>المراجع:</strong> <a href="https://shamela.ws/search?q=%D9%88%D9%8A%D9%88%D9%85%20%D8%AF%D8%AE%D9%84%D8%AA%20%D8%A7%D9%84%D8%AE%D8%AF%D8%B1%20%D8%AE%D8%AF%D8%B1">بحث بالمطلع في الشاملة</a> · <a href="https://www.google.com/search?q=site%3Aaldiwan.net+%22%D9%88%D9%8A%D9%88%D9%85+%D8%AF%D8%AE%D9%84%D8%AA+%D8%A7%D9%84%D8%AE%D8%AF%D8%B1+%D8%AE%D8%AF%D8%B1%22">بحث في صفحات الديوان</a> · <a href="https://www.google.com/search?q=site%3Aadabworld.com+%22%D9%88%D9%8A%D9%88%D9%85+%D8%AF%D8%AE%D9%84%D8%AA+%D8%A7%D9%84%D8%AE%D8%AF%D8%B1+%D8%AE%D8%AF%D8%B1%22">بحث في عالم الأدب</a> · <a href="../chapters/56-ma-la-yansarif.md">باب الألفية</a></p>
 </article>
 <article id="shahid-341" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">

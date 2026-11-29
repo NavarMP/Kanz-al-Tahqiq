@@ -4,7 +4,7 @@ name_arabic: "الأَحْزَاب"
 name_transliterated: "Al-Aḥzāb"
 name_english: "The Combined Forces"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 90
 total_verses: 73
 juz: [21, 22]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ الأَحْزَاب** (Al-Aḥzāb - The Combined Forces)
 
-**رقم السورة**: 33 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 73 | **ترتيب النزول**: 90 | **الجزء**: 21, 22 | **الصفحة**: 418-427
+**رقم السورة**: 33 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 73 | **ترتيب النزول**: 90 | **الجزء**: 21, 22 | **الصفحة**: 418-427
 
-[⬅️ السورة السابقة: السَّجْدَة (As-Sajdah)](032-as-sajdah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: سَبَأ (Saba’) ➡️](034-saba.md)
+[⬅️ السورة السابقة: السَّجْدَة (As-Sajdah)](032-as-sajdah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: سَبَأ (Saba’) ➡️](034-saba.md)
 
 ---
 
@@ -168,6 +168,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: السَّجْدَة](032-as-sajdah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-033) • [السورة التالية: سَبَأ ➡️](034-saba.md)
+[⬅️ السورة السابقة: السَّجْدَة](032-as-sajdah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-033) • [السورة التالية: سَبَأ ➡️](034-saba.md)
 
 </div>

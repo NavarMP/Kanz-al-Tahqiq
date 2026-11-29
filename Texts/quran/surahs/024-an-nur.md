@@ -1,10 +1,10 @@
 ---
 surah_number: 24
-name_arabic: "النُّور"
+name_arabic: "النُّور"
 name_transliterated: "An-Nūr"
 name_english: "The Light"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 102
 total_verses: 64
 juz: [18]
@@ -12,14 +12,14 @@ pages: [350, 359]
 sajdah_verses: []
 ---
 
-# سُورَةُ النُّور
+# سُورَةُ النُّور
 ### An-Nūr — The Light
 
 <div align="center">
 
-**سُورَةُ النُّور** (An-Nūr - The Light)
+**سُورَةُ النُّور** (An-Nūr - The Light)
 
-**رقم السورة**: 24 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 64 | **ترتيب النزول**: 102 | **الجزء**: 18 | **الصفحة**: 350-359
+**رقم السورة**: 24 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 64 | **ترتيب النزول**: 102 | **الجزء**: 18 | **الصفحة**: 350-359
 
 [⬅️ السورة السابقة: المُؤْمِنُون (Al-Mu’minūn)](023-al-muminun.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الفُرْقَان (Al-Furqān) ➡️](025-al-furqan.md)
 

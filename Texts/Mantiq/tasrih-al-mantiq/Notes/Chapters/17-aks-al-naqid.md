@@ -2,7 +2,7 @@
 ## നിഷേധത്തിന്റെ പ്രതിവർത്തനം — Conversion by Contraposition: Rules & Reductions
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 16. العكس المستوي وأحكامه](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/16-al-aks-al-mustawi.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 18. القياس الحملي والشكل الأول ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/18-al-qiyas-al-iqtirani-al-hamli.md)
+[⏮️ മുൻ അധ്യായം: 16. العكس المستوي وأحكامه](16-al-aks-al-mustawi.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 18. القياس الحملي والشكل الأول ⏭️](18-al-qiyas-al-iqtirani-al-hamli.md)
 
 ---
 
@@ -125,4 +125,4 @@ flowchart TD
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 16. العكس المستوي وأحكامه](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/16-al-aks-al-mustawi.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 18. القياس الحملي والشكل الأول ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/18-al-qiyas-al-iqtirani-al-hamli.md)
+[⏮️ മുൻ അധ്യായം: 16. العكس المستوي وأحكامه](16-al-aks-al-mustawi.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 18. القياس الحملي والشكل الأول ⏭️](18-al-qiyas-al-iqtirani-al-hamli.md)

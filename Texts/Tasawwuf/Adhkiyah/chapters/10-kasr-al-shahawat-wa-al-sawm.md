@@ -4,7 +4,7 @@
 ### Curbing Appetites: Fasting & Dietary Moderation | ദേഹേച്ഛകളെ തകർക്കലും വിശപ്പും നോമ്പും
 
 > **بيانات الباب:** النطاق: **[106 – 124]** | عدد الأبيات: **19**  
-> **التنقل السريع:** [09-hifz-al-lisan-wa-al-samt.md](09-hifz-al-lisan-wa-al-samt.md) | [📚 الفهرس العام](../README.md) | [11-qiyam-al-layl-wa-al-sahar.md](011-qiyam-al-layl-wa-al-sahar.md)
+> **التنقل السريع:** [09-hifz-al-lisan-wa-al-samt.md](09-hifz-al-lisan-wa-al-samt.md) | [📚 الفهرس العام](../README.md) | [11-qiyam-al-layl-wa-al-sahar.md](11-qiyam-al-layl-wa-al-sahar.md)
 
 ---
 

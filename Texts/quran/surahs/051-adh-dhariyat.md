@@ -1,10 +1,10 @@
 ---
 surah_number: 51
-name_arabic: "الذَّارِيَات"
+name_arabic: "الذَّارِيَات"
 name_transliterated: "Adh-Dhāriyāt"
 name_english: "The Winnowing Winds"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 67
 total_verses: 60
 juz: [26, 27]
@@ -12,16 +12,16 @@ pages: [520, 523]
 sajdah_verses: []
 ---
 
-# سُورَةُ الذَّارِيَات
+# سُورَةُ الذَّارِيَات
 ### Adh-Dhāriyāt — The Winnowing Winds
 
 <div align="center">
 
-**سُورَةُ الذَّارِيَات** (Adh-Dhāriyāt - The Winnowing Winds)
+**سُورَةُ الذَّارِيَات** (Adh-Dhāriyāt - The Winnowing Winds)
 
-**رقم السورة**: 51 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 60 | **ترتيب النزول**: 67 | **الجزء**: 26, 27 | **الصفحة**: 520-523
+**رقم السورة**: 51 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 60 | **ترتيب النزول**: 67 | **الجزء**: 26, 27 | **الصفحة**: 520-523
 
-[⬅️ السورة السابقة: ق (Qāf)](050-qaf.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الطُّور (Aṭ-Ṭūr) ➡️](052-at-tur.md)
+[⬅️ السورة السابقة: ق (Qāf)](050-qaf.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الطُّور (Aṭ-Ṭūr) ➡️](052-at-tur.md)
 
 ---
 
@@ -90,6 +90,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: ق](050-qaf.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-051) • [السورة التالية: الطُّور ➡️](052-at-tur.md)
+[⬅️ السورة السابقة: ق](050-qaf.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-051) • [السورة التالية: الطُّور ➡️](052-at-tur.md)
 
 </div>

@@ -1,10 +1,10 @@
 ---
 surah_number: 114
-name_arabic: "النَّاس"
+name_arabic: "النَّاس"
 name_transliterated: "An-Nās"
 name_english: "Mankind"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 21
 total_verses: 6
 juz: [30]
@@ -12,14 +12,14 @@ pages: [604, 604]
 sajdah_verses: []
 ---
 
-# سُورَةُ النَّاس
+# سُورَةُ النَّاس
 ### An-Nās — Mankind
 
 <div align="center">
 
-**سُورَةُ النَّاس** (An-Nās - Mankind)
+**سُورَةُ النَّاس** (An-Nās - Mankind)
 
-**رقم السورة**: 114 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 6 | **ترتيب النزول**: 21 | **الجزء**: 30 | **الصفحة**: 604
+**رقم السورة**: 114 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 6 | **ترتيب النزول**: 21 | **الجزء**: 30 | **الصفحة**: 604
 
 [⬅️ السورة السابقة: الفَلَق (Al-Falaq)](113-al-falaq.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الفَاتِحَة (Al-Fātiḥah) ➡️](001-al-fatihah.md)
 

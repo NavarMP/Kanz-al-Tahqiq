@@ -4,7 +4,7 @@ name_arabic: "الفُرْقَان"
 name_transliterated: "Al-Furqān"
 name_english: "The Criterion"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 42
 total_verses: 77
 juz: [18, 19]
@@ -19,9 +19,9 @@ sajdah_verses: [60]
 
 **سُورَةُ الفُرْقَان** (Al-Furqān - The Criterion)
 
-**رقم السورة**: 25 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 77 | **ترتيب النزول**: 42 | **الجزء**: 18, 19 | **الصفحة**: 359-366
+**رقم السورة**: 25 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 77 | **ترتيب النزول**: 42 | **الجزء**: 18, 19 | **الصفحة**: 359-366
 
-[⬅️ السورة السابقة: النُّور (An-Nūr)](024-an-nur.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الشُّعَرَاء (Ash-Shu‘arā’) ➡️](026-ash-shuara.md)
+[⬅️ السورة السابقة: النُّور (An-Nūr)](024-an-nur.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الشُّعَرَاء (Ash-Shu‘arā’) ➡️](026-ash-shuara.md)
 
 ---
 
@@ -142,6 +142,6 @@ sajdah_verses: [60]
 
 ---
 
-[⬅️ السورة السابقة: النُّور](024-an-nur.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-025) • [السورة التالية: الشُّعَرَاء ➡️](026-ash-shuara.md)
+[⬅️ السورة السابقة: النُّور](024-an-nur.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-025) • [السورة التالية: الشُّعَرَاء ➡️](026-ash-shuara.md)
 
 </div>

@@ -1,10 +1,10 @@
 ---
 surah_number: 98
-name_arabic: "البَيِّنَة"
+name_arabic: "البَيِّنَة"
 name_transliterated: "Al-Bayyinah"
 name_english: "The Clear Evidence"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 100
 total_verses: 8
 juz: [30]
@@ -12,16 +12,16 @@ pages: [598, 599]
 sajdah_verses: []
 ---
 
-# سُورَةُ البَيِّنَة
+# سُورَةُ البَيِّنَة
 ### Al-Bayyinah — The Clear Evidence
 
 <div align="center">
 
-**سُورَةُ البَيِّنَة** (Al-Bayyinah - The Clear Evidence)
+**سُورَةُ البَيِّنَة** (Al-Bayyinah - The Clear Evidence)
 
-**رقم السورة**: 98 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 8 | **ترتيب النزول**: 100 | **الجزء**: 30 | **الصفحة**: 598-599
+**رقم السورة**: 98 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 8 | **ترتيب النزول**: 100 | **الجزء**: 30 | **الصفحة**: 598-599
 
-[⬅️ السورة السابقة: القَدْر (Al-Qadr)](097-al-qadr.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الزَّلْزَلَة (Az-Zalzalah) ➡️](099-az-zalzalah.md)
+[⬅️ السورة السابقة: القَدْر (Al-Qadr)](097-al-qadr.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الزَّلْزَلَة (Az-Zalzalah) ➡️](099-az-zalzalah.md)
 
 ---
 
@@ -64,6 +64,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: القَدْر](097-al-qadr.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-098) • [السورة التالية: الزَّلْزَلَة ➡️](099-az-zalzalah.md)
+[⬅️ السورة السابقة: القَدْر](097-al-qadr.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-098) • [السورة التالية: الزَّلْزَلَة ➡️](099-az-zalzalah.md)
 
 </div>

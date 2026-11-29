@@ -2,7 +2,7 @@
 ## കുല്ലികൾക്കിടയിലെ നാല് ബന്ധങ്ങളും അവയുടെ വിപരീതങ്ങളും — The Four Set-Theoretic Relations & Inversions
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 06. الكليات الخمس](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/06-al-kulliyyat-al-khams.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 08. المعرّف: أقسام الحد والرسم ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/08-al-mu-arrif-hadd-wa-rasm.md)
+[⏮️ മുൻ അധ്യായം: 06. الكليات الخمس](06-al-kulliyyat-al-khams.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 08. المعرّف: أقسام الحد والرسم ⏭️](08-al-mu-arrif-hadd-wa-rasm.md)
 
 ---
 
@@ -120,4 +120,4 @@ flowchart TD
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 06. الكليات الخمس](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/06-al-kulliyyat-al-khams.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 08. المعرّف: أقسام الحد والرسم ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/08-al-mu-arrif-hadd-wa-rasm.md)
+[⏮️ മുൻ അധ്യായം: 06. الكليات الخمس](06-al-kulliyyat-al-khams.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 08. المعرّف: أقسام الحد والرسم ⏭️](08-al-mu-arrif-hadd-wa-rasm.md)

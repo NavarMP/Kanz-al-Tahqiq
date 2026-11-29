@@ -4,7 +4,7 @@
 ### Companionship with the Righteous & Master-Disciple Etiquette | സ്വാലിഹീങ്ങളോടുള്ള സഹവാസവും മുർഷിദിന്റെ ആദബുകളും
 
 > **بيانات الباب:** النطاق: **[172 – 183]** | عدد الأبيات: **12**  
-> **التنقل السريع:** [12-mulazamat-al-dhikr.md](012-mulazamat-al-dhikr.md) | [📚 الفهرس العام](../README.md) | [14-khatimat-al-manzumah.md](014-khatimat-al-manzumah.md)
+> **التنقل السريع:** [12-mulazamat-al-dhikr.md](12-mulazamat-al-dhikr.md) | [📚 الفهرس العام](../README.md) | [14-khatimat-al-manzumah.md](14-khatimat-al-manzumah.md)
 
 ---
 

@@ -1,10 +1,10 @@
 ---
 surah_number: 4
-name_arabic: "النِّسَاء"
+name_arabic: "النِّسَاء"
 name_transliterated: "An-Nisā’"
 name_english: "The Women"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 92
 total_verses: 176
 juz: [4, 5, 6]
@@ -12,14 +12,14 @@ pages: [77, 106]
 sajdah_verses: []
 ---
 
-# سُورَةُ النِّسَاء
+# سُورَةُ النِّسَاء
 ### An-Nisā’ — The Women
 
 <div align="center">
 
-**سُورَةُ النِّسَاء** (An-Nisā’ - The Women)
+**سُورَةُ النِّسَاء** (An-Nisā’ - The Women)
 
-**رقم السورة**: 4 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 176 | **ترتيب النزول**: 92 | **الجزء**: 4, 5, 6 | **الصفحة**: 77-106
+**رقم السورة**: 4 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 176 | **ترتيب النزول**: 92 | **الجزء**: 4, 5, 6 | **الصفحة**: 77-106
 
 [⬅️ السورة السابقة: آلِ عِمْرَان (Āli ‘Imrān)](003-ali-imran.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: المَائِدَة (Al-Mā’idah) ➡️](005-al-maidah.md)
 

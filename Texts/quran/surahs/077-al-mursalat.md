@@ -4,7 +4,7 @@ name_arabic: "المُرْسَلَات"
 name_transliterated: "Al-Mursalāt"
 name_english: "The Emissaries"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 33
 total_verses: 50
 juz: [29]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ المُرْسَلَات** (Al-Mursalāt - The Emissaries)
 
-**رقم السورة**: 77 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 50 | **ترتيب النزول**: 33 | **الجزء**: 29 | **الصفحة**: 580-581
+**رقم السورة**: 77 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 50 | **ترتيب النزول**: 33 | **الجزء**: 29 | **الصفحة**: 580-581
 
-[⬅️ السورة السابقة: الإِنْسَان (Al-Insān)](076-al-insan.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: النَّبَأ (An-Naba’) ➡️](078-an-naba.md)
+[⬅️ السورة السابقة: الإِنْسَان (Al-Insān)](076-al-insan.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: النَّبَأ (An-Naba’) ➡️](078-an-naba.md)
 
 ---
 
@@ -64,6 +64,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الإِنْسَان](076-al-insan.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-077) • [السورة التالية: النَّبَأ ➡️](078-an-naba.md)
+[⬅️ السورة السابقة: الإِنْسَان](076-al-insan.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-077) • [السورة التالية: النَّبَأ ➡️](078-an-naba.md)
 
 </div>

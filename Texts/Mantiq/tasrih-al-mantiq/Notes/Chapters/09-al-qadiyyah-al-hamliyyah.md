@@ -2,7 +2,7 @@
 ## ഹംലിയ്യാ വാക്യങ്ങളും ചതുർവിധ പ്രസ്താവനകളും — Categorical Propositions & Standard Forms (A, E, I, O)
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 08. المعرّف: أقسام الحد والرسم](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/08-al-mu-arrif-hadd-wa-rasm.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 10. القضية المعدولة والمحصلة ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/10-al-qadiyyah-al-ma-dulah.md)
+[⏮️ മുൻ അധ്യായം: 08. المعرّف: أقسام الحد والرسم](08-al-mu-arrif-hadd-wa-rasm.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 10. القضية المعدولة والمحصلة ⏭️](10-al-qadiyyah-al-ma-dulah.md)
 
 ---
 
@@ -163,4 +163,4 @@ flowchart TD
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 08. المعرّف: أقسام الحد والرسم](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/08-al-mu-arrif-hadd-wa-rasm.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 10. القضية المعدولة والمحصلة ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/10-al-qadiyyah-al-ma-dulah.md)
+[⏮️ മുൻ അധ്യായം: 08. المعرّف: أقسام الحد والرسم](08-al-mu-arrif-hadd-wa-rasm.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 10. القضية المعدولة والمحصلة ⏭️](10-al-qadiyyah-al-ma-dulah.md)

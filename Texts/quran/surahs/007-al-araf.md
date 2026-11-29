@@ -4,7 +4,7 @@ name_arabic: "الأَعْرَاف"
 name_transliterated: "Al-A‘rāf"
 name_english: "The Heights"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 39
 total_verses: 206
 juz: [8, 9]
@@ -19,7 +19,7 @@ sajdah_verses: [206]
 
 **سُورَةُ الأَعْرَاف** (Al-A‘rāf - The Heights)
 
-**رقم السورة**: 7 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 206 | **ترتيب النزول**: 39 | **الجزء**: 8, 9 | **الصفحة**: 151-176
+**رقم السورة**: 7 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 206 | **ترتيب النزول**: 39 | **الجزء**: 8, 9 | **الصفحة**: 151-176
 
 [⬅️ السورة السابقة: الأَنْعَام (Al-An‘ām)](006-al-anam.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الأَنْفَال (Al-Anfāl) ➡️](008-al-anfal.md)
 

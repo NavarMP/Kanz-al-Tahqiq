@@ -4,7 +4,7 @@ name_arabic: "الإِنْفِطَار"
 name_transliterated: "Al-Infiṭār"
 name_english: "The Cleaving"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 82
 total_verses: 19
 juz: [30]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ الإِنْفِطَار** (Al-Infiṭār - The Cleaving)
 
-**رقم السورة**: 82 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 19 | **ترتيب النزول**: 82 | **الجزء**: 30 | **الصفحة**: 587
+**رقم السورة**: 82 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 19 | **ترتيب النزول**: 82 | **الجزء**: 30 | **الصفحة**: 587
 
-[⬅️ السورة السابقة: التَّكْوِير (At-Takwīr)](081-at-takwir.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: المُطَفِّفِينَ (Al-Muṭaffifīn) ➡️](083-al-mutaffifin.md)
+[⬅️ السورة السابقة: التَّكْوِير (At-Takwīr)](081-at-takwir.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: المُطَفِّفِينَ (Al-Muṭaffifīn) ➡️](083-al-mutaffifin.md)
 
 ---
 
@@ -51,6 +51,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: التَّكْوِير](081-at-takwir.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-082) • [السورة التالية: المُطَفِّفِينَ ➡️](083-al-mutaffifin.md)
+[⬅️ السورة السابقة: التَّكْوِير](081-at-takwir.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-082) • [السورة التالية: المُطَفِّفِينَ ➡️](083-al-mutaffifin.md)
 
 </div>

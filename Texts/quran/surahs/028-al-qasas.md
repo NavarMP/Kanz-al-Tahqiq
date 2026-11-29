@@ -4,7 +4,7 @@ name_arabic: "القَصَص"
 name_transliterated: "Al-Qaṣaṣ"
 name_english: "The Stories"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 49
 total_verses: 88
 juz: [20]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ القَصَص** (Al-Qaṣaṣ - The Stories)
 
-**رقم السورة**: 28 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 88 | **ترتيب النزول**: 49 | **الجزء**: 20 | **الصفحة**: 385-396
+**رقم السورة**: 28 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 88 | **ترتيب النزول**: 49 | **الجزء**: 20 | **الصفحة**: 385-396
 
-[⬅️ السورة السابقة: النَّمْل (An-Naml)](027-an-naml.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: العَنْكَبُوت (Al-‘Ankabūt) ➡️](029-al-ankabut.md)
+[⬅️ السورة السابقة: النَّمْل (An-Naml)](027-an-naml.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: العَنْكَبُوت (Al-‘Ankabūt) ➡️](029-al-ankabut.md)
 
 ---
 
@@ -194,6 +194,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: النَّمْل](027-an-naml.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-028) • [السورة التالية: العَنْكَبُوت ➡️](029-al-ankabut.md)
+[⬅️ السورة السابقة: النَّمْل](027-an-naml.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-028) • [السورة التالية: العَنْكَبُوت ➡️](029-al-ankabut.md)
 
 </div>

@@ -2,7 +2,7 @@
 ## ഹംലിയ്യാ ഖിയാസും ഒന്നാം രൂപവും — Categorical Syllogism: Anatomy & The First Figure (Barbara, Celarent, Darii, Ferio)
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 17. عكس النقيض وأحكامه](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/17-aks-al-naqid.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 19. الأشكال الثلاثة الباقية ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/19-ashkal-al-qiyas-2-3-4.md)
+[⏮️ മുൻ അധ്യായം: 17. عكس النقيض وأحكامه](17-aks-al-naqid.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 19. الأشكال الثلاثة الباقية ⏭️](19-ashkal-al-qiyas-2-3-4.md)
 
 ---
 
@@ -20,7 +20,7 @@
 
 الْأَوَّلُ: الْمُؤَلَّفُ مِنْ مُوجَبَتَيْنِ كُلَّيَّتيْنِ، يُنْتِجُ مُوجَبَةً كُلِّيَّةً، نَحْوُ: كُلُّ إِنْسَانٍ حَيَوَانٌ، وَكُلُّ حَيَوَانٍ حَسَّاسٌ؛ فَكُلُّ إِنْسَانٍ حَسَّاسٌ.
 
-وَالثَّانِي: مِنْ مُوجَبَةٍ كُلِّيَّةِ صُغْرَى، وَسَالِبَةٍ كُلِّيَةِ كُبْرَى، يُنْتِجُ سَالِبَةً كُلَّّيَّةً، نَحْوُ: كُلُّ إِنْسَانٍ حَيَوَانٌ، وَلَا شَيْءَ مِنَ الْحَيَوَانِ بِجَمَادٍ؛ فَلَا شَيْءَ مِنَ الْإِنْسَانِ بِجَمَادٍ.
+وَالثَّانِي: مِنْ مُوجَبَةٍ كُلِّيَّةِ صُغْرَى، وَسَالِبَةٍ كُلِّيَةِ كُبْرَى، يُنْتِجُ سَالِبَةً كُلَّّيَّةً، نَحْوُ: كُلُّ إِنْسَانٍ حَيَوَانٌ، وَلَا شَيْءَ مِنَ الْحَيَوَانِ بِجَمَادٍ؛ فَلَا شَيْءَ مِنَ الْإِنْسَانِ بِجَمَادٍ.
 
 وَالثَّالِثُ: مِنْ مُوجَبَةٍ جُزْئِيَّةٍ صُغْرَى، وَمُوجَبَةٍ كُلِّيَّةٍ كُبْرَى، يُنْتِجُ مُوجَبَةً جُزْئِيَّةٌ، نَحْوُ: بَعْضُ الْحَيَوَانِ إِنْسَانٌ، وَكُلُّ إِنْسَانٍ نَاطِقٌ؛ فَبَعْضُ الْحَيَوَانِ نَاطِقٌ.
 
@@ -182,4 +182,4 @@ flowchart TD
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 17. عكس النقيض وأحكامه](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/17-aks-al-naqid.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 19. الأشكال الثلاثة الباقية ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/19-ashkal-al-qiyas-2-3-4.md)
+[⏮️ മുൻ അധ്യായം: 17. عكس النقيض وأحكامه](17-aks-al-naqid.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 19. الأشكال الثلاثة الباقية ⏭️](19-ashkal-al-qiyas-2-3-4.md)

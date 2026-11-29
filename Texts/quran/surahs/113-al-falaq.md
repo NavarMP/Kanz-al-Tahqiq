@@ -4,7 +4,7 @@ name_arabic: "الفَلَق"
 name_transliterated: "Al-Falaq"
 name_english: "The Daybreak"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 20
 total_verses: 5
 juz: [30]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ الفَلَق** (Al-Falaq - The Daybreak)
 
-**رقم السورة**: 113 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 5 | **ترتيب النزول**: 20 | **الجزء**: 30 | **الصفحة**: 604
+**رقم السورة**: 113 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 5 | **ترتيب النزول**: 20 | **الجزء**: 30 | **الصفحة**: 604
 
-[⬅️ السورة السابقة: الإِخْلَاص (Al-Ikhlāṣ)](112-al-ikhlas.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: النَّاس (An-Nās) ➡️](114-an-nas.md)
+[⬅️ السورة السابقة: الإِخْلَاص (Al-Ikhlāṣ)](112-al-ikhlas.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: النَّاس (An-Nās) ➡️](114-an-nas.md)
 
 ---
 
@@ -51,6 +51,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الإِخْلَاص](112-al-ikhlas.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-113) • [السورة التالية: النَّاس ➡️](114-an-nas.md)
+[⬅️ السورة السابقة: الإِخْلَاص](112-al-ikhlas.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-113) • [السورة التالية: النَّاس ➡️](114-an-nas.md)
 
 </div>

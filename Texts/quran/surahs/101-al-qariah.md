@@ -4,7 +4,7 @@ name_arabic: "القَارِعَة"
 name_transliterated: "Al-Qāri‘ah"
 name_english: "The Calamity"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 30
 total_verses: 11
 juz: [30]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ القَارِعَة** (Al-Qāri‘ah - The Calamity)
 
-**رقم السورة**: 101 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 11 | **ترتيب النزول**: 30 | **الجزء**: 30 | **الصفحة**: 600
+**رقم السورة**: 101 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 11 | **ترتيب النزول**: 30 | **الجزء**: 30 | **الصفحة**: 600
 
-[⬅️ السورة السابقة: العَادِيَات (Al-‘Ādiyāt)](100-al-adiyat.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: التَّكَاثُر (At-Takāthur) ➡️](102-at-takathur.md)
+[⬅️ السورة السابقة: العَادِيَات (Al-‘Ādiyāt)](100-al-adiyat.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: التَّكَاثُر (At-Takāthur) ➡️](102-at-takathur.md)
 
 ---
 
@@ -51,6 +51,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: العَادِيَات](100-al-adiyat.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-101) • [السورة التالية: التَّكَاثُر ➡️](102-at-takathur.md)
+[⬅️ السورة السابقة: العَادِيَات](100-al-adiyat.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-101) • [السورة التالية: التَّكَاثُر ➡️](102-at-takathur.md)
 
 </div>

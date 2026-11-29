@@ -4,7 +4,7 @@ name_arabic: "الفِيل"
 name_transliterated: "Al-Fīl"
 name_english: "The Elephant"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 19
 total_verses: 5
 juz: [30]
@@ -19,7 +19,7 @@ sajdah_verses: []
 
 **سُورَةُ الفِيل** (Al-Fīl - The Elephant)
 
-**رقم السورة**: 105 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 5 | **ترتيب النزول**: 19 | **الجزء**: 30 | **الصفحة**: 601
+**رقم السورة**: 105 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 5 | **ترتيب النزول**: 19 | **الجزء**: 30 | **الصفحة**: 601
 
 [⬅️ السورة السابقة: الهُمَزَة (Al-Humazah)](104-al-humazah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: قُرَيْش (Quraysh) ➡️](106-quraysh.md)
 

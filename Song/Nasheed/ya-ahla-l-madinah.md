@@ -11,7 +11,7 @@
 | **ശീർഷകം (Title)** | يَا أَهْلَ الْمَدِينَةْ فِينَ نَرُوحْ بِحَالِنَا / *Yā Ahla-l-Madīnah Fēn Nerūḥ Bi-ḥālinā* |
 | **രചന (Lyricist / Poet)** | السيد المحب غازي ضاهر (Sayyid Ghazi Dhaher) |
 | **ആലപനം (Vocalist)** | الحافظ قمر الدين إرناكولام (Hafiz Qamarudeen Eranakulam) |
-| **ഓഡിയോ റഫറൻസ് (Audio)** | [Super+Nasheed+Hafiz+Qamarudeen+Eranakulam [5pCtG5QlDpQ].mp3](Super+Nasheed+Hafiz+Qamarudeen+Eranakulam%20%5B5pCtG5QlDpQ%5D.mp3) |
+| **ഓഡിയോ റഫറൻസ് (Audio)** | Hafiz Qamarudeen Eranakulam — [YouTube (`5pCtG5QlDpQ`)](https://www.youtube.com/watch?v=5pCtG5QlDpQ) |
 | **യൂട്യൂബ് ഐഡി (YouTube ID)** | [`5pCtG5QlDpQ`](https://www.youtube.com/watch?v=5pCtG5QlDpQ) (Abu Rufaida Media) |
 | **സാഹിത്യ രൂപം (Genre)** | മദ്‌ഹുർറസൂൽ ﷺ / ഇൻശാദ് (المدائح النبوية الشريفة / الشوق إلى طيبة) |
 | **ഭാഷാ ശൈലി (Dialect & Register)** | ശാമി-മദ്‌ഹ് പാരമ്പര്യത്തിലെ മാധുര്യമുള്ള അറബിക് കവിതാശൈലി (الشامية العذبة الممزوجة بالفصحى) |

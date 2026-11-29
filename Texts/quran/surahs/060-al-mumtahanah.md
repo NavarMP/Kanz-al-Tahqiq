@@ -4,7 +4,7 @@ name_arabic: "المُمْتَحَنَة"
 name_transliterated: "Al-Mumtaḥanah"
 name_english: "She That Is to Be Examined"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 91
 total_verses: 13
 juz: [28]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ المُمْتَحَنَة** (Al-Mumtaḥanah - She That Is to Be Examined)
 
-**رقم السورة**: 60 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 13 | **ترتيب النزول**: 91 | **الجزء**: 28 | **الصفحة**: 549-551
+**رقم السورة**: 60 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 13 | **ترتيب النزول**: 91 | **الجزء**: 28 | **الصفحة**: 549-551
 
-[⬅️ السورة السابقة: الحَشْر (Al-Ḥashr)](059-al-hashr.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الصَّفّ (Aṣ-Ṣaff) ➡️](061-as-saff.md)
+[⬅️ السورة السابقة: الحَشْر (Al-Ḥashr)](059-al-hashr.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الصَّفّ (Aṣ-Ṣaff) ➡️](061-as-saff.md)
 
 ---
 
@@ -77,6 +77,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الحَشْر](059-al-hashr.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-060) • [السورة التالية: الصَّفّ ➡️](061-as-saff.md)
+[⬅️ السورة السابقة: الحَشْر](059-al-hashr.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-060) • [السورة التالية: الصَّفّ ➡️](061-as-saff.md)
 
 </div>

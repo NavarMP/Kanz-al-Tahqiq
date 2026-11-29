@@ -14,9 +14,9 @@ Welcome to **The Master Orator’s Compendium**, a definitive, scholarly, and ae
 
 | Language | Master Document | Highlights & Focus |
 |---|---|---|
-| **English** | [English Master Sheet](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/speech/English/master-speech-intros-and-outros.md) | Triadic cadences, rhetorical colons, competitive elocution hooks, intellectual rigor, emotional resonance. |
-| **മലയാളം** | [Malayalam Master Sheet](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/speech/Malayalam/master-speech-intros-and-outros.md) | ക്ലാസിക്കൽ ദർസ് സാഹിത്യ പ്രൗഢി, ഹൃദയഹാരിയായ ഭാവങ്ങൾ, സദസ്സിനെ പ്രകമ്പനം കൊള്ളിക്കുന്ന വിപ്ലവ വരികൾ. |
-| **العربية** | [Arabic Master Sheet](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/speech/Arabic/master-speech-intros-and-outros.md) | الفَصَاحَةُ وَالبَلَاغَةُ العَالِيَةُ، السَّجْعُ الرَّصِينُ، التَّشْكِيلُ التَّامُّ، دِيبَاجَاتُ صَفْوَةِ العُقُولِ. |
+| **English** | [English Master Sheet](English/master-speech-intros-and-outros.md) | Triadic cadences, rhetorical colons, competitive elocution hooks, intellectual rigor, emotional resonance. |
+| **മലയാളം** | [Malayalam Master Sheet](Malayalam/master-speech-intros-and-outros.md) | ക്ലാസിക്കൽ ദർസ് സാഹിത്യ പ്രൗഢി, ഹൃദയഹാരിയായ ഭാവങ്ങൾ, സദസ്സിനെ പ്രകമ്പനം കൊള്ളിക്കുന്ന വിപ്ലവ വരികൾ. |
+| **العربية** | [Arabic Master Sheet](Arabic/master-speech-intros-and-outros.md) | الفَصَاحَةُ وَالبَلَاغَةُ العَالِيَةُ، السَّجْعُ الرَّصِينُ، التَّشْكِيلُ التَّامُّ، دِيبَاجَاتُ صَفْوَةِ العُقُولِ. |
 
 ---
 
@@ -123,6 +123,6 @@ Here is how the user's opening concept is elevated across all three linguistic t
 
 ## 📂 Quick-Access File Registry
 
-* [English Master Sheet](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/speech/English/master-speech-intros-and-outros.md)
-* [Malayalam Master Sheet](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/speech/Malayalam/master-speech-intros-and-outros.md)
-* [Arabic Master Sheet](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/speech/Arabic/master-speech-intros-and-outros.md)
+* [English Master Sheet](English/master-speech-intros-and-outros.md)
+* [Malayalam Master Sheet](Malayalam/master-speech-intros-and-outros.md)
+* [Arabic Master Sheet](Arabic/master-speech-intros-and-outros.md)

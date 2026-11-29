@@ -2,7 +2,7 @@
 ## കർമ്മമുള്ളതും കർമ്മമില്ലാത്തതുമായ ക്രിയകളും തഅ്ദിയ്യത്തിന്റെ രീതികളും — Verbal Transitivity & Intransitivity: Syntactic Scope & Causative Shifts
 
 <!-- Top Navigation Bar -->
-[⬅️ മുൻ അധ്യായം: 05. الرباعي المجرد والمزيد](file:///Users/apple/Desktop/docs/Kanz-al-Tahqiq/Kanz-al-Tahqiq-pub/Texts/Sarf/zanjan/Notes/Chapters/05-al-rubai-al-mujarrad-wal-mulhaq.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs/Kanz-al-Tahqiq/Kanz-al-Tahqiq-pub/Texts/Sarf/zanjan/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 07. تصريف الفعل الماضي ⏭️](#)
+[⬅️ മുൻ അധ്യായം: 05. الرباعي المجرد والمزيد](05-al-rubai-al-mujarrad-wal-mulhaq.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 07. تصريف الفعل الماضي ⏭️](#)
 
 ---
 

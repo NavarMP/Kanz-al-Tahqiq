@@ -4,7 +4,7 @@ name_arabic: "سَبَأ"
 name_transliterated: "Saba’"
 name_english: "Sheba"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 58
 total_verses: 54
 juz: [22]
@@ -19,7 +19,7 @@ sajdah_verses: []
 
 **سُورَةُ سَبَأ** (Saba’ - Sheba)
 
-**رقم السورة**: 34 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 54 | **ترتيب النزول**: 58 | **الجزء**: 22 | **الصفحة**: 428-434
+**رقم السورة**: 34 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 54 | **ترتيب النزول**: 58 | **الجزء**: 22 | **الصفحة**: 428-434
 
 [⬅️ السورة السابقة: الأَحْزَاب (Al-Aḥzāb)](033-al-ahzab.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: فَاطِر (Fāṭir) ➡️](035-fatir.md)
 

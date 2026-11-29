@@ -2,7 +2,7 @@
 ## സ്വറഫ് ശാസ്ത്രത്തിന്റെ 10 പ്രമാണങ്ങളും ഉത്ഭവചരിത്രവും — Epistemology, History & The 10 Canonical Principles of Ṣarf
 
 <!-- Top Navigation Bar -->
-[📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs/Kanz-al-Tahqiq/Kanz-al-Tahqiq-pub/Texts/Sarf/zanjan/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 02. خطبة المتن وحقيقة التصريف ⏭️](file:///Users/apple/Desktop/docs/Kanz-al-Tahqiq/Kanz-al-Tahqiq-pub/Texts/Sarf/zanjan/Notes/Chapters/02-khutbah-wa-haqiqat-tasrif.md)
+[📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 02. خطبة المتن وحقيقة التصريف ⏭️](02-khutbah-wa-haqiqat-tasrif.md)
 
 ---
 

@@ -1,10 +1,10 @@
 ---
 surah_number: 26
-name_arabic: "الشُّعَرَاء"
+name_arabic: "الشُّعَرَاء"
 name_transliterated: "Ash-Shu‘arā’"
 name_english: "The Poets"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 47
 total_verses: 227
 juz: [19]
@@ -12,16 +12,16 @@ pages: [367, 376]
 sajdah_verses: []
 ---
 
-# سُورَةُ الشُّعَرَاء
+# سُورَةُ الشُّعَرَاء
 ### Ash-Shu‘arā’ — The Poets
 
 <div align="center">
 
-**سُورَةُ الشُّعَرَاء** (Ash-Shu‘arā’ - The Poets)
+**سُورَةُ الشُّعَرَاء** (Ash-Shu‘arā’ - The Poets)
 
-**رقم السورة**: 26 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 227 | **ترتيب النزول**: 47 | **الجزء**: 19 | **الصفحة**: 367-376
+**رقم السورة**: 26 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 227 | **ترتيب النزول**: 47 | **الجزء**: 19 | **الصفحة**: 367-376
 
-[⬅️ السورة السابقة: الفُرْقَان (Al-Furqān)](025-al-furqan.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: النَّمْل (An-Naml) ➡️](027-an-naml.md)
+[⬅️ السورة السابقة: الفُرْقَان (Al-Furqān)](025-al-furqan.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: النَّمْل (An-Naml) ➡️](027-an-naml.md)
 
 ---
 
@@ -168,6 +168,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الفُرْقَان](025-al-furqan.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-026) • [السورة التالية: النَّمْل ➡️](027-an-naml.md)
+[⬅️ السورة السابقة: الفُرْقَان](025-al-furqan.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-026) • [السورة التالية: النَّمْل ➡️](027-an-naml.md)
 
 </div>

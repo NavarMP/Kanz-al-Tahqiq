@@ -4,7 +4,7 @@ name_arabic: "الإِنْسَان"
 name_transliterated: "Al-Insān"
 name_english: "Man"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 98
 total_verses: 31
 juz: [29]
@@ -19,7 +19,7 @@ sajdah_verses: []
 
 **سُورَةُ الإِنْسَان** (Al-Insān - Man)
 
-**رقم السورة**: 76 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 31 | **ترتيب النزول**: 98 | **الجزء**: 29 | **الصفحة**: 578-580
+**رقم السورة**: 76 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 31 | **ترتيب النزول**: 98 | **الجزء**: 29 | **الصفحة**: 578-580
 
 [⬅️ السورة السابقة: القِيَامَة (Al-Qiyāmah)](075-al-qiyamah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: المُرْسَلَات (Al-Mursalāt) ➡️](077-al-mursalat.md)
 

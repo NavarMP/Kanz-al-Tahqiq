@@ -2,7 +2,7 @@
 ## അഞ്ച് ശാസ്ത്രശാഖകൾ — The Five Arts: Epistemic Matter of Syllogisms (Demonstration to Sophistry)
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 22. الاستقراء والتمثيل](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/22-al-istiqra-wal-tamthil.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 24. خاتمة المتن والموجز العام ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/24-khatimat-al-kitab.md)
+[⏮️ മുൻ അധ്യായം: 22. الاستقراء والتمثيل](22-al-istiqra-wal-tamthil.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 24. خاتمة المتن والموجز العام ⏭️](24-khatimat-al-kitab.md)
 
 ---
 
@@ -141,4 +141,4 @@ flowchart TD
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 22. الاستقراء والتمثيل](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/22-al-istiqra-wal-tamthil.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 24. خاتمة المتن والموجز العام ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/24-khatimat-al-kitab.md)
+[⏮️ മുൻ അധ്യായം: 22. الاستقراء والتمثيل](22-al-istiqra-wal-tamthil.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 24. خاتمة المتن والموجز العام ⏭️](24-khatimat-al-kitab.md)

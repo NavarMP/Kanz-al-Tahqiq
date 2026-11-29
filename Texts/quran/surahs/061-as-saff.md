@@ -1,10 +1,10 @@
 ---
 surah_number: 61
-name_arabic: "الصَّفّ"
+name_arabic: "الصَّفّ"
 name_transliterated: "Aṣ-Ṣaff"
 name_english: "The Ranks"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 109
 total_verses: 14
 juz: [28]
@@ -12,14 +12,14 @@ pages: [551, 552]
 sajdah_verses: []
 ---
 
-# سُورَةُ الصَّفّ
+# سُورَةُ الصَّفّ
 ### Aṣ-Ṣaff — The Ranks
 
 <div align="center">
 
-**سُورَةُ الصَّفّ** (Aṣ-Ṣaff - The Ranks)
+**سُورَةُ الصَّفّ** (Aṣ-Ṣaff - The Ranks)
 
-**رقم السورة**: 61 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 14 | **ترتيب النزول**: 109 | **الجزء**: 28 | **الصفحة**: 551-552
+**رقم السورة**: 61 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 14 | **ترتيب النزول**: 109 | **الجزء**: 28 | **الصفحة**: 551-552
 
 [⬅️ السورة السابقة: المُمْتَحَنَة (Al-Mumtaḥanah)](060-al-mumtahanah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الجُمُعَة (Al-Jumu‘ah) ➡️](062-al-jumuah.md)
 

@@ -1,10 +1,10 @@
 ---
 surah_number: 91
-name_arabic: "الشَّمْس"
+name_arabic: "الشَّمْس"
 name_transliterated: "Ash-Shams"
 name_english: "The Sun"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 26
 total_verses: 15
 juz: [30]
@@ -12,16 +12,16 @@ pages: [595, 595]
 sajdah_verses: []
 ---
 
-# سُورَةُ الشَّمْس
+# سُورَةُ الشَّمْس
 ### Ash-Shams — The Sun
 
 <div align="center">
 
-**سُورَةُ الشَّمْس** (Ash-Shams - The Sun)
+**سُورَةُ الشَّمْس** (Ash-Shams - The Sun)
 
-**رقم السورة**: 91 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 15 | **ترتيب النزول**: 26 | **الجزء**: 30 | **الصفحة**: 595
+**رقم السورة**: 91 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 15 | **ترتيب النزول**: 26 | **الجزء**: 30 | **الصفحة**: 595
 
-[⬅️ السورة السابقة: البَلَد (Al-Balad)](090-al-balad.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: اللَّيْل (Al-Layl) ➡️](092-al-layl.md)
+[⬅️ السورة السابقة: البَلَد (Al-Balad)](090-al-balad.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: اللَّيْل (Al-Layl) ➡️](092-al-layl.md)
 
 ---
 
@@ -51,6 +51,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: البَلَد](090-al-balad.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-091) • [السورة التالية: اللَّيْل ➡️](092-al-layl.md)
+[⬅️ السورة السابقة: البَلَد](090-al-balad.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-091) • [السورة التالية: اللَّيْل ➡️](092-al-layl.md)
 
 </div>

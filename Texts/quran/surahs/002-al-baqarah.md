@@ -4,7 +4,7 @@ name_arabic: "البَقَرَة"
 name_transliterated: "Al-Baqarah"
 name_english: "The Cow"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 87
 total_verses: 286
 juz: [1, 2, 3]
@@ -19,7 +19,7 @@ sajdah_verses: []
 
 **سُورَةُ البَقَرَة** (Al-Baqarah - The Cow)
 
-**رقم السورة**: 2 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 286 | **ترتيب النزول**: 87 | **الجزء**: 1, 2, 3 | **الصفحة**: 2-49
+**رقم السورة**: 2 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 286 | **ترتيب النزول**: 87 | **الجزء**: 1, 2, 3 | **الصفحة**: 2-49
 
 [⬅️ السورة السابقة: الفَاتِحَة (Al-Fātiḥah)](001-al-fatihah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: آلِ عِمْرَان (Āli ‘Imrān) ➡️](003-ali-imran.md)
 

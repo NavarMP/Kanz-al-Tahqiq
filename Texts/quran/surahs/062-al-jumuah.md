@@ -4,7 +4,7 @@ name_arabic: "الجُمُعَة"
 name_transliterated: "Al-Jumu‘ah"
 name_english: "Friday"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 110
 total_verses: 11
 juz: [28]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ الجُمُعَة** (Al-Jumu‘ah - Friday)
 
-**رقم السورة**: 62 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 11 | **ترتيب النزول**: 110 | **الجزء**: 28 | **الصفحة**: 553-554
+**رقم السورة**: 62 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 11 | **ترتيب النزول**: 110 | **الجزء**: 28 | **الصفحة**: 553-554
 
-[⬅️ السورة السابقة: الصَّفّ (Aṣ-Ṣaff)](061-as-saff.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: المُنَافِقُون (Al-Munāfiqūn) ➡️](063-al-munafiqun.md)
+[⬅️ السورة السابقة: الصَّفّ (Aṣ-Ṣaff)](061-as-saff.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: المُنَافِقُون (Al-Munāfiqūn) ➡️](063-al-munafiqun.md)
 
 ---
 
@@ -64,6 +64,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الصَّفّ](061-as-saff.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-062) • [السورة التالية: المُنَافِقُون ➡️](063-al-munafiqun.md)
+[⬅️ السورة السابقة: الصَّفّ](061-as-saff.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-062) • [السورة التالية: المُنَافِقُون ➡️](063-al-munafiqun.md)
 
 </div>

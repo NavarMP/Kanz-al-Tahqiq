@@ -1,10 +1,10 @@
 ---
 surah_number: 78
-name_arabic: "النَّبَأ"
+name_arabic: "النَّبَأ"
 name_transliterated: "An-Naba’"
 name_english: "The Tidings"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 80
 total_verses: 40
 juz: [30]
@@ -12,16 +12,16 @@ pages: [582, 583]
 sajdah_verses: []
 ---
 
-# سُورَةُ النَّبَأ
+# سُورَةُ النَّبَأ
 ### An-Naba’ — The Tidings
 
 <div align="center">
 
-**سُورَةُ النَّبَأ** (An-Naba’ - The Tidings)
+**سُورَةُ النَّبَأ** (An-Naba’ - The Tidings)
 
-**رقم السورة**: 78 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 40 | **ترتيب النزول**: 80 | **الجزء**: 30 | **الصفحة**: 582-583
+**رقم السورة**: 78 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 40 | **ترتيب النزول**: 80 | **الجزء**: 30 | **الصفحة**: 582-583
 
-[⬅️ السورة السابقة: المُرْسَلَات (Al-Mursalāt)](077-al-mursalat.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: النَّازِعَات (An-Nāzi‘āt) ➡️](079-an-naziat.md)
+[⬅️ السورة السابقة: المُرْسَلَات (Al-Mursalāt)](077-al-mursalat.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: النَّازِعَات (An-Nāzi‘āt) ➡️](079-an-naziat.md)
 
 ---
 
@@ -64,6 +64,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: المُرْسَلَات](077-al-mursalat.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-078) • [السورة التالية: النَّازِعَات ➡️](079-an-naziat.md)
+[⬅️ السورة السابقة: المُرْسَلَات](077-al-mursalat.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-078) • [السورة التالية: النَّازِعَات ➡️](079-an-naziat.md)
 
 </div>

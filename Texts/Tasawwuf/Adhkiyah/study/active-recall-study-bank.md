@@ -23,8 +23,8 @@
 ### Q1: Can a seeker attain Ḥaqīqah while bypassing the rules of Sharīʿah?
 **Analysis:**  
 In classical Ahl al-Sunnah Sufism as articulated by Makhdūm I (Bayts 9–10):
-> مَنْ رَامَ دُرًّا لِلسَّفِينَةِ يَرْكَبُ — وَيَغُوصُ بَحْرًا ثُمَّ دُرًّا حَصَّلَا  
-> وَكَذَا الطَّرِيقَةُ وَالْحَقِيقَةُ يَا أَخِي — مِنْ غَيْرِ فِعْلِ شَرِيعَةٍ لَنْ تَحْصُلَا
+> مَنْ رَامَ دُرًّا لِلسَّفِينَةِ يَرْكَبُ — وَيَغُوصُ بَحْرًا ثُمَّ دُرًّا حَصَّلَا  
+> وَكَذَا الطَّرِيقَةُ وَالْحَقِيقَةُ يَا أَخِي — مِنْ غَيْرِ فِعْلِ شَرِيعَةٍ لَنْ تَحْصُلَا
 
 It is categorically impossible. Whoever claims spiritual arrival (*Wusūl*) while abandoning prayer, fasting, or lawful boundaries is an apostate or heretic (*Zindīq*). Sharīʿah is the vessel without which the traveler drowns in the sea of delusion.
 

@@ -1,10 +1,10 @@
 ---
 surah_number: 69
-name_arabic: "الحَاقَّة"
+name_arabic: "الحَاقَّة"
 name_transliterated: "Al-Ḥāqqah"
 name_english: "The Inevitable"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 78
 total_verses: 52
 juz: [29]
@@ -12,14 +12,14 @@ pages: [566, 568]
 sajdah_verses: []
 ---
 
-# سُورَةُ الحَاقَّة
+# سُورَةُ الحَاقَّة
 ### Al-Ḥāqqah — The Inevitable
 
 <div align="center">
 
-**سُورَةُ الحَاقَّة** (Al-Ḥāqqah - The Inevitable)
+**سُورَةُ الحَاقَّة** (Al-Ḥāqqah - The Inevitable)
 
-**رقم السورة**: 69 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 52 | **ترتيب النزول**: 78 | **الجزء**: 29 | **الصفحة**: 566-568
+**رقم السورة**: 69 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 52 | **ترتيب النزول**: 78 | **الجزء**: 29 | **الصفحة**: 566-568
 
 [⬅️ السورة السابقة: القَلَم (Al-Qalam)](068-al-qalam.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: المَعَارِج (Al-Ma‘ārij) ➡️](070-al-maarij.md)
 

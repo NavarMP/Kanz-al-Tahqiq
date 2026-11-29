@@ -1,0 +1,66 @@
+# Kanz al-Taḥqīq
+
+> A public, text-first multilingual Islamic digital humanities archive (Arabic, English, and Malayalam) containing vocalized classical texts, translations, study notes, Qurʾān and Adhkār editions, essays, speeches, and scholastic debates.
+
+Kanz al-Taḥqīq keeps primary source texts (*Mutūn*), translations, study aids, and contemporary speeches or essays in distinct, verifiable Markdown files with right-to-left (RTL) Arabic isolation, complete diacritics (*Tashkīl*), and canonical source links (Quran.com, Sunnah.com, Shamela.ws, AlDiwan.net, and AdabWorld.com). Check each document's own provenance notes before citing, as some working transcriptions (such as `Texts/Sarf/`) and preliminary translations remain under review and no repository-wide `LICENSE` file has been added yet.
+
+## Core Documentation & Standards
+
+- [README](README.md): Project overview, vision, editorial layer model, collection directory map, provenance notes, and licensing status.
+- [AGENTS](AGENTS.md): Operational instructions, intent routing, synchronized file pairs, validation commands, and Git/PR guidelines for AI coding agents.
+- [Editorial Skill (SKILL.md)](SKILL.md): Authoritative digital humanities standards for RTL wrappers, *Tashkīl*, citation formatting, 5-column trilingual lexicons, Mermaid diagrams, and quiz banks (synchronized with `.agents/skills/kanz-al-tahqiq/SKILL.md`).
+- [Transliteration Master Sheet](TRANSLITERATION_MASTER_SHEET.md): Complete Arabic–English romanization standard (ALA-LC-compatible `al-`, pausal `-ah` / construct `-at`, `ʾ` `U+02BE`, `ʿ` `U+02BF`, Unicode NFC).
+- [Master Prompt Engineering Playbook](PROMPT_MASTER_SHEET.md): 15 structured prompt templates for PDF ingestion, Markdown authoring, `.docx` formatting, and classical editions.
+- [Copilot Instructions](.github/copilot-instructions.md): Concise IDE quick reference for project layout, verification commands, and editorial rules.
+
+## Skill References & Audio Pipeline
+
+- [Citation & Provenance Standards](.agents/skills/kanz-al-tahqiq/references/citation_and_provenance.md): Syntax and URL rules for Qurʾān, Ḥadīth, Shamela, poetic *shawāhid*, and philosophical references.
+- [RTL Markdown & Typography Guidelines](.agents/skills/kanz-al-tahqiq/references/rtl_markdown_guidelines.md): HTML RTL containers, mixed-script isolation, tables, and KaTeX LTR separation.
+- [Trilingual Terminology Map](.agents/skills/kanz-al-tahqiq/references/trilingual_terminology_map.md): Core Arabic–English–Malayalam glossary across Manṭiq, Fiqh, Naḥw, and Balāghah.
+- [Classical Arabic Poetic Meters](.agents/skills/kanz-al-tahqiq/references/poetic_meters_arud.md): Overview and mnemonic keys for the 16 classical *ʿArūḍ* meters.
+- [Kanz Vocal Arts Skill](.agents/skills/kanz-vocal-arts/SKILL.md): Studio TTS synthesis and FFmpeg DSP mastering pipeline (`HOW_TO_USE.md` has step-by-step playbooks).
+
+## Primary Scriptural & Devotional Texts
+
+- [Texts Library Index](Texts/README.md): Arabic overview of the classical study library.
+- [The Holy Qurʾān (README)](Texts/quran/README.md): Uthmani script derived from Tanzil across 114 surah files (`surahs/`), [Surah Index](Texts/quran/INDEX.md), and [604-Page Medina Mushaf Index](Texts/quran/PAGES.md).
+- [Adhkār & Awrād Compendium](Texts/Adhkar-wa-Awrad/README.md): Canonical litanies, Rātibs, Ḥizbs, Ṣalawāt, and prophetic supplications across 12 categories (`INDEX.md` links all 69 files).
+- [Dīwān Khuṭab Ibn Nubātah](Texts/khutuba/khutuba-al-nubatiyah.md): Vocalized sermon anthology transcribed from the 2012 Kuwait Ministry of Awqaf edition.
+
+## Classical Study Texts & Commentaries
+
+- [Fatḥ al-Muʿīn (Arabic)](Texts/Fiqh/fath-al-muin/fath-al-muin.md): Shāfiʿī jurisprudence matn (Shamela 11327) paired with [preliminary Malayalam translation](Texts/Fiqh/fath-al-muin/fath-al-muin-ml.md), [study notes](Texts/Fiqh/fath-al-muin/Notes/Fath-al-Muin-Study-Note-Ar-Ml.md), and [trilingual glossary](Texts/Fiqh/fath-al-muin/Notes/Fath-al-Muin-Glossary-Ar-Ml-En.md).
+- [Taṣrīḥ al-Manṭiq (Arabic)](Texts/Mantiq/tasrih-al-mantiq/Tasrih-al-mantiq.md): Traditional Islamic logic manual with [English](Texts/Mantiq/tasrih-al-mantiq/Tasrih-al-Mantiq-En.md) and [Malayalam](Texts/Mantiq/tasrih-al-mantiq/Tasrih-al-Mantiq-ml.md) editions, [English study guide](Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-note-En.md), [complete glossary](Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-Complete-Glossary.md), and [24 chapter notes](Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md).
+- [Alfiyyah Ibn Mālik (Arabic)](Texts/Nahw/alfiyyah/alfiyyah-ibn-malik.md): Classical grammar poem with [Malayalam edition](Texts/Nahw/alfiyyah/alfiyyah-ibn-malik-ml.md), [82 chapter index](Texts/Nahw/alfiyyah/chapters/README.md), [Sharḥ al-Makhdūmayn study sheet](Texts/Nahw/alfiyyah/Sharh/Sharh-alfiyyah-by-makhdumayn.md), and [Sharḥ shawāhid](Texts/Nahw/alfiyyah/Sharh/shawahid-sharh-al-makhdumayn.md).
+- [Al-Balāghah al-Wāḍiḥah](Texts/Balagha/Balaghat-al-wadhihah/balagha-al-wadhihah.md): Rhetoric text with [680-unit poetic shawāhid index](Texts/Balagha/Balaghat-al-wadhihah/poems/README.md) and [Qawāʿid al-Balāghah](Texts/Balagha/qawaid-al-balagha/qawaid-al-balagha.md).
+- [Hidāyat al-Adhkiyāʾ](Texts/Tasawwuf/Adhkiyah/README.md): Didactic Taṣawwuf poem by Zayn al-Dīn al-Makhdūm I with [Arabic text](Texts/Tasawwuf/Adhkiyah/hidayat-al-adhkiya.md), [Malayalam study edition](Texts/Tasawwuf/Adhkiyah/hidayat-al-adhkiya-ml.md), [188-verse index](Texts/Tasawwuf/Adhkiyah/INDEX.md), and [trilingual lexicon](Texts/Tasawwuf/Adhkiyah/study/trilingual-lexicon.md).
+- [Ṣarf Library Index](Texts/Sarf/README.md): Four Arabic morphology texts (*Mīzān*, *Ajnās al-Ṣughrā*, *Ajnās al-Kubrā*, *Zanjān*) tracked in [Source Coverage Ledger](Texts/Sarf/SOURCE_COVERAGE.md).
+- [Scholarly Favorites Vault](Texts/favorite/README.md): Curated collections of Qurʾānic Āyāt, Aḥādīth, classical poetry, scholar quotes, biographies, books, supplications, and linguistic gems.
+
+## Oratory, Debate, Essays & Literary Works
+
+- [Master Orator's Compendium](speech/MASTER_ORATORY_INTRO_OUTRO_COMPENDIUM.md): Trilingual speech introductions and conclusions alongside `speech/Arabic/`, `speech/English/`, and `speech/Malayalam/` scripts.
+- [Arabic Munāḍharah Pack (AI: Blessing or Threat? — FOR)](debate/arabic/ai-blessing-or-threat/MASTER-PACK.md): Complete Arabic debate dossier (`README.md` indexes stages `00`–`06`).
+- [Malayalam Munāḍharah Pack (AI: Blessing or Threat? — AGAINST)](debate/malayalam/AI-blessing-or-threat/MASTER-PACK.md): Complete Malayalam debate dossier with timed scripts, question bank, and audio drama script.
+- [English Essay: Lessons from Hijrah](Articles/English/lessons-from-hijrah.md) & [Malayalam Articles](Articles/Malayalam/): Periodical essays from *Insight Magazine*, *Darshanam*, and *Al-Asr*.
+- [Arabic Dramatic Dialogues (Ḥiwār)](Conversation/Arabic/saudi-finance-after-war-ar.md): Literary Arabic stage dialogues (`hiwar_nawar.md`, `hiwar_rashid.md`, `saudi-finance-after-war-ar.md`).
+- [Malayalam Poem: AI Kālam](Poem/Malayalam/ai-kaalam.md): Contemporary verse reflecting on AI and traditional sacred knowledge.
+- [Song & Nasheed Archive](Song/README.md): Arabic nasheeds and Urdu naʿts with vocalization and Malayalam transliteration.
+- [Word Fight Arabic](games/word-fight/arabic/README.md): Competition rules and verb corpus (`word-fight-arabic-master-sheet.md`).
+
+## Validation & Tooling Scripts
+
+- [RTL & Structure Linter](.agents/skills/kanz-al-tahqiq/scripts/validate_markdown_rtl.py): Checks RTL wrappers, HTML div balance, code fences, table pipes, empty links, page artifacts, and Arabic diacritic density.
+- [Citation Integrity Verifier](.agents/skills/kanz-al-tahqiq/scripts/validate_citations.py): Validates Quran.com bounds, Sunnah.com routes, and Shamela.ws book IDs against the canonical and disallowed catalogs.
+- [Transliteration Linter](scripts/lint_transliteration.py): Audits Unicode NFC normalization, `ʾ`/`ʿ` homoglyphs, `al-` hyphenation, and colloquial abbreviations.
+- [Poetic Meter Checker](.agents/skills/kanz-al-tahqiq/scripts/check_verse_meter.py) & [Verse Corpus Fixture](test_verses.py): Validates the 26-verse *shawāhid* corpus and lists the 16 classical Arabic meters.
+- [Multilingual DOCX Compiler](scripts/markdown_to_docx.py): Converts Markdown to `.docx` with Amiri (Arabic RTL), Manjari (Malayalam), and Georgia (English) styling.
+- [Qurʾān Integrity Suite](Texts/quran/scripts/verify_integrity.py), [Adhkār Citation Auditor](Texts/Adhkar-wa-Awrad/scripts/audit_adhkar_citations.py), and [Sharḥ Alfiyyah Verse Linter](Texts/Nahw/alfiyyah/scripts/lint_sharh_verses.py): Domain-specific verification scripts.
+
+## Optional
+
+- [Complete Single-File Qurʾān](Texts/quran/Quran-Complete.md): Combined 604-page Mushaf file (large single document; prefer `Texts/quran/surahs/` for individual surahs).
+- [Ṣarf Implementation Plan](Texts/Sarf/IMPLEMENTATION_PLAN.md) & [Mīzān Working OCR Text](Texts/Sarf/mizan/mizan.md): Ongoing OCR collation plan and working drafts pending line-by-line scan verification.
+- [Adhkiyah Repair Plan](Texts/Tasawwuf/Adhkiyah/IMPLEMENTATION_PLAN.md): Documentation of the *Hidāyat al-Adhkiyāʾ* text repair pass.
+- [Skill Templates](.agents/skills/kanz-al-tahqiq/examples/template_classical_matn.md): Reference starter templates for classical *Matn*, trilingual glossaries, speeches, and debate packs.

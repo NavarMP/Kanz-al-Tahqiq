@@ -1,10 +1,10 @@
 ---
 surah_number: 41
-name_arabic: "فُصِّلَت"
+name_arabic: "فُصِّلَت"
 name_transliterated: "Fuṣṣilat"
 name_english: "Explained in Detail"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 61
 total_verses: 54
 juz: [24, 25]
@@ -12,16 +12,16 @@ pages: [477, 482]
 sajdah_verses: [38]
 ---
 
-# سُورَةُ فُصِّلَت
+# سُورَةُ فُصِّلَت
 ### Fuṣṣilat — Explained in Detail
 
 <div align="center">
 
-**سُورَةُ فُصِّلَت** (Fuṣṣilat - Explained in Detail)
+**سُورَةُ فُصِّلَت** (Fuṣṣilat - Explained in Detail)
 
-**رقم السورة**: 41 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 54 | **ترتيب النزول**: 61 | **الجزء**: 24, 25 | **الصفحة**: 477-482
+**رقم السورة**: 41 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 54 | **ترتيب النزول**: 61 | **الجزء**: 24, 25 | **الصفحة**: 477-482
 
-[⬅️ السورة السابقة: غَافِر (Ghāfir)](040-ghafir.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الشُّورَى (Ash-Shūrā) ➡️](042-ash-shura.md)
+[⬅️ السورة السابقة: غَافِر (Ghāfir)](040-ghafir.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الشُّورَى (Ash-Shūrā) ➡️](042-ash-shura.md)
 
 ---
 
@@ -116,6 +116,6 @@ sajdah_verses: [38]
 
 ---
 
-[⬅️ السورة السابقة: غَافِر](040-ghafir.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-041) • [السورة التالية: الشُّورَى ➡️](042-ash-shura.md)
+[⬅️ السورة السابقة: غَافِر](040-ghafir.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-041) • [السورة التالية: الشُّورَى ➡️](042-ash-shura.md)
 
 </div>

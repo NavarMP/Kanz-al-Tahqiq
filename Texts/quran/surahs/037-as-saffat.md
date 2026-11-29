@@ -1,10 +1,10 @@
 ---
 surah_number: 37
-name_arabic: "الصَّافَّات"
+name_arabic: "الصَّافَّات"
 name_transliterated: "Aṣ-Ṣāffāt"
 name_english: "Those Ranged in Ranks"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 56
 total_verses: 182
 juz: [23]
@@ -12,14 +12,14 @@ pages: [446, 452]
 sajdah_verses: []
 ---
 
-# سُورَةُ الصَّافَّات
+# سُورَةُ الصَّافَّات
 ### Aṣ-Ṣāffāt — Those Ranged in Ranks
 
 <div align="center">
 
-**سُورَةُ الصَّافَّات** (Aṣ-Ṣāffāt - Those Ranged in Ranks)
+**سُورَةُ الصَّافَّات** (Aṣ-Ṣāffāt - Those Ranged in Ranks)
 
-**رقم السورة**: 37 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 182 | **ترتيب النزول**: 56 | **الجزء**: 23 | **الصفحة**: 446-452
+**رقم السورة**: 37 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 182 | **ترتيب النزول**: 56 | **الجزء**: 23 | **الصفحة**: 446-452
 
 [⬅️ السورة السابقة: يس (Yā Sīn)](036-ya-sin.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: ص (Ṣād) ➡️](038-sad.md)
 

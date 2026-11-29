@@ -2,7 +2,7 @@
 ## നിർദ്ദിഷ്ടവും അളവുചേർത്തതുമായ വ്യവസ്ഥാവാക്യങ്ങളും അവയുടെ സൂറുകളും — Quantified Conditionals & Quantifiers
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 13. القضايا الشرطية](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/13-al-qadaya-al-shartiyyah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 15. التناقض ووحداته الثمانية ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/15-al-tanaqud-wa-wahadat.md)
+[⏮️ മുൻ അധ്യായം: 13. القضايا الشرطية](13-al-qadaya-al-shartiyyah.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 15. التناقض ووحداته الثمانية ⏭️](15-al-tanaqud-wa-wahadat.md)
 
 ---
 
@@ -147,4 +147,4 @@ flowchart TD
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 13. القضايا الشرطية](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/13-al-qadaya-al-shartiyyah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 15. التناقض ووحداته الثمانية ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/15-al-tanaqud-wa-wahadat.md)
+[⏮️ മുൻ അധ്യായം: 13. القضايا الشرطية](13-al-qadaya-al-shartiyyah.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 15. التناقض ووحداته الثمانية ⏭️](15-al-tanaqud-wa-wahadat.md)

@@ -4,7 +4,7 @@ name_arabic: "الجِنّ"
 name_transliterated: "Al-Jinn"
 name_english: "The Jinn"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 40
 total_verses: 28
 juz: [29]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ الجِنّ** (Al-Jinn - The Jinn)
 
-**رقم السورة**: 72 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 28 | **ترتيب النزول**: 40 | **الجزء**: 29 | **الصفحة**: 572-573
+**رقم السورة**: 72 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 28 | **ترتيب النزول**: 40 | **الجزء**: 29 | **الصفحة**: 572-573
 
-[⬅️ السورة السابقة: نُوح (Nūḥ)](071-nuh.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: المُزَّمِّل (Al-Muzzammil) ➡️](073-al-muzzammil.md)
+[⬅️ السورة السابقة: نُوح (Nūḥ)](071-nuh.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: المُزَّمِّل (Al-Muzzammil) ➡️](073-al-muzzammil.md)
 
 ---
 
@@ -64,6 +64,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: نُوح](071-nuh.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-072) • [السورة التالية: المُزَّمِّل ➡️](073-al-muzzammil.md)
+[⬅️ السورة السابقة: نُوح](071-nuh.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-072) • [السورة التالية: المُزَّمِّل ➡️](073-al-muzzammil.md)
 
 </div>

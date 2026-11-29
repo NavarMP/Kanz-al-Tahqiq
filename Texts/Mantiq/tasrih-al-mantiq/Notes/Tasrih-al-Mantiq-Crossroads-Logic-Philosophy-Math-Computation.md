@@ -81,7 +81,7 @@ Where Frege distinguished between **Sense** (*Sinn* / المفهوم / *al-Mafh�
 
 ### 2.2 Semiotics: *al-Dalālah* and the Semiotic Triangle
 *Taṣrīḥ al-Manṭiq* introduces signification (*al-Dalālah* / ദ്യോതനം) as:
-$$\text{كَوْنُ الشَّيْءِ بِحَالَةٍ يَلْزَمُ مِنْ عِلْمِهِ الْعِلْمُ بِشَيْءٍ آخَرَ}$$
+$$\text{كَوْنُ الشَّيْءِ بِحَالَةٍ يَلْزَمُ مِنْ عِلْمِهِ الْعِلْمُ بِشَيْءٍ آخَرَ}$$
 *"A state of an entity such that knowledge of it necessarily yields knowledge of another entity."*
 
 ```mermaid

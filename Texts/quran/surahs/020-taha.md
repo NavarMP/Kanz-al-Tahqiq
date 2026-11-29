@@ -4,7 +4,7 @@ name_arabic: "طه"
 name_transliterated: "Ṭā Hā"
 name_english: "Ta-Ha"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 45
 total_verses: 135
 juz: [16]
@@ -19,7 +19,7 @@ sajdah_verses: []
 
 **سُورَةُ طه** (Ṭā Hā - Ta-Ha)
 
-**رقم السورة**: 20 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 135 | **ترتيب النزول**: 45 | **الجزء**: 16 | **الصفحة**: 312-321
+**رقم السورة**: 20 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 135 | **ترتيب النزول**: 45 | **الجزء**: 16 | **الصفحة**: 312-321
 
 [⬅️ السورة السابقة: مَرْيَم (Maryam)](019-maryam.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الأَنْبِيَاء (Al-Anbiyā’) ➡️](021-al-anbiya.md)
 

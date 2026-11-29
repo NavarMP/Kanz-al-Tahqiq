@@ -1,10 +1,10 @@
 ---
 surah_number: 93
-name_arabic: "الضُّحَى"
+name_arabic: "الضُّحَى"
 name_transliterated: "Aḍ-Ḍuḥā"
 name_english: "The Morning Brightness"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 11
 total_verses: 11
 juz: [30]
@@ -12,16 +12,16 @@ pages: [596, 596]
 sajdah_verses: []
 ---
 
-# سُورَةُ الضُّحَى
+# سُورَةُ الضُّحَى
 ### Aḍ-Ḍuḥā — The Morning Brightness
 
 <div align="center">
 
-**سُورَةُ الضُّحَى** (Aḍ-Ḍuḥā - The Morning Brightness)
+**سُورَةُ الضُّحَى** (Aḍ-Ḍuḥā - The Morning Brightness)
 
-**رقم السورة**: 93 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 11 | **ترتيب النزول**: 11 | **الجزء**: 30 | **الصفحة**: 596
+**رقم السورة**: 93 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 11 | **ترتيب النزول**: 11 | **الجزء**: 30 | **الصفحة**: 596
 
-[⬅️ السورة السابقة: اللَّيْل (Al-Layl)](092-al-layl.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الشَّرْح (Ash-Sharḥ) ➡️](094-ash-sharh.md)
+[⬅️ السورة السابقة: اللَّيْل (Al-Layl)](092-al-layl.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الشَّرْح (Ash-Sharḥ) ➡️](094-ash-sharh.md)
 
 ---
 
@@ -51,6 +51,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: اللَّيْل](092-al-layl.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-093) • [السورة التالية: الشَّرْح ➡️](094-ash-sharh.md)
+[⬅️ السورة السابقة: اللَّيْل](092-al-layl.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-093) • [السورة التالية: الشَّرْح ➡️](094-ash-sharh.md)
 
 </div>

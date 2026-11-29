@@ -4,7 +4,7 @@ name_arabic: "الأَنْعَام"
 name_transliterated: "Al-An‘ām"
 name_english: "The Cattle"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 55
 total_verses: 165
 juz: [7, 8]
@@ -19,7 +19,7 @@ sajdah_verses: []
 
 **سُورَةُ الأَنْعَام** (Al-An‘ām - The Cattle)
 
-**رقم السورة**: 6 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 165 | **ترتيب النزول**: 55 | **الجزء**: 7, 8 | **الصفحة**: 128-150
+**رقم السورة**: 6 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 165 | **ترتيب النزول**: 55 | **الجزء**: 7, 8 | **الصفحة**: 128-150
 
 [⬅️ السورة السابقة: المَائِدَة (Al-Mā’idah)](005-al-maidah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الأَعْرَاف (Al-A‘rāf) ➡️](007-al-araf.md)
 

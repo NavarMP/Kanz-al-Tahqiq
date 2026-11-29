@@ -4,7 +4,7 @@ name_arabic: "المُجَادَلَة"
 name_transliterated: "Al-Mujādilah"
 name_english: "The Pleading Woman"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 105
 total_verses: 22
 juz: [28]
@@ -19,7 +19,7 @@ sajdah_verses: []
 
 **سُورَةُ المُجَادَلَة** (Al-Mujādilah - The Pleading Woman)
 
-**رقم السورة**: 58 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 22 | **ترتيب النزول**: 105 | **الجزء**: 28 | **الصفحة**: 542-545
+**رقم السورة**: 58 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 22 | **ترتيب النزول**: 105 | **الجزء**: 28 | **الصفحة**: 542-545
 
 [⬅️ السورة السابقة: الحَدِيد (Al-Ḥadīd)](057-al-hadid.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الحَشْر (Al-Ḥashr) ➡️](059-al-hashr.md)
 

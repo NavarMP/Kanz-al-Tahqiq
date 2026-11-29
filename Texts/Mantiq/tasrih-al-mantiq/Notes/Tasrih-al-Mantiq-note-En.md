@@ -14,16 +14,16 @@ The text presents two complementary paths: one for grasping **meanings and defin
 
 ```mermaid
 flowchart TD
-  A[Knowledge] --> B[Conception: grasping a meaning without judgment]
-  A --> C[Assent: judging that a relation holds or does not hold]
-  B --> D[Expressions and signification]
-  D --> E[The five universals]
-  E --> F[Definition: essential definition or description]
-  C --> G[Proposition]
-  G --> H[Categorical or conditional]
-  H --> I[Contradiction and conversion]
-  I --> J[Syllogism]
-  J --> K[Demonstration, dialectic, rhetoric, poetics, and sophistry]
+  A["Knowledge"] --> B["Conception: grasping a meaning without judgment"]
+  A --> C["Assent: judging that a relation holds or does not hold"]
+  B --> D["Expressions and signification"]
+  D --> E["The five universals"]
+  E --> F["Definition: essential definition or description"]
+  C --> G["Proposition"]
+  G --> H["Categorical or conditional"]
+  H --> I["Contradiction and conversion"]
+  I --> J["Syllogism"]
+  J --> K["Demonstration, dialectic, rhetoric, poetics, and sophistry"]
 ```
 
 The central question of each chapter can be summarized as follows:
@@ -90,12 +90,12 @@ Two classifications can apply to the same example: a word can be verbal and conv
 
 ```mermaid
 flowchart TD
-  A[Conventional verbal signification] --> B[Correspondence: whole meaning]
-  A --> C[Inclusion: part of meaning]
-  A --> D[Implication: a concomitant]
-  B --> E[Human → rational animal]
-  C --> F[Human → animal]
-  D --> G[Human → an external concomitant in the traditional example]
+  A["Conventional verbal signification"] --> B["Correspondence: whole meaning"]
+  A --> C["Inclusion: part of meaning"]
+  A --> D["Implication: a concomitant"]
+  B --> E["Human → rational animal"]
+  C --> F["Human → animal"]
+  D --> G["Human → an external concomitant in the traditional example"]
 ```
 
 **Commentary:** Do not confuse a part of the meaning with a concomitant of it. Animality is included in the logical analysis of “human”; writing is not part of human nature. Implication is not established by a person’s private association: it requires a recognized entailment or a clear linguistic convention.
@@ -106,16 +106,16 @@ An expression is **compound** when its parts are intended to indicate parts of i
 
 ```mermaid
 flowchart TD
-  A[Expression] --> B{Are its parts intended to indicate parts of its meaning?}
-  B -->|Yes| C[Compound]
-  B -->|No| D[Simple]
-  C --> E{Does it convey a complete communicative meaning?}
-  E -->|Yes| F[Complete compound]
-  E -->|No| G[Incomplete compound]
-  F --> H{Can it be true or false?}
-  H -->|Yes| I[Report or proposition]
-  H -->|No| J[Performative]
-  J --> K[Command, prohibition, question, call, wish, hope, or exclamation]
+  A["Expression"] --> B{"Are its parts intended to indicate parts of its meaning?"}
+  B -->|Yes| C["Compound"]
+  B -->|No| D["Simple"]
+  C --> E{"Does it convey a complete communicative meaning?"}
+  E -->|Yes| F["Complete compound"]
+  E -->|No| G["Incomplete compound"]
+  F --> H{"Can it be true or false?"}
+  H -->|Yes| I["Report or proposition"]
+  H -->|No| J["Performative"]
+  J --> K["Command, prohibition, question, call, wish, hope, or exclamation"]
 ```
 
 A complete compound is either:
@@ -160,11 +160,11 @@ Genus and differentia are classified by proximity to or distance from a species.
 
 ```mermaid
 flowchart BT
-  A[Substance] --> B[Body in general]
-  B --> C[Growing body]
-  C --> D[Animal]
-  D --> E[Human: lowest species]
-  E --> F[Zayd, ʿAmr, Bakr: individuals]
+  A["Substance"] --> B["Body in general"]
+  B --> C["Growing body"]
+  C --> D["Animal"]
+  D --> E["Human: lowest species"]
+  E --> F["Zayd, ʿAmr, Bakr: individuals"]
 ```
 
 The text distinguishes a **real species**, such as “human” in relation to Zayd and ʿAmr, from a **relative species**: something included under a genus while also functioning as a genus for what falls beneath it. Animal is thus a relative species under growing body and a genus for human and horse.
@@ -386,10 +386,10 @@ Let **S** stand for the minor, **P** for the major, and **M** for the middle ter
 
 ```mermaid
 flowchart LR
-  A[First: S M / M P] --> R[Path from minor through middle to major]
-  B[Second: S M / P M] --> S[Different qualities; universal major]
-  C[Third: M S / M P] --> T[Affirmative minor; one premise universal]
-  D[Fourth: M S / P M] --> U[Both affirmative with universal minor, or different qualities with one universal]
+  A["First: S M / M P"] --> R["Path from minor through middle to major"]
+  B["Second: S M / P M"] --> S["Different qualities; universal major"]
+  C["Third: M S / M P"] --> T["Affirmative minor; one premise universal"]
+  D["Fourth: M S / P M"] --> U["Both affirmative with universal minor, or different qualities with one universal"]
 ```
 
 ### Productive conditions and moods as ordered by the text

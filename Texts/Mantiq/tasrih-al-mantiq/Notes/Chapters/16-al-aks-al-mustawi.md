@@ -2,7 +2,7 @@
 ## ലളിതമായ പ്രതിവർത്തനം — Simple Conversion: Truth Preservation & Distribution Rules
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 15. التناقض ووحداته الثمانية](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/15-al-tanaqud-wa-wahadat.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 17. عكس النقيض وأحكامه ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/17-aks-al-naqid.md)
+[⏮️ മുൻ അധ്യായം: 15. التناقض ووحداته الثمانية](15-al-tanaqud-wa-wahadat.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 17. عكس النقيض وأحكامه ⏭️](17-aks-al-naqid.md)
 
 ---
 
@@ -130,4 +130,4 @@ flowchart LR
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 15. التناقض ووحداته الثمانية](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/15-al-tanaqud-wa-wahadat.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 17. عكس النقيض وأحكامه ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/17-aks-al-naqid.md)
+[⏮️ മുൻ അധ്യായം: 15. التناقض ووحداته الثمانية](15-al-tanaqud-wa-wahadat.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 17. عكس النقيض وأحكامه ⏭️](17-aks-al-naqid.md)

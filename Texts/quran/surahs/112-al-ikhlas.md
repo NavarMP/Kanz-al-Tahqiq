@@ -4,7 +4,7 @@ name_arabic: "الإِخْلَاص"
 name_transliterated: "Al-Ikhlāṣ"
 name_english: "Sincerity"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 22
 total_verses: 4
 juz: [30]
@@ -19,7 +19,7 @@ sajdah_verses: []
 
 **سُورَةُ الإِخْلَاص** (Al-Ikhlāṣ - Sincerity)
 
-**رقم السورة**: 112 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 4 | **ترتيب النزول**: 22 | **الجزء**: 30 | **الصفحة**: 604
+**رقم السورة**: 112 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 4 | **ترتيب النزول**: 22 | **الجزء**: 30 | **الصفحة**: 604
 
 [⬅️ السورة السابقة: المَسَد (Al-Masad)](111-al-masad.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الفَلَق (Al-Falaq) ➡️](113-al-falaq.md)
 

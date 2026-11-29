@@ -1,10 +1,10 @@
 ---
 surah_number: 30
-name_arabic: "الرُّوم"
+name_arabic: "الرُّوم"
 name_transliterated: "Ar-Rūm"
 name_english: "The Romans"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 84
 total_verses: 60
 juz: [21]
@@ -12,14 +12,14 @@ pages: [404, 410]
 sajdah_verses: []
 ---
 
-# سُورَةُ الرُّوم
+# سُورَةُ الرُّوم
 ### Ar-Rūm — The Romans
 
 <div align="center">
 
-**سُورَةُ الرُّوم** (Ar-Rūm - The Romans)
+**سُورَةُ الرُّوم** (Ar-Rūm - The Romans)
 
-**رقم السورة**: 30 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 60 | **ترتيب النزول**: 84 | **الجزء**: 21 | **الصفحة**: 404-410
+**رقم السورة**: 30 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 60 | **ترتيب النزول**: 84 | **الجزء**: 21 | **الصفحة**: 404-410
 
 [⬅️ السورة السابقة: العَنْكَبُوت (Al-‘Ankabūt)](029-al-ankabut.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: لُقْمَان (Luqmān) ➡️](031-luqman.md)
 

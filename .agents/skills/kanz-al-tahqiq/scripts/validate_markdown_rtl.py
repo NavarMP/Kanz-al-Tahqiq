@@ -16,7 +16,7 @@ import re
 import sys
 import argparse
 
-TARGET_DIRS = ["Texts", "Fest", "debate", "speech", "Conversation", "Articles", "Poem", "Song", "games"]
+TARGET_DIRS = ["Texts", "debate", "speech", "Conversation", "Articles", "Poem", "Song", "games"]
 ARABIC_PATTERN = re.compile(r'[\u0600-\u06FF]')
 
 def count_arabic_chars(text):
@@ -32,10 +32,12 @@ def check_file(filepath):
     content = "".join(lines)
     arabic_count = count_arabic_chars(content)
 
-    # 1. RTL and HTML Div Checks
-    has_rtl_open = bool(re.search(r'<div\s+[^>]*dir=["\']rtl["\']', content, re.IGNORECASE))
-    all_open_divs = len(re.findall(r'<div\b(?![^>]*/>)', content, re.IGNORECASE))
-    all_close_divs = len(re.findall(r'</div>', content, re.IGNORECASE))
+    # 1. RTL and HTML Div Checks (ignoring fenced and inline code blocks)
+    prose_no_code = re.sub(r'```[\s\S]*?```', '', content)
+    prose_no_code = re.sub(r'`[^`\n]*`', '', prose_no_code)
+    has_rtl_open = bool(re.search(r'<div\s+[^>]*dir=["\']rtl["\']', prose_no_code, re.IGNORECASE))
+    all_open_divs = len(re.findall(r'<div\b(?![^>]*/>)', prose_no_code, re.IGNORECASE))
+    all_close_divs = len(re.findall(r'</div>', prose_no_code, re.IGNORECASE))
 
     if arabic_count > 250 and not has_rtl_open:
         # Check if it's primarily an Arabic document
@@ -78,7 +80,7 @@ def check_file(filepath):
 
     # 4. Empty links check [text]()
     for idx, raw_line in enumerate(lines, 1):
-        if re.search(r'\[([^\]]+)\]\(\s*\)', raw_line):
+        if re.search(r'\[([^\]]*)\]\(\s*\)', raw_line):
             warnings.append(f"Empty Markdown link '[]()' at line {idx}")
 
     # 5. Scan & Page Noise Artifact Check (De-Pagination protocol)
@@ -96,12 +98,23 @@ def check_file(filepath):
     # 6. Tashkil / Vocalization Density Check for Arabic Mutūn
     # Arabic letters: \u0621-\u064A
     # Arabic diacritics: \u064B-\u065F\u0670
-    arabic_letters = len(re.findall(r'[\u0621-\u064A]', content))
-    arabic_diacritics = len(re.findall(r'[\u064B-\u065F\u0670]', content))
+    # Check Arabic Unicode hygiene & word-level Tashkil outside code fences
+    rev_shaddah = len(re.findall(r'[\u064B-\u0650\u0652]\u0651', prose_no_code))
+    if rev_shaddah > 0:
+        errors.append(f"Reversed Arabic vowel+shaddah ordering ({rev_shaddah} occurrences; use shaddah+vowel).")
+    if '\ufffd' in content:
+        errors.append("Unicode replacement character (U+FFFD) detected.")
+
+    arabic_letters = len(re.findall(r'[\u0621-\u064A]', prose_no_code))
+    arabic_diacritics = len(re.findall(r'[\u064B-\u065F\u0670]', prose_no_code))
+    ar_words = re.findall(r'[\u0621-\u065F\u0670\u06D6-\u06ED]+', prose_no_code)
+    multi_letter_words = [w for w in ar_words if len(re.findall(r'[\u0621-\u064A]', w)) >= 2]
+    unvoc_words = [w for w in multi_letter_words if not re.search(r'[\u064B-\u065F\u0670]', w)]
     if arabic_letters > 300 and has_rtl_open:
         diacritic_ratio = arabic_diacritics / arabic_letters
+        unvoc_ratio = (len(unvoc_words) / len(multi_letter_words)) if multi_letter_words else 0.0
         # For files in Texts/ (classical texts), recommend Tashkil al-Tamm
-        if "Texts" in filepath and diacritic_ratio < 0.15:
+        if "Texts" in filepath and (diacritic_ratio < 0.15 or (multi_letter_words and unvoc_ratio > 0.05 and "/quran/" not in filepath)):
             warnings.append(f"Low diacritic density ({diacritic_ratio:.1%} vocalized, {arabic_diacritics} harakat / {arabic_letters} letters). Classical Mutūn should have Tashkīl al-Tāmm.")
 
     return errors, warnings, arabic_count

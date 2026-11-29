@@ -2,58 +2,64 @@
 
 ## Project shape
 
-This is a text-first digital humanities archive, not an application with a package build or framework. Most changes are UTF-8 Markdown and companion media. The README.md is the collection overview; `SKILL.md` and `.agents/skills/kanz-al-tahqiq/SKILL.md` are the detailed editorial specifications.
+This is a text-first digital humanities archive, not an application with a package build or framework. Most changes are UTF-8 Markdown and companion media. See `README.md` for the public collection overview, `AGENTS.md` for agent operational guardrails, `llms.txt` for curated resource discovery, and `SKILL.md` (synced with `.agents/skills/kanz-al-tahqiq/SKILL.md`) for full editorial specifications.
 
-- `Texts/<discipline>/<work>/` contains classical source text plus translations and `Notes/`.
-- `Texts/Mantiq/tasrih-al-mantiq/`, `Texts/Fiqh/fath-al-muin/`, and `Texts/Nahw/alfiyyah/` are the main maintained study-text collections.
-- `Articles/Malayalam/`, `speech/<Arabic|English|Malayalam>/`, and `debate/<arabic|malayalam>/` contain public-facing prose and stage material.
-- `Conversation/`, `Poem/`, `Song/`, and `games/` hold supplementary material.
-- `.agents/skills/kanz-al-tahqiq/` owns scholarly editorial rules, references, and validation scripts.
+- `Texts/` holds scriptural, classical, and study works:
+  - `Texts/quran/` (114 `surahs/`, `Quran-Complete.md`, `INDEX.md`, `PAGES.md`, Tanzil source + verifier)
+  - `Texts/Adhkar-wa-Awrad/` (12 devotional categories, `INDEX.md`, citation/tashkīl scripts)
+  - `Texts/Fiqh/fath-al-muin/` (*Fatḥ al-Muʿīn* Arabic text, preliminary Malayalam translation, and `Notes/`)
+  - `Texts/Mantiq/tasrih-al-mantiq/` (*Taṣrīḥ al-Manṭiq* Arabic/English/Malayalam editions and `Notes/`)
+  - `Texts/Nahw/alfiyyah/` (*Alfiyyah Ibn Mālik*, 82 `chapters/`, `Sharh/` by al-Makhdūmayn, and build/lint scripts)
+  - `Texts/Sarf/` (*Mīzān*, *Ajnās al-Ṣughrā*, *Ajnās al-Kubrā*, *Zanjān*, `sarf-auxiliary/`, `SOURCE_COVERAGE.md`, `IMPLEMENTATION_PLAN.md`, and source PDFs — currently OCR working drafts pending collation)
+  - `Texts/Balagha/` (*al-Balāghah al-Wāḍiḥah* + `poems/` and *Qawāʿid al-Balāghah*)
+  - `Texts/Tasawwuf/Adhkiyah/` (*Hidāyat al-Adhkiyāʾ*, 14 `chapters/`, `study/`, `Sharh/`, source PDFs)
+  - `Texts/favorite/` (`01_ayat.md`–`08_fawaid_lataif.md`) and `Texts/khutuba/` (*Dīwān Khuṭab Ibn Nubātah*)
+- `Articles/{English,Malayalam}/`, `speech/{Arabic,English,Malayalam}/` (plus `MASTER_ORATORY_INTRO_OUTRO_COMPENDIUM.md`), and `debate/{arabic/ai-blessing-or-threat,malayalam/AI-blessing-or-threat}/` contain essays, stage speeches, and *Munāḍharah* packs.
+- `Conversation/Arabic/`, `Poem/Malayalam/`, `Song/{Nasheed,Urdu}/`, and `games/word-fight/arabic/` hold dialogues, poetry, devotional songs, and linguistic games.
+- `scripts/` and `.agents/skills/kanz-al-tahqiq/` own scholarly editorial references, templates, and validation/DOCX tooling (`lint_transliteration.py` and `markdown_to_docx.py` are synced between both locations).
 - `.agents/skills/kanz-vocal-arts/` owns the optional Markdown-to-audio production pipeline.
-- `test_verses.py` is a small poem-corpus fixture, and `.agents/skills/kanz-al-tahqiq/scripts/check_verse_meter.py` carries the active 26-verse verification corpus.
+- `test_verses.py` is the standalone 26-verse fixture, paired with `.agents/skills/kanz-al-tahqiq/scripts/check_verse_meter.py`.
 
 ## Verification commands
 
-There is no package manifest or full application test suite. Run repository checks directly with Python 3:
+There is no package manifest or full application test suite. Run repository checks directly with Python 3 (use `-B` to avoid generating `__pycache__` artifacts):
 
 ```bash
-# Load the standalone verse fixture
-python3 test_verses.py
+# Load the standalone verse fixture & audit indexed poetic shawahid
+python3 -B test_verses.py
+python3 -B .agents/skills/kanz-al-tahqiq/scripts/check_verse_meter.py --check-all
 
-# Audit all indexed poetic shawahid
-python3 .agents/skills/kanz-al-tahqiq/scripts/check_verse_meter.py --check-all
-
-# Analyze or look up one verse
-python3 .agents/skills/kanz-al-tahqiq/scripts/check_verse_meter.py --verse "فإن يك بعض الناس سيفا لدولة"
-
-# Validate RTL containers, div balance, fences, and table pipes
-python3 .agents/skills/kanz-al-tahqiq/scripts/validate_markdown_rtl.py
-
-# Validate one Markdown subtree (the script's --dir option accepts a directory)
-python3 .agents/skills/kanz-al-tahqiq/scripts/validate_markdown_rtl.py --dir Texts/Mantiq
+# Validate RTL containers, div balance, fences, and table pipes (repo or subtree)
+python3 -B .agents/skills/kanz-al-tahqiq/scripts/validate_markdown_rtl.py
+python3 -B .agents/skills/kanz-al-tahqiq/scripts/validate_markdown_rtl.py --dir Texts/Mantiq --strict
 
 # Validate citations and Shamela/Quran/Sunnah routes across Markdown and DOCX
-python3 .agents/skills/kanz-al-tahqiq/scripts/validate_citations.py
-python3 .agents/skills/kanz-al-tahqiq/scripts/validate_citations.py --dir debate
+python3 -B .agents/skills/kanz-al-tahqiq/scripts/validate_citations.py
+python3 -B .agents/skills/kanz-al-tahqiq/scripts/validate_citations.py --dir debate --strict
 
-# Treat linter warnings as failures
-python3 .agents/skills/kanz-al-tahqiq/scripts/validate_markdown_rtl.py --strict
-python3 .agents/skills/kanz-al-tahqiq/scripts/validate_citations.py --strict
+# Lint transliteration, NFC Unicode, ʾ/ʿ homoglyphs, and al- hyphenation
+python3 -B scripts/lint_transliteration.py path/to/changed.md
+python3 -B scripts/lint_transliteration.py --all
+
+# Domain-specific validators
+python3 -B Texts/quran/scripts/verify_integrity.py
+python3 -B Texts/Adhkar-wa-Awrad/scripts/audit_adhkar_citations.py
+python3 -B Texts/Nahw/alfiyyah/scripts/lint_sharh_verses.py
 ```
 
-The RTL linter currently reports some repository warnings even when it finds no structural errors. The strict mode is appropriate for changed files only when their existing warnings have been resolved.
+Both `validate_markdown_rtl.py` and `lint_transliteration.py --all` currently report pre-existing errors and warnings in older/draft corpus files; use targeted file paths or `--dir <subtree> --strict` for changed areas rather than silently altering unrelated files.
 
 ## Editorial conventions
 
-- Keep source text, translation, study commentary, speeches, and other derived layers distinguishable. Do not silently merge a translation or AI-assisted draft into the classical source.
-- Preserve existing Arabic vocalization (`tashkīl`) and NFC Unicode. Do not remove harakat, rhyme vowels, or OCR-corrected forms while formatting.
-- Wrap predominantly Arabic documents or substantial Arabic sections with `<div dir="rtl" lang="ar">`; close with `</div>`. Keep inline Arabic isolated with `<span dir="rtl" lang="ar">...</span>` when mixed with Malayalam or English.
-- Keep math blocks and formulas in LTR containers so bidirectional rendering does not alter them.
+- Keep source text, translation, study commentary, speeches, and OCR working drafts distinguishable. Do not silently merge a translation, OCR guess, or AI-assisted draft into the classical source.
+- Preserve existing Arabic vocalization (`tashkīl`), Qurʾānic Uthmani orthography (`Texts/quran/`), and NFC Unicode. Do not remove *ḥarakāt*, rhyme vowels, or OCR-corrected forms while formatting.
+- Wrap predominantly Arabic documents or substantial Arabic sections with `<div dir="rtl" lang="ar">` and close with `</div>`. Keep inline Arabic isolated with `<span dir="rtl" lang="ar">...</span>` when mixed with Malayalam or English, and keep math blocks in LTR containers.
 - Mermaid labels containing Arabic, Malayalam, parentheses, or HTML tags must use double-quoted node labels.
-- Follow the repository's trilingual lexical schema: Arabic headword, transliteration, English, Malayalam, and usage/meaning. Use the transliteration conventions in `.agents/skills/kanz-al-tahqiq/references/trilingual_terminology_map.md`.
-- Record the edition, author/work, publisher, page or section, and stable source URL when they are known. Mark preliminary, machine-assisted, OCR-derived, or unreviewed text explicitly.
-- Qur'an citations must use Quran.com with valid surah/ayah routes. Prophetic hadith citations must use a verified Sunnah.com route. Classical text IDs must match the Shamela catalog; do not reuse an unrelated or dead ID.
-- Poetry/shawāhid entries should identify the poet and meter and link to a verifiable poem source. Update both `test_verses.py` and `check_verse_meter.py` when intentionally changing its 26-verse corpus.
+- Follow `TRANSLITERATION_MASTER_SHEET.md` for romanization (universal `al-`, pausal `-ah` / construct `-at`, `ʾ` `U+02BE`, `ʿ` `U+02BF`, NFC Unicode) and `.agents/skills/kanz-al-tahqiq/references/trilingual_terminology_map.md` for discipline terminology (do not secularize technical terms).
+- Record edition, author/work, publisher, page or section, and stable source URL when known. Mark preliminary, machine-assisted, OCR-derived, or unreviewed text explicitly.
+- Qurʾān citations must use Quran.com with valid surah/ayah routes; Ḥadīth citations must use verified Sunnah.com routes; classical texts must use verified Shamela catalog IDs (never guess or reuse disallowed IDs).
+- Poetry/*shawāhid* entries should identify the poet and meter and link to a verifiable source. Update both `test_verses.py` and `check_verse_meter.py` when intentionally changing the 26-verse corpus.
+- Do not commit `.DS_Store`, `__pycache__/`, `*.pyc`, or machine-local `file:///Users/...` paths. Keep synced file pairs aligned (see `AGENTS.md`).
 
 ## Audio work
 

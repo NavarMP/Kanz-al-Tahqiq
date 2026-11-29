@@ -4,7 +4,7 @@ name_arabic: "الفَاتِحَة"
 name_transliterated: "Al-Fātiḥah"
 name_english: "The Opening"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 5
 total_verses: 7
 juz: [1]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ الفَاتِحَة** (Al-Fātiḥah - The Opening)
 
-**رقم السورة**: 1 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 7 | **ترتيب النزول**: 5 | **الجزء**: 1 | **الصفحة**: 1
+**رقم السورة**: 1 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 7 | **ترتيب النزول**: 5 | **الجزء**: 1 | **الصفحة**: 1
 
-[⬅️ السورة السابقة: النَّاس (An-Nās)](114-an-nas.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: البَقَرَة (Al-Baqarah) ➡️](002-al-baqarah.md)
+[⬅️ السورة السابقة: النَّاس (An-Nās)](114-an-nas.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: البَقَرَة (Al-Baqarah) ➡️](002-al-baqarah.md)
 
 ---
 
@@ -45,6 +45,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: النَّاس](114-an-nas.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-001) • [السورة التالية: البَقَرَة ➡️](002-al-baqarah.md)
+[⬅️ السورة السابقة: النَّاس](114-an-nas.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-001) • [السورة التالية: البَقَرَة ➡️](002-al-baqarah.md)
 
 </div>

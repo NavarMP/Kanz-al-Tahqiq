@@ -1,10 +1,10 @@
 ---
 surah_number: 27
-name_arabic: "النَّمْل"
+name_arabic: "النَّمْل"
 name_transliterated: "An-Naml"
 name_english: "The Ant"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 48
 total_verses: 93
 juz: [19, 20]
@@ -12,16 +12,16 @@ pages: [377, 385]
 sajdah_verses: [26]
 ---
 
-# سُورَةُ النَّمْل
+# سُورَةُ النَّمْل
 ### An-Naml — The Ant
 
 <div align="center">
 
-**سُورَةُ النَّمْل** (An-Naml - The Ant)
+**سُورَةُ النَّمْل** (An-Naml - The Ant)
 
-**رقم السورة**: 27 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 93 | **ترتيب النزول**: 48 | **الجزء**: 19, 20 | **الصفحة**: 377-385
+**رقم السورة**: 27 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 93 | **ترتيب النزول**: 48 | **الجزء**: 19, 20 | **الصفحة**: 377-385
 
-[⬅️ السورة السابقة: الشُّعَرَاء (Ash-Shu‘arā’)](026-ash-shuara.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: القَصَص (Al-Qaṣaṣ) ➡️](028-al-qasas.md)
+[⬅️ السورة السابقة: الشُّعَرَاء (Ash-Shu‘arā’)](026-ash-shuara.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: القَصَص (Al-Qaṣaṣ) ➡️](028-al-qasas.md)
 
 ---
 
@@ -155,6 +155,6 @@ sajdah_verses: [26]
 
 ---
 
-[⬅️ السورة السابقة: الشُّعَرَاء](026-ash-shuara.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-027) • [السورة التالية: القَصَص ➡️](028-al-qasas.md)
+[⬅️ السورة السابقة: الشُّعَرَاء](026-ash-shuara.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-027) • [السورة التالية: القَصَص ➡️](028-al-qasas.md)
 
 </div>

@@ -4,7 +4,7 @@ name_arabic: "عَبَسَ"
 name_transliterated: "‘Abasa"
 name_english: "He Frowned"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 24
 total_verses: 42
 juz: [30]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ عَبَسَ** (‘Abasa - He Frowned)
 
-**رقم السورة**: 80 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 42 | **ترتيب النزول**: 24 | **الجزء**: 30 | **الصفحة**: 585
+**رقم السورة**: 80 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 42 | **ترتيب النزول**: 24 | **الجزء**: 30 | **الصفحة**: 585
 
-[⬅️ السورة السابقة: النَّازِعَات (An-Nāzi‘āt)](079-an-naziat.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: التَّكْوِير (At-Takwīr) ➡️](081-at-takwir.md)
+[⬅️ السورة السابقة: النَّازِعَات (An-Nāzi‘āt)](079-an-naziat.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: التَّكْوِير (At-Takwīr) ➡️](081-at-takwir.md)
 
 ---
 
@@ -51,6 +51,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: النَّازِعَات](079-an-naziat.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-080) • [السورة التالية: التَّكْوِير ➡️](081-at-takwir.md)
+[⬅️ السورة السابقة: النَّازِعَات](079-an-naziat.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-080) • [السورة التالية: التَّكْوِير ➡️](081-at-takwir.md)
 
 </div>

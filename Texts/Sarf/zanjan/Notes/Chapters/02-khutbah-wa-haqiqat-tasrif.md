@@ -2,7 +2,7 @@
 ## മത്‌നിന്റെ ആമുഖവും തസ്‌രീഫിന്റെ നിർവചനവും ക്രിയാവിഭജനങ്ങളും — Prologue, Definition of Taṣrīf & Primary Verb Taxonomies
 
 <!-- Top Navigation Bar -->
-[⬅️ മുൻ അധ്യായം: 01. المبادئ العشرة](file:///Users/apple/Desktop/docs/Kanz-al-Tahqiq/Kanz-al-Tahqiq-pub/Texts/Sarf/zanjan/Notes/Chapters/01-muqaddimah-wa-mabadi.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs/Kanz-al-Tahqiq/Kanz-al-Tahqiq-pub/Texts/Sarf/zanjan/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 03. أبواب الثلاثي المجرد ⏭️](file:///Users/apple/Desktop/docs/Kanz-al-Tahqiq/Kanz-al-Tahqiq-pub/Texts/Sarf/zanjan/Notes/Chapters/03-abwab-al-thulathi-al-mujarrad.md)
+[⬅️ മുൻ അധ്യായം: 01. المبادئ العشرة](01-muqaddimah-wa-mabadi.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 03. أبواب الثلاثي المجرد ⏭️](03-abwab-al-thulathi-al-mujarrad.md)
 
 ---
 

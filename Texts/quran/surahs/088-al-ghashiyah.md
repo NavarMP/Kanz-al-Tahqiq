@@ -4,7 +4,7 @@ name_arabic: "الغَاشِيَة"
 name_transliterated: "Al-Ghāshiyah"
 name_english: "The Overwhelming Event"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 68
 total_verses: 26
 juz: [30]
@@ -19,7 +19,7 @@ sajdah_verses: []
 
 **سُورَةُ الغَاشِيَة** (Al-Ghāshiyah - The Overwhelming Event)
 
-**رقم السورة**: 88 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 26 | **ترتيب النزول**: 68 | **الجزء**: 30 | **الصفحة**: 592
+**رقم السورة**: 88 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 26 | **ترتيب النزول**: 68 | **الجزء**: 30 | **الصفحة**: 592
 
 [⬅️ السورة السابقة: الأَعْلَى (Al-A‘lā)](087-al-ala.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الفَجْر (Al-Fajr) ➡️](089-al-fajr.md)
 

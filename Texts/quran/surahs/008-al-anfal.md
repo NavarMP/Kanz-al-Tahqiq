@@ -4,7 +4,7 @@ name_arabic: "الأَنْفَال"
 name_transliterated: "Al-Anfāl"
 name_english: "The Spoils of War"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 88
 total_verses: 75
 juz: [9, 10]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ الأَنْفَال** (Al-Anfāl - The Spoils of War)
 
-**رقم السورة**: 8 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 75 | **ترتيب النزول**: 88 | **الجزء**: 9, 10 | **الصفحة**: 177-186
+**رقم السورة**: 8 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 75 | **ترتيب النزول**: 88 | **الجزء**: 9, 10 | **الصفحة**: 177-186
 
-[⬅️ السورة السابقة: الأَعْرَاف (Al-A‘rāf)](007-al-araf.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: التَّوْبَة (At-Tawbah) ➡️](009-at-tawbah.md)
+[⬅️ السورة السابقة: الأَعْرَاف (Al-A‘rāf)](007-al-araf.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: التَّوْبَة (At-Tawbah) ➡️](009-at-tawbah.md)
 
 ---
 
@@ -168,6 +168,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الأَعْرَاف](007-al-araf.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-008) • [السورة التالية: التَّوْبَة ➡️](009-at-tawbah.md)
+[⬅️ السورة السابقة: الأَعْرَاف](007-al-araf.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-008) • [السورة التالية: التَّوْبَة ➡️](009-at-tawbah.md)
 
 </div>

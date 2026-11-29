@@ -4,7 +4,7 @@ name_arabic: "آلِ عِمْرَان"
 name_transliterated: "Āli ‘Imrān"
 name_english: "The Family of Imran"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 89
 total_verses: 200
 juz: [3, 4]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ آلِ عِمْرَان** (Āli ‘Imrān - The Family of Imran)
 
-**رقم السورة**: 3 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 200 | **ترتيب النزول**: 89 | **الجزء**: 3, 4 | **الصفحة**: 50-76
+**رقم السورة**: 3 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 200 | **ترتيب النزول**: 89 | **الجزء**: 3, 4 | **الصفحة**: 50-76
 
-[⬅️ السورة السابقة: البَقَرَة (Al-Baqarah)](002-al-baqarah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: النِّسَاء (An-Nisā’) ➡️](004-an-nisa.md)
+[⬅️ السورة السابقة: البَقَرَة (Al-Baqarah)](002-al-baqarah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: النِّسَاء (An-Nisā’) ➡️](004-an-nisa.md)
 
 ---
 
@@ -389,6 +389,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: البَقَرَة](002-al-baqarah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-003) • [السورة التالية: النِّسَاء ➡️](004-an-nisa.md)
+[⬅️ السورة السابقة: البَقَرَة](002-al-baqarah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-003) • [السورة التالية: النِّسَاء ➡️](004-an-nisa.md)
 
 </div>

@@ -4,7 +4,7 @@ name_arabic: "البَلَد"
 name_transliterated: "Al-Balad"
 name_english: "The City"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 35
 total_verses: 20
 juz: [30]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ البَلَد** (Al-Balad - The City)
 
-**رقم السورة**: 90 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 20 | **ترتيب النزول**: 35 | **الجزء**: 30 | **الصفحة**: 594
+**رقم السورة**: 90 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 20 | **ترتيب النزول**: 35 | **الجزء**: 30 | **الصفحة**: 594
 
-[⬅️ السورة السابقة: الفَجْر (Al-Fajr)](089-al-fajr.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الشَّمْس (Ash-Shams) ➡️](091-ash-shams.md)
+[⬅️ السورة السابقة: الفَجْر (Al-Fajr)](089-al-fajr.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الشَّمْس (Ash-Shams) ➡️](091-ash-shams.md)
 
 ---
 
@@ -51,6 +51,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الفَجْر](089-al-fajr.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-090) • [السورة التالية: الشَّمْس ➡️](091-ash-shams.md)
+[⬅️ السورة السابقة: الفَجْر](089-al-fajr.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-090) • [السورة التالية: الشَّمْس ➡️](091-ash-shams.md)
 
 </div>

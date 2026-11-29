@@ -4,7 +4,7 @@ name_arabic: "قُرَيْش"
 name_transliterated: "Quraysh"
 name_english: "Quraysh"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 29
 total_verses: 4
 juz: [30]
@@ -19,7 +19,7 @@ sajdah_verses: []
 
 **سُورَةُ قُرَيْش** (Quraysh - Quraysh)
 
-**رقم السورة**: 106 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 4 | **ترتيب النزول**: 29 | **الجزء**: 30 | **الصفحة**: 602
+**رقم السورة**: 106 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 4 | **ترتيب النزول**: 29 | **الجزء**: 30 | **الصفحة**: 602
 
 [⬅️ السورة السابقة: الفِيل (Al-Fīl)](105-al-fil.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: المَاعُون (Al-Mā‘ūn) ➡️](107-al-maun.md)
 

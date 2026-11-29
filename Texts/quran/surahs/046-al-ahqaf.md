@@ -4,7 +4,7 @@ name_arabic: "الأَحْقَاف"
 name_transliterated: "Al-Aḥqāf"
 name_english: "The Curved Sand-hills"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 66
 total_verses: 35
 juz: [26]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ الأَحْقَاف** (Al-Aḥqāf - The Curved Sand-hills)
 
-**رقم السورة**: 46 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 35 | **ترتيب النزول**: 66 | **الجزء**: 26 | **الصفحة**: 502-506
+**رقم السورة**: 46 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 35 | **ترتيب النزول**: 66 | **الجزء**: 26 | **الصفحة**: 502-506
 
-[⬅️ السورة السابقة: الجَاثِيَة (Al-Jāthiyah)](045-al-jathiyah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: مُحَمَّد (Muḥammad) ➡️](047-muhammad.md)
+[⬅️ السورة السابقة: الجَاثِيَة (Al-Jāthiyah)](045-al-jathiyah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: مُحَمَّد (Muḥammad) ➡️](047-muhammad.md)
 
 ---
 
@@ -103,6 +103,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الجَاثِيَة](045-al-jathiyah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-046) • [السورة التالية: مُحَمَّد ➡️](047-muhammad.md)
+[⬅️ السورة السابقة: الجَاثِيَة](045-al-jathiyah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-046) • [السورة التالية: مُحَمَّد ➡️](047-muhammad.md)
 
 </div>

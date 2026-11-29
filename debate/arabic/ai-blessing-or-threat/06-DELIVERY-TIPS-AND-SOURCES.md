@@ -1,5 +1,5 @@
 # 06. نَصَائِحُ الإِلْقَاءِ وَالمَصَادِرُ (Delivery Tips & Scholarly Sources)
-## الإِلْقَاءُ لِلْمُبْتَدِئِينَ · تَخْرِيجُ الآيَاتِ وَالأَحَادِيثِ · المَرَاجِعُ الفِكْرِيَّةُ
+## الإِلْقَاءُ لِلْمُبْتَدِئِينَ · تَخْرِيجُ الآيَاتِ وَالأَحَادِيثِ · المَرَاجِعُ الفِكْرِيَّةُ
 
 ---
 
@@ -40,26 +40,26 @@
 
 ---
 
-### 📜 Prophetic Hadith (الْحَدِيثُ النَّبَوِيُّ الشَّرِيفُ):
+### 📜 Prophetic Hadith (الْحَدِيثُ النَّبَوِيُّ الشَّرِيفُ):
 - **Sahih al-Bukhari:**
-  - *Hadith 1:* Actions are judged by intentions («إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ»).
-  - *Hadith 893:* Each of you is a shepherd and responsible for his flock («كُلُّكُمْ رَاعٍ وَكُلُّكُمْ مَسْؤُولٌ عَنْ رَعِيَّتِهِ»).
-  - *Hadith 2072:* Earning through the labour of one's own hands («مَا أَكَلَ أَحَدٌ طَعَامًا قَطُّ خَيْرًا مِنْ أَنْ يَأْكُلَ مِنْ عَمَلِ يَدِهِ»).
-  - *Hadith 5678:* Allah did not send down a disease without its cure («مَا أَنْزَلَ اللهُ دَاءً إِلَّا أَنْزَلَ لَهُ شِفَاءً»).
+  - *Hadith 1:* Actions are judged by intentions («إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ»).
+  - *Hadith 893:* Each of you is a shepherd and responsible for his flock («كُلُّكُمْ رَاعٍ وَكُلُّكُمْ مَسْؤُولٌ عَنْ رَعِيَّتِهِ»).
+  - *Hadith 2072:* Earning through the labour of one's own hands («مَا أَكَلَ أَحَدٌ طَعَامًا قَطُّ خَيْرًا مِنْ أَنْ يَأْكُلَ مِنْ عَمَلِ يَدِهِ»).
+  - *Hadith 5678:* Allah did not send down a disease without its cure («مَا أَنْزَلَ اللهُ دَاءً إِلَّا أَنْزَلَ لَهُ شِفَاءً»).
 - **Sahih Muslim:**
   - *Hadith 1907:* Actions judged by intentions.
   - *Hadith 1829:* Shepherding and moral responsibility.
-  - *Hadith 2699:* The path of knowledge leads to Paradise («مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللهُ لَهُ بِهِ طَرِيقًا إِلَى الجَنَّةِ»); and divine aid accompanies mutual brotherhood («وَاللهُ فِي عَوْنِ العَبْدِ مَا كَانَ العَبْدُ فِي عَوْنِ أَخِيهِ»).
+  - *Hadith 2699:* The path of knowledge leads to Paradise («مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللهُ لَهُ بِهِ طَرِيقًا إِلَى الجَنَّةِ»); and divine aid accompanies mutual brotherhood («وَاللهُ فِي عَوْنِ العَبْدِ مَا كَانَ العَبْدُ فِي عَوْنِ أَخِيهِ»).
 - **Sunan al-Tirmidhi:**
-  - *Hadith 2517:* “Tie it, then place trust in Allah” («اعْقِلْهَا وَتَوَكَّلْ»).
-  - *Hadith 3599:* Du'a for beneficial knowledge («اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا وَعَلِّمْنَا مَا يَنْفَعُنَا وَزِدْنَا عِلْمًا»).
+  - *Hadith 2517:* “Tie it, then place trust in Allah” («اعْقِلْهَا وَتَوَكَّلْ»).
+  - *Hadith 3599:* Du'a for beneficial knowledge («اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا وَعَلِّمْنَا مَا يَنْفَعُنَا وَزِدْنَا عِلْمًا»).
 - **Sunan Ibn Majah:**
-  - *Hadith 224:* Seeking knowledge is an obligation upon every Muslim («طَلَبُ العِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ»).
+  - *Hadith 224:* Seeking knowledge is an obligation upon every Muslim («طَلَبُ العِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ»).
   - *Hadith 2340:* No harm and no reciprocating harm («لَا ضَرَرَ وَلَا ضِرَارَ»).
 - **Musnad Ahmad:**
   - *Hadith 2865:* Legal axiom of non-harm («لَا ضَرَرَ وَلَا ضِرَارَ»).
 - **Al-Mu'jam al-Awsat (Al-Tabarani):**
-  - *Hadith 6026:* The most beloved people to Allah are those most beneficial to humanity («أَحَبُّ النَّاسِ إِلَى اللهِ أَنْفَعُهُمْ لِلنَّاسِ»).
+  - *Hadith 6026:* The most beloved people to Allah are those most beneficial to humanity («أَحَبُّ النَّاسِ إِلَى اللهِ أَنْفَعُهُمْ لِلنَّاسِ»).
 
 ---
 

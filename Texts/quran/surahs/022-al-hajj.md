@@ -4,7 +4,7 @@ name_arabic: "الحَجّ"
 name_transliterated: "Al-Ḥajj"
 name_english: "The Pilgrimage"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 103
 total_verses: 78
 juz: [17]
@@ -19,7 +19,7 @@ sajdah_verses: [18, 77]
 
 **سُورَةُ الحَجّ** (Al-Ḥajj - The Pilgrimage)
 
-**رقم السورة**: 22 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 78 | **ترتيب النزول**: 103 | **الجزء**: 17 | **الصفحة**: 332-341
+**رقم السورة**: 22 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 78 | **ترتيب النزول**: 103 | **الجزء**: 17 | **الصفحة**: 332-341
 
 [⬅️ السورة السابقة: الأَنْبِيَاء (Al-Anbiyā’)](021-al-anbiya.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: المُؤْمِنُون (Al-Mu’minūn) ➡️](023-al-muminun.md)
 

@@ -4,7 +4,7 @@ name_arabic: "الحَشْر"
 name_transliterated: "Al-Ḥashr"
 name_english: "The Exile"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 101
 total_verses: 24
 juz: [28]
@@ -19,7 +19,7 @@ sajdah_verses: []
 
 **سُورَةُ الحَشْر** (Al-Ḥashr - The Exile)
 
-**رقم السورة**: 59 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 24 | **ترتيب النزول**: 101 | **الجزء**: 28 | **الصفحة**: 545-548
+**رقم السورة**: 59 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 24 | **ترتيب النزول**: 101 | **الجزء**: 28 | **الصفحة**: 545-548
 
 [⬅️ السورة السابقة: المُجَادَلَة (Al-Mujādilah)](058-al-mujadila.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: المُمْتَحَنَة (Al-Mumtaḥanah) ➡️](060-al-mumtahanah.md)
 

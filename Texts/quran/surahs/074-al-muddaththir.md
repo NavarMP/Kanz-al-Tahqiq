@@ -1,10 +1,10 @@
 ---
 surah_number: 74
-name_arabic: "المُدَّثِّر"
+name_arabic: "المُدَّثِّر"
 name_transliterated: "Al-Muddaththir"
 name_english: "The Cloaked One"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 4
 total_verses: 56
 juz: [29]
@@ -12,16 +12,16 @@ pages: [575, 577]
 sajdah_verses: []
 ---
 
-# سُورَةُ المُدَّثِّر
+# سُورَةُ المُدَّثِّر
 ### Al-Muddaththir — The Cloaked One
 
 <div align="center">
 
-**سُورَةُ المُدَّثِّر** (Al-Muddaththir - The Cloaked One)
+**سُورَةُ المُدَّثِّر** (Al-Muddaththir - The Cloaked One)
 
-**رقم السورة**: 74 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 56 | **ترتيب النزول**: 4 | **الجزء**: 29 | **الصفحة**: 575-577
+**رقم السورة**: 74 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 56 | **ترتيب النزول**: 4 | **الجزء**: 29 | **الصفحة**: 575-577
 
-[⬅️ السورة السابقة: المُزَّمِّل (Al-Muzzammil)](073-al-muzzammil.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: القِيَامَة (Al-Qiyāmah) ➡️](075-al-qiyamah.md)
+[⬅️ السورة السابقة: المُزَّمِّل (Al-Muzzammil)](073-al-muzzammil.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: القِيَامَة (Al-Qiyāmah) ➡️](075-al-qiyamah.md)
 
 ---
 
@@ -77,6 +77,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: المُزَّمِّل](073-al-muzzammil.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-074) • [السورة التالية: القِيَامَة ➡️](075-al-qiyamah.md)
+[⬅️ السورة السابقة: المُزَّمِّل](073-al-muzzammil.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-074) • [السورة التالية: القِيَامَة ➡️](075-al-qiyamah.md)
 
 </div>

@@ -1,10 +1,10 @@
 ---
 surah_number: 79
-name_arabic: "النَّازِعَات"
+name_arabic: "النَّازِعَات"
 name_transliterated: "An-Nāzi‘āt"
 name_english: "Those Who Drag Forth"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 81
 total_verses: 46
 juz: [30]
@@ -12,16 +12,16 @@ pages: [583, 584]
 sajdah_verses: []
 ---
 
-# سُورَةُ النَّازِعَات
+# سُورَةُ النَّازِعَات
 ### An-Nāzi‘āt — Those Who Drag Forth
 
 <div align="center">
 
-**سُورَةُ النَّازِعَات** (An-Nāzi‘āt - Those Who Drag Forth)
+**سُورَةُ النَّازِعَات** (An-Nāzi‘āt - Those Who Drag Forth)
 
-**رقم السورة**: 79 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 46 | **ترتيب النزول**: 81 | **الجزء**: 30 | **الصفحة**: 583-584
+**رقم السورة**: 79 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 46 | **ترتيب النزول**: 81 | **الجزء**: 30 | **الصفحة**: 583-584
 
-[⬅️ السورة السابقة: النَّبَأ (An-Naba’)](078-an-naba.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: عَبَسَ (‘Abasa) ➡️](080-abasa.md)
+[⬅️ السورة السابقة: النَّبَأ (An-Naba’)](078-an-naba.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: عَبَسَ (‘Abasa) ➡️](080-abasa.md)
 
 ---
 
@@ -64,6 +64,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: النَّبَأ](078-an-naba.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-079) • [السورة التالية: عَبَسَ ➡️](080-abasa.md)
+[⬅️ السورة السابقة: النَّبَأ](078-an-naba.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-079) • [السورة التالية: عَبَسَ ➡️](080-abasa.md)
 
 </div>

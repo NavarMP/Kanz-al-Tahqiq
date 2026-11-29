@@ -12,7 +12,7 @@ This reference defines the authoritative technical vocabulary across the four co
 | **التَّصْدِيق** | al-Taṣdīq | Propositional Assent / Judgment | തസ്ദീഖ് | Grasping an essence together with an affirmation or denial of a relation. |
 | **الدَّلَالَة** | al-Dalālah | Signification / Indication | ദലാലത്ത് | The property whereby knowledge of one thing (sign) leads to knowledge of another. |
 | **الدَّلَالَةُ الْوَضْعِيَّةُ** | al-Dalālah al-Waḍʿiyyah | Conventional Signification | വദ്ഈ ദലാലത്ത് | Signification established by human or societal linguistic convention. |
-| **الْمُطَابَقَة** | al-Muṭābaqah | Complete Coincidence (Correspondence) | മുതവാബഖത്ത് | Signification of an expression for its entire conventional meaning. |
+| **الْمُطَابَقَة** | al-Muṭābaqah | Complete Coincidence (Correspondence) | മുത്വാബഖത്ത് | Signification of an expression for its entire conventional meaning. |
 | **التَّضَمُّن** | al-Taḍammun | Containment / Inclusion | തളമ്മുൻ | Signification of an expression for a component part of its meaning. |
 | **الِالْتِزَام** | al-Iltizām | Implication / Necessary Concomitance | ഇൽതിസാം | Signification of an expression for an external inseparable attribute. |
 | **الْكُلِّيّ** | al-Kullī | Universal Concept | കുല്ലി | A concept whose mental representation does not preclude multiple instances. |
@@ -35,7 +35,7 @@ This reference defines the authoritative technical vocabulary across the four co
 | **الْوَاجِب / الْفَرْض** | al-Wājib / al-Farḍ | Obligatory Act | വാജിബ് / ഫർള് | An act whose execution is rewarded and whose willful omission incurs liability. |
 | **الْمَنْدُوب / السُّنَّة** | al-Mandūb / al-Sunnah | Recommended / Sunnah | സുന്നത്ത് / മന്ദൂബ് | An act whose execution is commended but whose omission is not punished. |
 | **الْحَرَام** | al-Ḥarām | Prohibited Act | ഹറാം | An act strictly forbidden by definitive divine command. |
-| **الْمَكْرُوه** | al-Makrūh | Disliked Act | മക്റൂഹ് | An act discourged by the Lawgiver without punishment for doing it. |
+| **الْمَكْرُوه** | al-Makrūh | Disliked Act | മക്റൂഹ് | An act discouraged by the Lawgiver without punishment for doing it. |
 | **الْمُبَاح** | al-Mubāḥ | Permissible / Neutral | മുബാഹ് | An act left to the legal agent's discretion with neither praise nor blame. |
 | **الشَّرْط** | al-Sharṭ | Condition Precedent | ശർത്ത് | An extrinsic requisite without which an act is invalid, but whose presence does not necessitate validity. |
 | **الرُّكْن** | al-Rukn | Essential Element / Pillar | റുക്ൻ | An intrinsic constitutive component of a devotional act (e.g., Fatihah in prayer). |

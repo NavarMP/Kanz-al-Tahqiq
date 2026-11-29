@@ -2,7 +2,7 @@
 ## അർത്ഥാടിസ്ഥാനത്തിലുള്ള പദവിഭാഗങ്ങൾ — Semantics: Universals, Particulars, Ambiguity & Metaphor
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 04. المركب والمفرد وأقسامهما](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/04-al-murakkab-wal-mufrad.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 06. الكليات الخمس ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/06-al-kulliyyat-al-khams.md)
+[⏮️ മുൻ അധ്യായം: 04. المركب والمفرد وأقسامهما](04-al-murakkab-wal-mufrad.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 06. الكليات الخمس ⏭️](06-al-kulliyyat-al-khams.md)
 
 ---
 
@@ -158,4 +158,4 @@ flowchart TD
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 04. المركب والمفرد وأقسامهما](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/04-al-murakkab-wal-mufrad.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 06. الكليات الخمس ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/06-al-kulliyyat-al-khams.md)
+[⏮️ മുൻ അധ്യായം: 04. المركب والمفرد وأقسامهما](04-al-murakkab-wal-mufrad.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 06. الكليات الخمس ⏭️](06-al-kulliyyat-al-khams.md)

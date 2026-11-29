@@ -12,15 +12,15 @@
 ```mermaid
 flowchart TD
   subgraph Academic[الامتحانات الأكاديمية التقليدية]
-    A1[استرجاع التعريفات المحفوظة] --> A2[سرد الشروط والقواعد غيباً]
-    A2 --> A3[حل تمارين مكررة بدون ضغط زمني]
-    A3 --> A4[تقييم الحفظ والامتثال النصي]
+    A1["استرجاع التعريفات المحفوظة"] --> A2["سرد الشروط والقواعد غيباً"]
+    A2 --> A3["حل تمارين مكررة بدون ضغط زمني"]
+    A3 --> A4["تقييم الحفظ والامتثال النصي"]
   end
 
   subgraph Competitive[المسابقات والمهرجانات والمقابلات]
-    C1[سرعة البديهة والضغط الزمني: جولات الأجراس] --> C2[كشف المغالطات الخفية والشبهات في 15 ثانية]
-    C2 --> C3[حل الأحاجي والمفارقات المنطقية المعقدة]
-    C3 --> C4[المناظرة، قلب الأدلة، وسبر الفكر النقدي الحي]
+    C1["سرعة البديهة والضغط الزمني: جولات الأجراس"] --> C2["كشف المغالطات الخفية والشبهات في 15 ثانية"]
+    C2 --> C3["حل الأحاجي والمفارقات المنطقية المعقدة"]
+    C3 --> C4["المناظرة، قلب الأدلة، وسبر الفكر النقدي الحي"]
   end
 ```
 
@@ -56,10 +56,10 @@ flowchart TD
 
 ```mermaid
 flowchart LR
-  Start[إلقاء السؤال الخاطف] --> Bell[قرع الجرس خلال 10 ثوانٍ]
-  Bell --> Correct{الإجابة صحيحة؟}
-  Correct -- نعم --> Plus[+5 درجات للفريق]
-  Correct -- لا --> Minus[-3 درجات وتحول للخصم]
+  Start["إلقاء السؤال الخاطف"] --> Bell["قرع الجرس خلال 10 ثوانٍ"]
+  Bell --> Correct{"الإجابة صحيحة؟"}
+  Correct -- نعم --> Plus["+5 درجات للفريق"]
+  Correct -- لا --> Minus["-3 درجات وتحول للخصم"]
 ```
 
 ### بنك الأسئلة الخاطفة المصنفة:
@@ -129,10 +129,10 @@ flowchart LR
 
 ```mermaid
 flowchart TD
-  Arg[طرح النص الجدلي المغالط] --> Analyze[تحليل المتسابق الصوري 30 ثانية]
-  Analyze --> Step1[1. تسمية المغالطة الفنية]
-  Analyze --> Step2[2. كشف موضع الخلل الصوري]
-  Analyze --> Step3[3. صياغة الرد الحاسم المفحم]
+  Arg["طرح النص الجدلي المغالط"] --> Analyze["تحليل المتسابق الصوري 30 ثانية"]
+  Analyze --> Step1["1. تسمية المغالطة الفنية"]
+  Analyze --> Step2["2. كشف موضع الخلل الصوري"]
+  Analyze --> Step3["3. صياغة الرد الحاسم المفحم"]
 ```
 
 ---
@@ -208,8 +208,8 @@ flowchart TD
 
 ```mermaid
 flowchart LR
-  Riddle[طرح اللغز المنطقي المعقد] --> Thinking[تأمل التركيب الصوري]
-  Thinking --> Solution[تقديم الحل الدقيق المبرهن]
+  Riddle["طرح اللغز المنطقي المعقد"] --> Thinking["تأمل التركيب الصوري"]
+  Thinking --> Solution["تقديم الحل الدقيق المبرهن"]
 ```
 
 ---
@@ -358,9 +358,9 @@ flowchart TD
 
 ```mermaid
 flowchart LR
-  Given[المعطى: النتيجة المطلوبة + مقدمة واحدة] --> Brain[الهندسة المنطقية العكسية]
-  Brain --> Missing[استخراج المقدمة المفقودة]
-  Brain --> Figure[تحديد شكل القياس والضرب]
+  Given["المعطى: النتيجة المطلوبة + مقدمة واحدة"] --> Brain["الهندسة المنطقية العكسية"]
+  Brain --> Missing["استخراج المقدمة المفقودة"]
+  Brain --> Figure["تحديد شكل القياس والضرب"]
 ```
 
 ---
@@ -417,11 +417,11 @@ flowchart LR
 
 ```mermaid
 flowchart TD
-  Claim[دعوى المعلل + دليله] --> Action{سلاح السائل الهجومي}
-  Action -->|1. المنع| Man[منع صغرى أو كبرى ومطالبته بالدليل]
-  Action -->|2. النقض| Naqd[إيراد مثال مضاد يكسر كلية القاعدة]
-  Action -->|3. المعارضة| Muarada[بناء قياس مستقل يثبت نقيض الدعوى]
-  Action -->|4. القلب| Qalb[قلب عين دليل الخصم حجة عليه!]
+  Claim["دعوى المعلل + دليله"] --> Action{"سلاح السائل الهجومي"}
+  Action -->|1. المنع| Man["منع صغرى أو كبرى ومطالبته بالدليل"]
+  Action -->|2. النقض| Naqd["إيراد مثال مضاد يكسر كلية القاعدة"]
+  Action -->|3. المعارضة| Muarada["بناء قياس مستقل يثبت نقيض الدعوى"]
+  Action -->|4. القلب| Qalb["قلب عين دليل الخصم حجة عليه!"]
 ```
 
 ---
@@ -526,14 +526,14 @@ flowchart TD
 ```mermaid
 flowchart TD
   subgraph Stage[المسرح وحلبة المنافسة]
-    P1[فريق المنصة أ: 3 فرسان] --- Arena[طاولة التحكيم وشاشة العرض المركزية] --- P2[فريق المنصة ب: 3 فرسان]
+    P1["فريق المنصة أ: 3 فرسان"] --- Arena["طاولة التحكيم وشاشة العرض المركزية"] --- P2["فريق المنصة ب: 3 فرسان"]
   end
 
   subgraph Rounds[المراحل الخمس للبطولة]
-    R1[1. جولة كسر الجليد: الأجراس الخاطفة - 10 أسئلة] --> R2[2. جولة صيد المغالطات الواقعية - حالتان]
-    R2 --> R3[3. جولة فك الأحاجي والألغاز المنطقية - لغزان]
-    R3 --> R4[4. جولة التخمين السريع: من أنا؟ - 3 بطاقات]
-    R4 --> R5[5. جولة المناظرة الخاطفة والمواجهة - 5 دقائق]
+    R1["1. جولة كسر الجليد: الأجراس الخاطفة - 10 أسئلة"] --> R2["2. جولة صيد المغالطات الواقعية - حالتان"]
+    R2 --> R3["3. جولة فك الأحاجي والألغاز المنطقية - لغزان"]
+    R3 --> R4["4. جولة التخمين السريع: من أنا؟ - 3 بطاقات"]
+    R4 --> R5["5. جولة المناظرة الخاطفة والمواجهة - 5 دقائق"]
   end
 ```
 
@@ -561,11 +561,11 @@ flowchart TD
 
 ## المراجع والمصادر المرتبطة بالمذكرة داخل المستودع (File References)
 
-- نص المتن المعتمد: [Tasrih-al-mantiq.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Tasrih-al-mantiq.md)
-- الشرح والخرائط والمفاهيم الإنجليزية: [Tasrih-al-Mantiq-note-En.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-note-En.md)
-- الشرح باللغة المليبارية: [Tasrih-al-Mantiq-note-Ml.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-note-Ml.md)
-- موسوعة الأمثلة الرباعية التراثية والمعاصرة: [Tasrih-al-Mantiq-Examples.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-Examples.md)
-- معجم المصطلحات المنطقية الثلاثي الكامل: [Tasrih-al-Mantiq-Complete-Glossary.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-Complete-Glossary.md)
-- التحليلات الإحصائية والهيكلية لكلمات المتن: [Tasrih-al-Mantiq-Analytics.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-Analytics.md)
-- جداول تصنيف القضايا والأشكال: [Tasrih-al-Mantiq-Tables.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-Tables.md)
-- دليل تنظيم المهرجانات والمسابقات الرسمية: [manual.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Fest/velichathirutt/manual.md)
+- نص المتن المعتمد: [Tasrih-al-mantiq.md](../Tasrih-al-mantiq.md)
+- الشرح والخرائط والمفاهيم الإنجليزية: [Tasrih-al-Mantiq-note-En.md](Tasrih-al-Mantiq-note-En.md)
+- الشرح باللغة المليبارية: [Tasrih-al-Mantiq-note-Ml.md](Tasrih-al-Mantiq-note-Ml.md)
+- موسوعة الأمثلة الرباعية التراثية والمعاصرة: [Tasrih-al-Mantiq-Examples.md](Tasrih-al-Mantiq-Examples.md)
+- معجم المصطلحات المنطقية الثلاثي الكامل: [Tasrih-al-Mantiq-Complete-Glossary.md](Tasrih-al-Mantiq-Complete-Glossary.md)
+- التحليلات الإحصائية والهيكلية لكلمات المتن: [Tasrih-al-Mantiq-Analytics.md](Tasrih-al-Mantiq-Analytics.md)
+- جداول تصنيف القضايا والأشكال: [Tasrih-al-Mantiq-Tables.md](Tasrih-al-Mantiq-Tables.md)
+- دليل تنظيم المهرجانات والمسابقات الرسمية: *manual.md* *(ملف داخلي غير مرفق بالمستودع العام)*

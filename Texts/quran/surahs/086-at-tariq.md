@@ -1,10 +1,10 @@
 ---
 surah_number: 86
-name_arabic: "الطَّارِق"
+name_arabic: "الطَّارِق"
 name_transliterated: "Aṭ-Ṭāriq"
 name_english: "The Morning Star"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 36
 total_verses: 17
 juz: [30]
@@ -12,14 +12,14 @@ pages: [591, 591]
 sajdah_verses: []
 ---
 
-# سُورَةُ الطَّارِق
+# سُورَةُ الطَّارِق
 ### Aṭ-Ṭāriq — The Morning Star
 
 <div align="center">
 
-**سُورَةُ الطَّارِق** (Aṭ-Ṭāriq - The Morning Star)
+**سُورَةُ الطَّارِق** (Aṭ-Ṭāriq - The Morning Star)
 
-**رقم السورة**: 86 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 17 | **ترتيب النزول**: 36 | **الجزء**: 30 | **الصفحة**: 591
+**رقم السورة**: 86 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 17 | **ترتيب النزول**: 36 | **الجزء**: 30 | **الصفحة**: 591
 
 [⬅️ السورة السابقة: البُرُوج (Al-Burūj)](085-al-buruj.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الأَعْلَى (Al-A‘lā) ➡️](087-al-ala.md)
 

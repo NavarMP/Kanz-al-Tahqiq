@@ -1,10 +1,10 @@
 ---
 surah_number: 102
-name_arabic: "التَّكَاثُر"
+name_arabic: "التَّكَاثُر"
 name_transliterated: "At-Takāthur"
 name_english: "Rivalry in World Increase"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 16
 total_verses: 8
 juz: [30]
@@ -12,14 +12,14 @@ pages: [600, 600]
 sajdah_verses: []
 ---
 
-# سُورَةُ التَّكَاثُر
+# سُورَةُ التَّكَاثُر
 ### At-Takāthur — Rivalry in World Increase
 
 <div align="center">
 
-**سُورَةُ التَّكَاثُر** (At-Takāthur - Rivalry in World Increase)
+**سُورَةُ التَّكَاثُر** (At-Takāthur - Rivalry in World Increase)
 
-**رقم السورة**: 102 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 8 | **ترتيب النزول**: 16 | **الجزء**: 30 | **الصفحة**: 600
+**رقم السورة**: 102 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 8 | **ترتيب النزول**: 16 | **الجزء**: 30 | **الصفحة**: 600
 
 [⬅️ السورة السابقة: القَارِعَة (Al-Qāri‘ah)](101-al-qariah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: العَصْر (Al-‘Aṣr) ➡️](103-al-asr.md)
 

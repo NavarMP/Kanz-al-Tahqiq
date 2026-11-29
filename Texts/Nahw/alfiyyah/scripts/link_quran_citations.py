@@ -38,6 +38,17 @@ def ar_to_int(s):
         elif ch.isdigit(): val = val * 10 + int(ch)
     return val
 
+def _norm_surah_name(name):
+    """Strip diacritics and normalize Arabic letters for exact surah matching."""
+    cleaned = re.sub(r'[\u064B-\u065F\u0670\u0640\s]', '', name)
+    cleaned = re.sub(r'[إأآا]', 'ا', cleaned)
+    cleaned = cleaned.replace('ة', 'ه').replace('ى', 'ي')
+    return cleaned
+
+
+SURAH_NORM = {_norm_surah_name(k): v for k, v in SURAH_NAMES.items()}
+
+
 def standardize_quran_links(text):
     # Matches patterns like: [البقرة: ١٩٦] not followed by (https://quran.com...)
     def repl(m):
@@ -50,13 +61,7 @@ def standardize_quran_links(text):
         if text[end_pos:end_pos+4] == '(htt':
             return full
             
-        surah_id = SURAH_NAMES.get(surah)
-        if not surah_id:
-            # try fuzzy or partial
-            for k, v in SURAH_NAMES.items():
-                if k in surah or surah in k:
-                    surah_id = v
-                    break
+        surah_id = SURAH_NAMES.get(surah) or SURAH_NORM.get(_norm_surah_name(surah))
                     
         if surah_id:
             ayah_id = ar_to_int(ayah_str)

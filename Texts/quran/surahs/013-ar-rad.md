@@ -1,10 +1,10 @@
 ---
 surah_number: 13
-name_arabic: "الرَّعْد"
+name_arabic: "الرَّعْد"
 name_transliterated: "Ar-Ra‘d"
 name_english: "The Thunder"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 96
 total_verses: 43
 juz: [13]
@@ -12,14 +12,14 @@ pages: [249, 255]
 sajdah_verses: [15]
 ---
 
-# سُورَةُ الرَّعْد
+# سُورَةُ الرَّعْد
 ### Ar-Ra‘d — The Thunder
 
 <div align="center">
 
-**سُورَةُ الرَّعْد** (Ar-Ra‘d - The Thunder)
+**سُورَةُ الرَّعْد** (Ar-Ra‘d - The Thunder)
 
-**رقم السورة**: 13 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 43 | **ترتيب النزول**: 96 | **الجزء**: 13 | **الصفحة**: 249-255
+**رقم السورة**: 13 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 43 | **ترتيب النزول**: 96 | **الجزء**: 13 | **الصفحة**: 249-255
 
 [⬅️ السورة السابقة: يُوسُف (Yūsuf)](012-yusuf.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: إِبْرَاهِيم (Ibrāhīm) ➡️](014-ibrahim.md)
 

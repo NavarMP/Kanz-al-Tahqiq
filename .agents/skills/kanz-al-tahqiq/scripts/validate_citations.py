@@ -45,6 +45,10 @@ SHAMELA_CANONICAL_CATALOG = {
     "9811": ("حصن المسلم", "القحطاني"),
     "1673": ("فتح الباري", "ابن حجر العسقلاني"),
     "1711": ("شرح صحيح مسلم", "النووي"),
+    "2186": ("المجموع شرح المهذب", "النووي"),
+    "10906": ("سير أعلام النبلاء", "الذهبي"),
+    "12286": ("الأعلام", "الزركلي"),
+    "12397": ("تاريخ الإسلام", "الذهبي"),
 }
 
 # Known Confabulated or Mismatched IDs to explicitly reject
@@ -67,6 +71,13 @@ SHAMELA_DISALLOWED_IDS = {
     "11812": "al-Milal wa al-Nihal - was mistakenly cited as Sharh Ibn 'Aqil",
     "23833": "Sirat Ibn Hisham - was mistakenly cited as Sharh Shawahid al-Talkhis",
     "21575": "Madha Khasira al-Alam - was mistakenly cited as Amr ibn al-Ahtam",
+    "10706": "al-Qanun fi al-Tibb (Ibn Sina) - was mistakenly cited as al-Hikam al-Ata'iyyah / Iqaz al-Himam",
+    "2167": "al-Ibhaj fi Sharh al-Minhaj (Subki) - was mistakenly cited as Minhaj al-Talibin",
+    "6733": "al-Intiqa' (Ibn Abd al-Barr) - was mistakenly cited as Alfiyyat Ibn Malik",
+    "2174": "Sahih/Da'if al-Jami' - was mistakenly cited as Jam' al-Jawami'",
+    "6949": "Unverified Hadith collection ID - was mistakenly cited as Mir'at al-Janan",
+    "21650": "Unverified Musnad/Tafsir ID - was mistakenly cited as I'lam al-Nubala'",
+    "9684": "Unverified Shamela ID - was cited without canonical book verification for Qawa'id al-Ahkam",
 }
 
 # Canonical Quran Surah Ayah Counts
@@ -87,6 +98,61 @@ QURAN_AYAH_COUNTS = [
 
 LINK_PATTERN = re.compile(r'\[([^\]]+)\]\((https?://[^\)\s]+)\)')
 
+
+def check_url_citations(url, label, loc_prefix, filepath=""):
+    """Validate a single URL against Shamela, Quran, Sunnah, Al-Diwan, and placeholder rules."""
+    errors = []
+    warnings = []
+
+    # 1. Check for unresolved placeholders
+    if '<number' in url or '<id' in url:
+        if 'references' not in filepath:
+            errors.append(f"{loc_prefix}: Unresolved placeholder in citation URL: {url}")
+
+    # 2. Shamela.ws checks
+    if 'shamela.ws/book/' in url:
+        bid_match = re.search(r'shamela\.ws/book/(\d+)', url)
+        if bid_match:
+            bid = bid_match.group(1)
+            if bid in SHAMELA_DISALLOWED_IDS:
+                errors.append(f"{loc_prefix}: Disallowed/confabulated Shamela ID {bid} ({SHAMELA_DISALLOWED_IDS[bid]})")
+            elif bid not in SHAMELA_CANONICAL_CATALOG and bid != "00000":
+                warnings.append(f"{loc_prefix}: Uncataloged Shamela ID {bid} in '{label}'. Verify against canonical catalog.")
+
+    # 3. Quran.com checks (handles /surah/ayah, /surah:ayah, and /surah/a1-a2)
+    if 'quran.com/' in url:
+        q_match = re.search(r'quran\.com/(\d+)(?:[:/](\d+)(?:-(\d+))?)?', url)
+        if q_match:
+            surah = int(q_match.group(1))
+            ayah_start = int(q_match.group(2)) if q_match.group(2) else None
+            ayah_end = int(q_match.group(3)) if q_match.group(3) else None
+            if surah < 1 or surah > 114:
+                errors.append(f"{loc_prefix}: Invalid Quran surah {surah} in URL: {url}")
+            elif ayah_start is not None:
+                max_ayah = QURAN_AYAH_COUNTS[surah - 1]
+                if ayah_start < 1 or ayah_start > max_ayah:
+                    errors.append(f"{loc_prefix}: Invalid Ayah {ayah_start} for Surah {surah} (max {max_ayah}) in URL: {url}")
+                if ayah_end is not None and (ayah_end < ayah_start or ayah_end > max_ayah):
+                    errors.append(f"{loc_prefix}: Invalid Ayah range {ayah_start}-{ayah_end} for Surah {surah} (max {max_ayah}) in URL: {url}")
+
+    # 4. Sunnah.com checks
+    if 'sunnah.com/' in url:
+        if 'muslim:introduction' in url:
+            errors.append(f"{loc_prefix}: Invalid Sunnah route format 'muslim:introduction'. Use 'sunnah.com/muslim/introduction'.")
+        if 'malik/36/31' in url:
+            errors.append(f"{loc_prefix}: Non-standard Muwatta path 'malik/36/31'. Use verified hadith ID.")
+
+    # 5. Al-Diwan confabulated categories
+    if 'aldiwan.net/cat-poet-' in url:
+        errors.append(f"{loc_prefix}: Confabulated /cat-poet- slug on Al-Diwan: {url}. Use clean poet name or verified poem URL.")
+
+    # 6. Unicode Malayalam corruption check
+    if 'wikipedia.org' in url and '%E0%B4%87%E0%B5%81' in url:
+        errors.append(f"{loc_prefix}: Corrupted Malayalam Unicode sequence in Wikipedia URL.")
+
+    return errors, warnings
+
+
 def validate_citations_in_file(filepath):
     errors = []
     warnings = []
@@ -98,50 +164,9 @@ def validate_citations_in_file(filepath):
         for match in LINK_PATTERN.finditer(line):
             label = match.group(1).strip()
             url = match.group(2).strip()
-
-            # 1. Check for unresolved placeholders
-            if '<number' in url or '<id' in url:
-                # Allow only if inside references directory as example documentation
-                if 'references' not in filepath:
-                    errors.append(f"Line {line_idx}: Unresolved placeholder in citation URL: {url}")
-
-            # 2. Shamela.ws checks
-            if 'shamela.ws/book/' in url:
-                bid_match = re.search(r'shamela\.ws/book/(\d+)', url)
-                if bid_match:
-                    bid = bid_match.group(1)
-                    if bid in SHAMELA_DISALLOWED_IDS:
-                        errors.append(f"Line {line_idx}: Disallowed/confabulated Shamela ID {bid} ({SHAMELA_DISALLOWED_IDS[bid]})")
-                    elif bid not in SHAMELA_CANONICAL_CATALOG and bid != "00000":
-                        warnings.append(f"Line {line_idx}: Uncataloged Shamela ID {bid} in '{label}'. Verify against canonical catalog.")
-
-            # 3. Quran.com checks
-            if 'quran.com/' in url:
-                q_match = re.search(r'quran\.com/(\d+)(?:/(\d+))?', url)
-                if q_match:
-                    surah = int(q_match.group(1))
-                    ayah = int(q_match.group(2)) if q_match.group(2) else None
-                    if surah < 1 or surah > 114:
-                        errors.append(f"Line {line_idx}: Invalid Quran surah {surah} in URL: {url}")
-                    elif ayah is not None:
-                        max_ayah = QURAN_AYAH_COUNTS[surah - 1]
-                        if ayah < 1 or ayah > max_ayah:
-                            errors.append(f"Line {line_idx}: Invalid Ayah {ayah} for Surah {surah} (max {max_ayah}) in URL: {url}")
-
-            # 4. Sunnah.com checks
-            if 'sunnah.com/' in url:
-                if 'muslim:introduction' in url:
-                    errors.append(f"Line {line_idx}: Invalid Sunnah route format 'muslim:introduction'. Use 'sunnah.com/muslim/introduction'.")
-                if 'malik/36/31' in url:
-                    errors.append(f"Line {line_idx}: Non-standard Muwatta path 'malik/36/31'. Use verified hadith ID.")
-
-            # 5. Al-Diwan confabulated categories
-            if 'aldiwan.net/cat-poet-' in url:
-                errors.append(f"Line {line_idx}: Confabulated /cat-poet- slug on Al-Diwan: {url}. Use clean poet name or verified poem URL.")
-
-            # 6. Unicode Malayalam corruption check
-            if 'wikipedia.org' in url and '%E0%B4%87%E0%B5%81' in url:
-                errors.append(f"Line {line_idx}: Corrupted Malayalam Unicode sequence in Wikipedia URL.")
+            errs, warns = check_url_citations(url, label, f"Line {line_idx}", filepath=filepath)
+            errors.extend(errs)
+            warnings.extend(warns)
 
     return errors, warnings
 
@@ -163,26 +188,18 @@ def validate_docx_file(filepath):
     for r_id, rel in doc.part.rels.items():
         if rel.reltype == RT.HYPERLINK:
             url = rel.target_ref
-            if 'shamela.ws/book/' in url:
-                bid_match = re.search(r'shamela\.ws/book/(\d+)', url)
-                if bid_match:
-                    bid = bid_match.group(1)
-                    if bid in SHAMELA_DISALLOWED_IDS:
-                        errors.append(f"Rel {r_id}: Disallowed/confabulated Shamela ID {bid} ({SHAMELA_DISALLOWED_IDS[bid]}) in target {url}")
-                    elif bid not in SHAMELA_CANONICAL_CATALOG and bid != "00000":
-                        warnings.append(f"Rel {r_id}: Uncataloged Shamela ID {bid} in target {url}")
-            if 'sunnah.com/' in url:
-                if 'muslim:introduction' in url:
-                    errors.append(f"Rel {r_id}: Invalid Sunnah route format 'muslim:introduction'.")
-                if 'malik/36/31' in url:
-                    errors.append(f"Rel {r_id}: Non-standard Muwatta path 'malik/36/31'.")
+            errs, warns = check_url_citations(url, f"hyperlink:{r_id}", f"Rel {r_id}", filepath=filepath)
+            errors.extend(errs)
+            warnings.extend(warns)
 
     # Check text inside paragraphs
     for p_idx, p in enumerate(doc.paragraphs, 1):
         for match in LINK_PATTERN.finditer(p.text):
+            label = match.group(1).strip()
             url = match.group(2).strip()
-            if any(dis in url for dis in ['21715', '21643', 'malik/36/31']):
-                errors.append(f"Para {p_idx}: Disallowed citation URL in text: {url}")
+            errs, warns = check_url_citations(url, label, f"Para {p_idx}", filepath=filepath)
+            errors.extend(errs)
+            warnings.extend(warns)
 
     return errors, warnings
 
@@ -197,23 +214,24 @@ def main():
     print(f" Kanz al-Taḥqīq Citation Integrity Verifier: {root_dir}")
     print("=" * 80)
 
-    total_files = 0
+    total_md_files = 0
+    total_docx_files = 0
     files_with_errors = 0
     total_errors = 0
     total_warnings = 0
 
     for root, dirs, files in os.walk(root_dir):
-        if any(ignored in root for ignored in ['.git', '.gemini', 'node_modules', 'brain']):
-            continue
+        dirs[:] = sorted(d for d in dirs if d not in {'.git', '.gemini', 'node_modules', 'brain', '__pycache__'})
         for file in sorted(files):
             if file.endswith('.md') or file.endswith('.docx'):
                 filepath = os.path.join(root, file)
                 relpath = os.path.relpath(filepath, root_dir)
-                total_files += 1
 
                 if file.endswith('.md'):
+                    total_md_files += 1
                     errors, warnings = validate_citations_in_file(filepath)
                 else:
+                    total_docx_files += 1
                     errors, warnings = validate_docx_file(filepath)
                 if errors or (args.strict and warnings):
                     files_with_errors += 1
@@ -229,7 +247,8 @@ def main():
 
     print("\n" + "=" * 80)
     print(f" Citation Audit Summary:")
-    print(f" Total Markdown Files Scanned: {total_files}")
+    print(f" Total Markdown Files Scanned: {total_md_files}")
+    print(f" Total DOCX Files Scanned:     {total_docx_files}")
     print(f" Files with Citation Errors:    {files_with_errors}")
     print(f" Total Citation Errors:         {total_errors}")
     print(f" Total Citation Warnings:       {total_warnings}")

@@ -2,7 +2,7 @@
 ## അറിവ്: തസവ്വുറും തസ്ദീഖും — Epistemology of Cognition: Conception & Assent
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 01. خطبة الكتاب](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/01-muqaddimah-wa-khutbah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 03. أنواع الدلالات الست ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/03-anwa-al-dalalat.md)
+[⏮️ മുൻ അധ്യായം: 01. خطبة الكتاب](01-muqaddimah-wa-khutbah.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 03. أنواع الدلالات الست ⏭️](03-anwa-al-dalalat.md)
 
 ---
 
@@ -149,4 +149,4 @@ flowchart TD
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 01. خطبة الكتاب](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/01-muqaddimah-wa-khutbah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 03. أنواع الدلالات الست ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/03-anwa-al-dalalat.md)
+[⏮️ മുൻ അധ്യായം: 01. خطبة الكتاب](01-muqaddimah-wa-khutbah.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 03. أنواع الدلالات الست ⏭️](03-anwa-al-dalalat.md)
