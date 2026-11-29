@@ -8,6 +8,7 @@
   <p>
     <a href="#the-collection">Explore the collection</a> ·
     <a href="#contribute">Contribute</a> ·
+    <a href="#ai-agent-navigation-and-tooling">AI navigation</a> ·
     <a href="#sources-and-editorial-notes">Sources &amp; editorial notes</a>
   </p>
 
@@ -33,6 +34,7 @@
 - [Why Markdown](#why-markdown)
 - [Repository map](#repository-map)
 - [Contribute](#contribute)
+- [AI-agent navigation and tooling](#ai-agent-navigation-and-tooling)
 - [Open collaboration and licensing](#open-collaboration-and-licensing)
 - [Analytics](#analytics)
 - [Sources and editorial notes](#sources-and-editorial-notes)
@@ -41,11 +43,11 @@
 
 ## The project
 
-Kanz al-Taḥqīq (كنز التحقيق) is a text-first study archive for readers who want to engage closely with classical works and the ideas around them. Its current collection spans **fiqh, logic, and Arabic grammar**, alongside explanatory notes, public-speaking material, and Malayalam articles. Arabic is kept central, with English and Malayalam editions where available.
+Kanz al-Taḥqīq (كنز التحقيق) is a text-first study archive for readers who want to engage closely with classical works and the ideas around them. Its current collection spans **the Qurʾān, adhkār and awrād, fiqh, logic, Arabic grammar, morphology (*ṣarf*), rhetoric (*balāghah*), *taṣawwuf*, and classical *khuṭab***, alongside explanatory notes, public-speaking scripts, formal debates, articles, dialogues, poetry, and devotional songs. Arabic is kept central, with English and Malayalam editions where available.
 
 The aim is practical: make useful material easier to find, read, search, quote, compare, teach, and revise. A source text, its translation, and a learner's commentary are different things; the repository keeps those layers identifiable and links to references wherever the records provide them.
 
-This is a **digital study aid**, not a scholarly institution, a substitute for a qualified teacher, or a source of personal religious rulings. Some files are working translations or machine-assisted text and are labelled accordingly. Please read each document's own scope and source notes before relying on it.
+This is a **digital study aid**, not a scholarly institution, a substitute for a qualified teacher, or a source of personal religious rulings. Some files are working translations, OCR drafts, or machine-assisted text and are labelled accordingly. Please read each document's own scope and source notes before relying on it.
 
 ## Vision and mission
 
@@ -73,18 +75,25 @@ These are directions for the project, not dated promises:
 
 ## The collection
 
-The repository currently contains **24 Markdown documents** across **three study areas** and **three languages**. The collection is small enough to browse directly and organized so related files stay together.
+The repository currently contains **524 Markdown documents** (**501** across the main content directories) spanning ten study vaults under `Texts/` and seven prose, oratory, literary, and game collections, primarily across **Arabic, English, and Malayalam** (with an Urdu naʿt).
 
 | Area | Work and materials | Languages and notes |
 |---|---|---|
-| **Fiqh** | [Fatḥ al-Muʿīn — Arabic text](Texts/Fiqh/fath-al-muin/fath-al-muin.md), [Malayalam translation](Texts/Fiqh/fath-al-muin/fath-al-muin-ml.md), and [Arabic–Malayalam study notes](Texts/Fiqh/fath-al-muin/Notes/Fath-al-Muin-Study-Note-Ar-Ml.md) | The available text covers the introduction and prayer material through the funeral prayer. The Arabic vocalization is automatically generated; the Malayalam translation is marked as a preliminary machine translation. |
-| **Logic** | [Taṣrīḥ al-Manṭiq — Arabic](Texts/Mantiq/tasrih-al-mantiq/Tasrih-al-mantiq.md), [English](Texts/Mantiq/tasrih-al-mantiq/Tasrih-al-Mantiq-En.md), and [Malayalam](Texts/Mantiq/tasrih-al-mantiq/Tasrih-al-Mantiq-ml.md), with [Arabic](Texts/Mantiq/tasrih-al-mantiq/Notes/tasrih-al-mantiq-note.md), [English](Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-note-En.md), and [Malayalam](Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-note-Ml.md) study guides | The guides map the text, explain its topics, and include tables, diagrams, and examples. The English guide describes how it compares the supplied text with a 2019 fourth edition from Jamia Islamia Hind. |
-| **Arabic grammar** | [Alfiyyah Ibn Mālik](Texts/Nahw/alfiyyah/alfiyyah-ibn-malik.md) and a [study sheet and thematic index for *Sharḥ al-Khulāṣah al-Alfiyyah*](Texts/Nahw/alfiyyah/Sharh/Sharh-alfiyyah-by-makhdumayn.md) | The poem file has an Arabic chapter index. The study sheet summarizes a named printed edition; it is not a full transcription of the commentary. |
+| **Qurʾān** | [Qurʾān index](Texts/quran/README.md), [Sūrah index](Texts/quran/INDEX.md), [604-page Medina Muṣḥaf index](Texts/quran/PAGES.md), [114 surah files](Texts/quran/surahs/), and [complete single-file edition](Texts/quran/Quran-Complete.md) | Uthmani text derived from the Tanzil Project across 6,236 āyāt with Medina page markers and an automated integrity verifier. |
+| **Adhkār & Awrād** | [Compendium overview](Texts/Adhkar-wa-Awrad/README.md) and [master index](Texts/Adhkar-wa-Awrad/INDEX.md) across 12 thematic folders | 69 vocalized Arabic Markdown files covering daily litanies, canonical *rātibs*, *aḥzāb*, *ṣalawāt*, Qurʾānic and prophetic *duʿāʾs*, and seasonal *awrād*. |
+| **Fiqh** | [Fatḥ al-Muʿīn — Arabic text](Texts/Fiqh/fath-al-muin/fath-al-muin.md), [Malayalam translation](Texts/Fiqh/fath-al-muin/fath-al-muin-ml.md), [Arabic–Malayalam study notes](Texts/Fiqh/fath-al-muin/Notes/Fath-al-Muin-Study-Note-Ar-Ml.md), and [rare-vocabulary glossary](Texts/Fiqh/fath-al-muin/Notes/Fath-al-Muin-Glossary-Ar-Ml-En.md) | The available text covers the introduction and prayer material through the funeral prayer. The Arabic vocalization is automatically generated; the Malayalam translation is marked as a preliminary machine translation. |
+| **Logic (*Manṭiq*)** | [Taṣrīḥ al-Manṭiq — Arabic](Texts/Mantiq/tasrih-al-mantiq/Tasrih-al-mantiq.md), [English](Texts/Mantiq/tasrih-al-mantiq/Tasrih-al-Mantiq-En.md), and [Malayalam](Texts/Mantiq/tasrih-al-mantiq/Tasrih-al-Mantiq-ml.md), with [Arabic](Texts/Mantiq/tasrih-al-mantiq/Notes/tasrih-al-mantiq-note.md), [English](Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-note-En.md), and [Malayalam](Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-note-Ml.md) study guides, [24 chapter notes](Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md), glossaries, trees, tables, and quiz banks | The guides map the text, explain its topics, and include tables, diagrams, and examples. The English guide describes how it compares the supplied text with a 2019 fourth edition from Jamia Islamia Hind. |
+| **Arabic grammar (*Naḥw*)** | [Alfiyyah Ibn Mālik](Texts/Nahw/alfiyyah/alfiyyah-ibn-malik.md), [Malayalam edition](Texts/Nahw/alfiyyah/alfiyyah-ibn-malik-ml.md), [82 chapter index](Texts/Nahw/alfiyyah/chapters/README.md), and [study sheet and chapters for *Sharḥ al-Khulāṣah al-Alfiyyah*](Texts/Nahw/alfiyyah/Sharh/Sharh-alfiyyah-by-makhdumayn.md) with [shawāhid](Texts/Nahw/alfiyyah/Sharh/shawahid-sharh-al-makhdumayn.md) | Includes Arabic chapter splits and a structured summary/extraction of the Makhdūm commentary edition alongside verse collation tooling. |
+| **Arabic morphology (*Ṣarf*)** | [Ṣarf library index](Texts/Sarf/README.md), [Mīzān](Texts/Sarf/mizan/mizan.md), [Ajnās al-Ṣughrā](Texts/Sarf/ajnas-al-sughra/ajnas-al-sughra.md), [Ajnās al-Kubrā](Texts/Sarf/ajnas-al-kubra/ajnas-al-kubra.md), [Zanjān](Texts/Sarf/zanjan/zanjan-al-matn.md), [shared aids](Texts/Sarf/sarf-auxiliary/mabadi-ilm-al-sarf.md), and [Source Coverage Ledger](Texts/Sarf/SOURCE_COVERAGE.md) | First-pass OCR working transcriptions and structural visual checks accompanied by source scans; most pages still await full line-by-line collation. |
+| **Arabic rhetoric (*Balāghah*)** | [Al-Balāghah al-Wāḍiḥah](Texts/Balagha/Balaghat-al-wadhihah/balagha-al-wadhihah.md), [680-unit poetic shawāhid index](Texts/Balagha/Balaghat-al-wadhihah/poems/README.md), and [Qawāʿid al-Balāghah](Texts/Balagha/qawaid-al-balagha/qawaid-al-balagha.md) | Arabic rhetorical manuals paired with categorized poetic evidence across *al-Bayān*, *al-Maʿānī*, *al-Badīʿ*, and selected *qaṣāʾid*. |
+| **Taṣawwuf & Classical *Khuṭab*** | [Hidāyat al-Adhkiyāʾ](Texts/Tasawwuf/Adhkiyah/README.md) ([Arabic](Texts/Tasawwuf/Adhkiyah/hidayat-al-adhkiya.md), [Malayalam](Texts/Tasawwuf/Adhkiyah/hidayat-al-adhkiya-ml.md), [index](Texts/Tasawwuf/Adhkiyah/INDEX.md), [study aids](Texts/Tasawwuf/Adhkiyah/study/trilingual-lexicon.md)) and [Dīwān Khuṭab Ibn Nubātah](Texts/khutuba/khutuba-al-nubatiyah.md) | *Hidāyat al-Adhkiyāʾ* is a repaired reading edition of 188 couplets pending full scholarly collation; *Khuṭab Ibn Nubātah* is vocalized Arabic transcribed from a 2012 Kuwait edition. |
+| **Scholarly favorites vault** | [Rawḍat al-Farāʾid](Texts/favorite/README.md) (`01_ayat.md`–`08_fawaid_lataif.md`) | Curated collections of Qurʾānic āyāt, aḥādīth, poems, scholar passages, biographies, canonical books, supplications, and linguistic gems. |
 | **Articles — English** | [Lessons from Hijrah: Embracing Change for a Better Future](Articles/English/lessons-from-hijrah.md) | Essay published in *Insight Magazine* (Alathurpadi Dars Students Association). |
 | **Articles — Malayalam** | [ഹദീസിലെ ശൈഖാനി](Articles/Malayalam/hadithile-sheikhani.md), [അല്ലാഹു മൊറാലിറ്റിക്കെതിരോ?](Articles/Malayalam/allahu-moralitykkethiro.md), [റിവേഴ്സ് ഗിയറിൽ ഓടുന്ന so-called ‘പുരോഗമനം’](Articles/Malayalam/reverse-gear-progress.md), [ലോകകപ്പ്: ബഹിഷ്കരിക്കേണ്ടവർ തോളിലേറ്റുന്നു](Articles/Malayalam/world-cup-boycott.md), and [ഖദീജ ബീവി (റ): ലോക കാരുണ്യരുടെ പാതി](Articles/Malayalam/khadija-beevi.md) | Essays published in *Darshanam Magazine* and *Al-Asr* (Alathurpadi Dars Students Association). |
-| **Speeches and essays** | [Spirituality Is Far from Wahhabism — English](speeches/English/spirituality-wahhabism.md), [group version](speeches/English/spirituality-wahabism-group.md), [AI-assisted draft](speeches/English/spirituality-wahhabism-chatgpt.md), [Sufism Is Love — Malayalam](speeches/Malayalam/sufism-is-love.md), [opening address](speeches/Malayalam/opening-speech-soul-pain-and-light.md), [Man is Not a Political Animal but a Spiritual One](speeches/Malayalam/manushyan-rashtreeya-jeeviyalla-aathmeeya-jeeviyanu.md), [Da'wah: Medium and Message](speeches/Malayalam/dawah-medium-and-message.md), [Nature and Spiritual Responsibility](speeches/Malayalam/prakrithi-duranthangalum-aatmeeya-bodhyavum.md), and [Tawbah Naṣūḥah — Arabic speech with Malayalam meanings](speeches/Arabic/tawbah-nasuhah.md) | Public-speaking and reflective material on spirituality, *taṣawwuf*, da'wah, and religious life. Citations appear in the individual pieces. |
-| **Debate (*Munāḍharah*)** | [Arabic — AI: Blessing or Threat? (FOR Team)](debate/arabic/MASTER-PACK.md) and [Malayalam — AI: Existential Threat (AGAINST Team)](debate/malayalam/MASTER-PACK.md) | Scholastic Munāḍharah packs: timed stage scripts, logical syllogisms, cross-examination question banks, rebuttal matrices, and verified evidence. |
-| **Editorial & AI Standards** | [Master Prompt Engineering Playbook](PROMPT_MASTER_SHEET.md), [Transliteration Master Sheet](TRANSLITERATION_MASTER_SHEET.md), and [DOCX Multilingual Compiler](scripts/markdown_to_docx.py) | 15 production-grade prompt templates and the complete, standardized Arabic-English transliteration matrix (ALA-LC compatible, Unicode 15.0 NFC) for digital humanities publishing. |
+| **Speeches and oratory** | [Master Orator's Compendium](speech/MASTER_ORATORY_INTRO_OUTRO_COMPENDIUM.md), [Spirituality Is Far from Wahhabism — English](speech/English/spirituality-wahhabism.md), [group version](speech/English/spirituality-wahabism-group.md), [AI-assisted draft](speech/English/spirituality-wahhabism-chatgpt.md), [Sufism Is Love — Malayalam](speech/Malayalam/sufism-is-love.md), [opening address](speech/Malayalam/opening-speech-soul-pain-and-light.md), [Man is Not a Political Animal but a Spiritual One](speech/Malayalam/manushyan-rashtreeya-jeeviyalla-aathmeeya-jeeviyanu.md), [Da'wah: Medium and Message](speech/Malayalam/dawah-medium-and-message.md), [Nature and Spiritual Responsibility](speech/Malayalam/prakrithi-duranthangalum-aatmeeya-bodhyavum.md), and [Tawbah Naṣūḥah — Arabic speech with Malayalam meanings](speech/Arabic/tawbah-nasuhah.md) | Public-speaking and reflective material on spirituality, *taṣawwuf*, daʿwah, and religious life, plus trilingual intro/outro sheets. Citations appear in the individual pieces. |
+| **Debate (*Munāḍharah*)** | [Arabic — AI: Blessing or Threat? (FOR Team)](debate/arabic/ai-blessing-or-threat/MASTER-PACK.md) ([overview](debate/arabic/ai-blessing-or-threat/README.md)) and [Malayalam — AI: Existential Threat (AGAINST Team)](debate/malayalam/AI-blessing-or-threat/MASTER-PACK.md) | Scholastic Munāḍharah packs: timed stage scripts, logical syllogisms, cross-examination question banks, rebuttal matrices, and verified evidence. |
+| **Dialogues, poetry, songs & games** | [Arabic Ḥiwār dialogues](Conversation/Arabic/saudi-finance-after-war-ar.md), [AI Kālam (Malayalam poem)](Poem/Malayalam/ai-kaalam.md), [Song & Nasheed archive](Song/README.md), and [Word Fight Arabic](games/word-fight/arabic/README.md) | Dramatic Arabic dialogues (with companion PDFs), vernacular poetry, devotional Arabic/Urdu lyrics, and competitive Arabic morphology games. |
+| **Editorial, AI & formatting standards** | [Agent Instructions](AGENTS.md), [LLM Index](llms.txt), [Editorial Skill](SKILL.md), [Copilot Instructions](.github/copilot-instructions.md), [Master Prompt Engineering Playbook](PROMPT_MASTER_SHEET.md), [Transliteration Master Sheet](TRANSLITERATION_MASTER_SHEET.md), [Transliteration Linter](scripts/lint_transliteration.py), and [DOCX Multilingual Compiler](scripts/markdown_to_docx.py) | Operational rules, curated LLM index, 15 prompt templates, ALA-LC-compatible transliteration standard (Unicode NFC), validation scripts, and `.agents/skills/` tooling. |
 
 ### A study path
 
@@ -133,33 +142,46 @@ Where Markdown has limits—complex page layout, print typography, or exact manu
 <summary>Expand the folder layout</summary>
 
 ```text
-Texts/
-├── Fiqh/fath-al-muin/
-│   ├── fath-al-muin.md                 # Arabic text and source note
-│   ├── fath-al-muin-ml.md              # Preliminary Malayalam translation
-│   └── Notes/                           # Arabic–Malayalam study notes
-├── Mantiq/tasrih-al-mantiq/
-│   ├── Tasrih-al-mantiq.md              # Arabic text
-│   ├── Tasrih-al-Mantiq-En.md           # English translation
-│   ├── Tasrih-al-Mantiq-ml.md           # Malayalam translation
-│   └── Notes/                           # Arabic, English, Malayalam guides
-└── Nahw/alfiyyah/
-    ├── alfiyyah-ibn-malik.md            # Arabic poem and chapter index
-    └── Sharh/
-        └── Sharh-alfiyyah-by-makhdumayn.md # Study sheet for a printed commentary
-
-Articles/
-├── English/                             # English articles (e.g. Insight Magazine)
-└── Malayalam/                           # Malayalam articles
-
-debate/
-├── arabic/                              # Arabic Munadhara packs (FOR Team: AI Blessing or Threat)
-└── malayalam/                           # Malayalam Munadhara packs (AGAINST Team: AI Existential Threat)
-
-speeches/
-├── Arabic/                              # Arabic speech scripts with Malayalam meanings
-├── English/                             # Speech versions
-└── Malayalam/                           # Malayalam speeches and scripts
+Kanz-al-Tahqiq/
+├── README.md                              # Public collection overview & contributor guide
+├── AGENTS.md                              # Operational instructions for AI coding agents
+├── llms.txt                               # Curated LLM / MCP discovery index
+├── SKILL.md                               # Scholarly editorial skill (synced with .agents/skills/kanz-al-tahqiq/)
+├── PROMPT_MASTER_SHEET.md                 # 15 ingestion & formatting prompt templates (synced copy)
+├── TRANSLITERATION_MASTER_SHEET.md        # Authoritative Arabic–English transliteration matrix (synced copy)
+├── test_verses.py                         # 26-verse shawāhid corpus fixture
+├── Texts/
+│   ├── README.md                          # Classical study library index (Arabic)
+│   ├── quran/                             # 114 surahs/, Quran-Complete.md, INDEX.md, PAGES.md, scripts/
+│   ├── Adhkar-wa-Awrad/                   # 12 devotional folders, INDEX.md, scripts/
+│   ├── Fiqh/fath-al-muin/                 # Fatḥ al-Muʿīn Arabic, preliminary Malayalam, Notes/
+│   ├── Mantiq/tasrih-al-mantiq/           # Taṣrīḥ al-Manṭiq (Ar/En/Ml) & Notes/ (including Chapters/)
+│   ├── Nahw/alfiyyah/                     # Alfiyyah Ibn Mālik, chapters/, Sharh/, scripts/
+│   ├── Sarf/                              # Mīzān, Ajnās (Ṣughrā/Kubrā), Zanjān, sarf-auxiliary/, SOURCE_COVERAGE.md
+│   ├── Balagha/                           # Balaghat-al-wadhihah/ (+ poems/) & qawaid-al-balagha/
+│   ├── Tasawwuf/Adhkiyah/                 # Hidāyat al-Adhkiyāʾ, chapters/, study/, Sharh/, scripts/
+│   ├── khutuba/                           # Dīwān Khuṭab Ibn Nubātah
+│   └── favorite/                          # Curated scholarly favorites vault (01–08)
+├── Articles/
+│   ├── English/                           # English articles (e.g. Insight Magazine)
+│   └── Malayalam/                         # Malayalam articles (Darshanam, Al-Asr)
+├── speech/
+│   ├── MASTER_ORATORY_INTRO_OUTRO_COMPENDIUM.md
+│   ├── Arabic/                            # Arabic speech scripts & intro/outro sheet
+│   ├── English/                           # English speech versions & intro/outro sheet
+│   └── Malayalam/                         # Malayalam speeches & intro/outro sheet
+├── debate/
+│   ├── arabic/ai-blessing-or-threat/      # Arabic Munāḍharah pack (FOR Team)
+│   └── malayalam/AI-blessing-or-threat/   # Malayalam Munāḍharah pack (AGAINST Team) + DOCX/PDF
+├── Conversation/Arabic/                   # Dramatic Arabic dialogues (Ḥiwār) & PDFs
+├── Poem/Malayalam/                        # Malayalam poetry (ai-kaalam.md)
+├── Song/                                  # Nasheed & Urdu Naʿt archive
+├── games/word-fight/arabic/               # Word Fight Arabic rules & verb sheet
+├── scripts/                               # lint_transliteration.py & markdown_to_docx.py
+├── .github/copilot-instructions.md        # Concise IDE / Copilot quick reference
+└── .agents/skills/
+    ├── kanz-al-tahqiq/                    # Editorial skill, references/, examples/, scripts/
+    └── kanz-vocal-arts/                   # Optional TTS & audio mastering pipeline
 ```
 
 </details>
@@ -185,9 +207,17 @@ Small fixes—typos, broken links, missing metadata, and clear source correction
 - Improve heading structure, accessibility, links, or right-to-left rendering.
 - Report an error with the file path, passage, proposed correction, and source.
 
-### Editorial guidelines & AI pair programming
+## AI-agent navigation and tooling
 
-Contributors and agentic AI tools working in this repository should consult [SKILL.md](SKILL.md) (or [.agents/skills/kanz-al-tahqiq/SKILL.md](.agents/skills/kanz-al-tahqiq/SKILL.md)) for strict right-to-left (RTL) rules, Tashkīl preservation, trilingual glossary schemas, citation links (Shamela, Quran.com, Sunnah.com), and helper scripts (`validate_markdown_rtl.py`, `check_verse_meter.py`).
+Contributors and AI coding assistants working in this repository can navigate directly to the file tailored to their task:
+
+- **[AGENTS.md](AGENTS.md):** Operational contract for coding agents—directory routing, layer boundaries, synchronized file pairs, verification commands, and PR hygiene.
+- **[llms.txt](llms.txt):** Curated plain-text index guiding LLMs and MCP tools to primary texts, standards, and scripts.
+- **[SKILL.md](SKILL.md)** *(synchronized with [.agents/skills/kanz-al-tahqiq/SKILL.md](.agents/skills/kanz-al-tahqiq/SKILL.md))*:** Detailed scholarly editorial rules for RTL wrappers, *Tashkīl*, citations (Quran.com, Sunnah.com, Shamela.ws, Al-Diwan, AdabWorld), 5-column glossaries, Mermaid trees, quiz banks, and speeches/debates.
+- **[.github/copilot-instructions.md](.github/copilot-instructions.md):** Concise IDE / GitHub Copilot quick reference.
+- **[TRANSLITERATION_MASTER_SHEET.md](TRANSLITERATION_MASTER_SHEET.md) & [PROMPT_MASTER_SHEET.md](PROMPT_MASTER_SHEET.md):** Authoritative romanization matrix and 15 ingestion/formatting prompt templates.
+- **[Kanz Vocal Arts Skill](.agents/skills/kanz-vocal-arts/SKILL.md):** Optional TTS synthesis and FFmpeg audio mastering pipeline.
+- **Automated Verification Scripts:** Run `scripts/lint_transliteration.py`, `.agents/skills/kanz-al-tahqiq/scripts/validate_markdown_rtl.py`, `.agents/skills/kanz-al-tahqiq/scripts/validate_citations.py`, `.agents/skills/kanz-al-tahqiq/scripts/check_verse_meter.py`, and domain-specific checkers under `Texts/*/scripts/` (see `AGENTS.md` for baseline notes).
 
 ## Open collaboration and licensing
 
@@ -207,12 +237,14 @@ The badges at the top report live GitHub stars, forks, watchers, open issues, an
 
 | Measure | Current snapshot |
 |---|---:|
-| Markdown documents (excluding this README) | 24 |
-| Core study areas | 3 — fiqh, logic, Arabic grammar |
-| Languages represented | 3 — Arabic, English, Malayalam |
-| Main content groups | 3 — study texts, articles, and speeches |
+| Total Markdown documents (excluding `.git/`) | 524 |
+| Content Markdown documents across collection trees | 501 |
+| Study vaults under `Texts/` | 10 — Qurʾān, Adhkār & Awrād, Fiqh, Manṭiq, Naḥw, Ṣarf, Balāghah, Taṣawwuf, Khuṭab, Favorites |
+| Languages represented | 3 primary (Arabic, English, Malayalam) + Urdu naʿt |
+| Top-level content directories | 8 — `Texts`, `Articles`, `speech`, `debate`, `Conversation`, `Poem`, `Song`, `games` |
+| Python utility and verification scripts | 38 |
 
-Counts describe the current repository layout and will change as the collection grows. The next useful quality indicators are source coverage, review status, and the completeness of each item's edition record; these are not yet tracked centrally.
+Counts describe the current repository layout and will change as the collection grows. Source coverage, review status, and edition completeness are tracked locally in files such as [`Texts/Sarf/SOURCE_COVERAGE.md`](Texts/Sarf/SOURCE_COVERAGE.md) rather than in a single central ledger across all directories.
 
 ## Sources and editorial notes
 
@@ -220,9 +252,13 @@ Source information is recorded in the documents when known. The following refere
 
 ### Texts and editions
 
+- *The Holy Qurʾān*: Uthmani script derived from the [Tanzil Project](https://tanzil.net) (Creative Commons Attribution 3.0), organized with 604-page Medina Muṣḥaf markers in [Texts/quran/README.md](Texts/quran/README.md).
 - *Fatḥ al-Muʿīn*: [Shamela, book 11327](https://shamela.ws/book/11327). Its file identifies the base text of *Qurrat al-ʿAyn* using [Islamic Portal 360](https://fiqh.islamicportal360.com/en/book/9011327/).
 - *Taṣrīḥ al-Manṭiq*: the English study guide says it compares the supplied Arabic text with the fourth edition from Jamia Islamia Hind, dated 15 May 2019. The supplied Arabic file itself does not include a full bibliographic record.
 - *Alfiyyah Ibn Mālik*: the poem file does not yet identify a source edition. Its separate [study sheet for *Sharḥ al-Khulāṣah al-Alfiyyah*](Texts/Nahw/alfiyyah/Sharh/Sharh-alfiyyah-by-makhdumayn.md) identifies the commentary's shaykhs as Zayn al-Dīn al-Kabīr al-Makhdūmī and his son ʿAbd al-ʿAzīz al-Makhdūmī, and names a revised edition from Capital International Books, Calicut, compiled and arranged by Muḥammad Sālim al-Burhānī. Please help add a verified source record for the poem itself.
+- *Ṣarf working texts* (*Mīzān*, *Ajnās al-Ṣughrā*, *Ajnās al-Kubrā*, *Zanjān*): OCR working transcriptions mapped to source PDF scans in [Texts/Sarf/SOURCE_COVERAGE.md](Texts/Sarf/SOURCE_COVERAGE.md); most pages remain uncollated.
+- *Hidāyat al-Adhkiyāʾ*: 188 couplets by Shaykh Zayn al-Dīn al-Makhdūm I, maintained as a repaired reading edition against attached print scans and digital cross-checks in [Texts/Tasawwuf/Adhkiyah/README.md](Texts/Tasawwuf/Adhkiyah/README.md).
+- *Dīwān Khuṭab Ibn Nubātah*: transcribed from the 2012 Kuwait Ministry of Awqaf edition (*Silsilat al-Rawāfid*, ed. Yāsir Muḥammad Khayr al-Miqdād), noted in [Texts/khutuba/khutuba-al-nubatiyah.md](Texts/khutuba/khutuba-al-nubatiyah.md).
 
 ### Research and speech references
 
@@ -241,7 +277,12 @@ The repository history currently credits the project to this maintainer. Additio
 - [Browse all files](https://github.com/NavarMP/Kanz-al-Tahqiq/tree/main)
 - [Read the study texts](Texts/)
 - [Read the articles](Articles/)
-- [Read the speeches](speeches/)
+- [Read the speeches](speech/)
+- [Read the debates](debate/)
+- [AI agent instructions (AGENTS.md)](AGENTS.md)
+- [LLM discovery index (llms.txt)](llms.txt)
+- [Editorial skill guide (SKILL.md)](SKILL.md)
+- [Copilot quick reference](.github/copilot-instructions.md)
 - [Master Prompt Engineering Playbook](PROMPT_MASTER_SHEET.md)
 - [Arabic-English Transliteration Master Sheet](TRANSLITERATION_MASTER_SHEET.md)
 - [Open an issue or suggest a source](https://github.com/NavarMP/Kanz-al-Tahqiq/issues/new)
