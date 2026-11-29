@@ -1,5 +1,5 @@
 # 🎙️ <span dir="rtl">حِوَارُ العَصْر</span> | AL-HIWAR AL-ASRI
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 ## أَرَقُ الرِّيَالِ وَنَزِيفُ السِّلَاح | أزمةٌ ماليةٌ خلفَ الحربِ في المملكةِ السعودية
 
@@ -61,7 +61,7 @@
 
 ---
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 ### المشهد الأول: غَمَامَةُ القَلَق
 
@@ -70,7 +70,7 @@
 
 ### 🔹 【 01 】 സംഭാഷണ ജോഡി 01 / Conversation Pair 01
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 **【 01 - رَاشِد 】:**  
 *(يَبْدَأُ الكَلَامَ)*  
@@ -83,7 +83,7 @@
 
   
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 **【 01 - نَوَّار 】:**  
 *(يُجِيبُ وَيُفَصِّل)*  
@@ -96,7 +96,7 @@
 
 ---
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 ### المشهد الثاني: السُّؤَالُ الحَائِر.. أَيْنَ ذَهَبَتِ الثَّرْوَة؟
 
@@ -105,7 +105,7 @@
 
 ### 🔹 【 02 】 സംഭാഷണ ജോഡി 02 / Conversation Pair 02
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 **【 02 - رَاشِد 】:**  
 *(يَبْدَأُ الكَلَامَ)*  
@@ -118,7 +118,7 @@
 
   
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 **【 02 - نَوَّار 】:**  
 *(يُجِيبُ وَيُفَصِّل)*  
@@ -133,7 +133,7 @@
 
 ### 🔹 【 03 】 സംഭാഷണ ജോഡി 03 / Conversation Pair 03
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 **【 03 - رَاشِد 】:**  
 *(يَبْدَأُ الكَلَامَ)*  
@@ -146,7 +146,7 @@
 
   
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 **【 03 - نَوَّار 】:**  
 *(يُجِيبُ وَيُفَصِّل)*  
@@ -159,7 +159,7 @@
 
 ---
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 ### المشهد الثالث: نَزِيفُ الحَرْبِ وَفَاتُورَةُ الصِّرَاع
 
@@ -168,7 +168,7 @@
 
 ### 🔹 【 04 】 സംഭാഷണ ജോഡി 04 / Conversation Pair 04
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 **【 04 - رَاشِد 】:**  
 *(يَبْدَأُ الكَلَامَ)*  
@@ -181,7 +181,7 @@
 
   
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 **【 04 - نَوَّار 】:**  
 *(يُجِيبُ وَيُفَصِّل)*  
@@ -194,7 +194,7 @@
 
 ---
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 ### المشهد الثالث (تابع): تَكَالِيفُ التَّسَلُّحِ وَعَجْزُ المِيزَانِيَّة
 
@@ -203,7 +203,7 @@
 
 ### 🔹 【 05 】 സംഭാഷണ ജോഡി 05 / Conversation Pair 05
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 **【 05 - رَاشِد 】:**  
 *(يَبْدَأُ الكَلَامَ)*  
@@ -216,7 +216,7 @@
 
   
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 **【 05 - نَوَّار 】:**  
 *(يُجِيبُ وَيُفَصِّل)*  
@@ -229,7 +229,7 @@
 
 ---
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 ### المشهد الثالث (تابع): فَاتُورَةُ الضَّرَائِبِ وَأَثَرُهَا عَلَى العُمَّال
 
@@ -238,7 +238,7 @@
 
 ### 🔹 【 06 】 സംഭാഷണ ജോഡി 06 / Conversation Pair 06
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 **【 06 - رَاشِد 】:**  
 *(يَبْدَأُ الكَلَامَ)*  
@@ -251,7 +251,7 @@
 
   
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 **【 06 - نَوَّار 】:**  
 *(يُجِيبُ وَيُفَصِّل)*  
@@ -264,7 +264,7 @@
 
 ---
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 ### المشهد الرابع: تَجَلِّي الحَقِيقَة.. الأَمْنُ قَبْلَ الذَّهَب
 
@@ -273,7 +273,7 @@
 
 ### 🔹 【 07 】 സംഭാഷണ ജോഡി 07 / Conversation Pair 07
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 **【 07 - رَاشِد 】:**  
 *(يَبْدَأُ الكَلَامَ)*  
@@ -286,7 +286,7 @@
 
   
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 **【 07 - نَوَّار 】:**  
 *(يُجِيبُ وَيُفَصِّل)*  
@@ -299,7 +299,7 @@
 
 ---
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 ### المشهد الرابع (تابع): نُورُ القُرْآنِ وَبَصِيصُ الأَمَل
 
@@ -308,7 +308,7 @@
 
 ### 🔹 【 08 】 സംഭാഷണ ജോഡി 08 / Conversation Pair 08
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 **【 08 - رَاشِد 】:**  
 *(يَبْدَأُ الكَلَامَ)*  
@@ -323,7 +323,7 @@
 
   
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 **【 08 - نَوَّار 】:**  
 *(يُجِيبُ وَيُفَصِّل)*  
@@ -336,7 +336,7 @@
 
 ---
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 ### المشهد الخامس: إِشْرَاقَةُ الأَمَلِ وَرِسَالَةُ «العَصْر»
 
@@ -345,7 +345,7 @@
 
 ### 🔹 【 09 】 സംഭാഷണ ജോഡി 09 / Conversation Pair 09
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 **【 09 - رَاشِد 】:**  
 *(يَبْدَأُ الكَلَامَ)*  
@@ -358,7 +358,7 @@
 
   
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 **【 09 - نَوَّار 】:**  
 *(يُجِيبُ وَيُفَصِّل)*  
@@ -371,7 +371,7 @@
 
 ---
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 ### المشهد الخامس (تابع): الخَاتِمَةُ وَشِعَارُ «فَرِيقِ العَصْر»
 
@@ -380,7 +380,7 @@
 
 ### 🔹 【 10 】 സംഭാഷണ ജോഡി 10 / Conversation Pair 10
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 **【 10 - رَاشِد 】:**  
 *(يَبْدَأُ الكَلَامَ)*  
@@ -394,7 +394,7 @@
 
   
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 **【 10 - نَوَّار 】:**  
 *(يُجِيبُ وَيُفَصِّل)*  
@@ -408,7 +408,7 @@
 
 ---
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 ### المشهد الخامس: سَلَامُ الخِتَام (مَعًا)
 
@@ -417,7 +417,7 @@
 
 ### 🔹 【 11 】 الخَاتِمَةُ المُشْتَرَكَة / സമാപനം (ഇരുവരും ഒരുമിച്ച്)
 
-<div dir="rtl" align="right">
+<div dir="rtl" lang="ar" align="right">
 
 **【 11 - مَعًا (رَاشِد وَنَوَّار) 】:**  
 **«شُكْرًا لِحُسْنِ اسْتِمَاعِكُم.. وَالسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُه!»**

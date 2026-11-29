@@ -28,7 +28,7 @@
 
 ## 0. Read This First
 
-- **Purpose:** The munadhara wing exists to grow our Arabic, confidence and manners of argument. We aim to speak beautifully, listen carefully, and respect the other team. If we win, *Alhamdulillah*; if not, we still gain.
+- **Purpose:** The munāẓarah wing exists to grow our Arabic, confidence, and manners of argument. We aim to speak beautifully, listen carefully, and respect the other team. If we win, *al-ḥamdu lillāh*; if not, we still gain.
 - **How the pack works:** Every Arabic line (with *tashkīl*) is followed by an English line in italics. Memorize in chunks of 3–4 lines. Where you see `[pause]`, stop and look at the audience.
 - **Timing:** Each speech is about 350–400 Arabic words. At a calm pace with pauses this is about 5–6 minutes; the Bonus lines fill the rest of the 7 minutes. Practise with a timer.
 - **Verify before Tuesday:** Please check every verse number, hadith wording and source with your ustad. Hadith gradings and numbers in the secular facts (marked *verify*) should be double-checked. Arabic is written simply on purpose; your ustad may polish it.
