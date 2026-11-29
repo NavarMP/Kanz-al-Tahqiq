@@ -31,7 +31,8 @@ SLANG_MAP = {
     r"\bjazakallah\b": "jazāka Allāhu khayran",
     r"\bjazakallahu\s+khair\b": "jazāka Allāhu khayran",
     r"\bjazakallahu\s+khayran\b": "jazāka Allāhu khayran",
-    r"\b(pbuh|saw|sws)\b": "ﷺ",
+    r"\b(?:pbuh|sws|s\.a\.w\.?)\b": "ﷺ",
+    r"\((?:saw|s\.a\.w\.?)\)|(?-i:\bSAW\b)": "ﷺ",
 }
 
 # Solar prefixes in IJMES style (for detection/warning in ALA-LC standard)
@@ -42,7 +43,7 @@ SOLAR_PREFIX_PATTERN = re.compile(
 
 # Unhyphenated definite article: 'al ' followed by transliterated latin noun
 UNHYPHENATED_AL_PATTERN = re.compile(
-    r"\b(al|Al)\s+([a-zA-Zāīūḥṣḍṭẓʿʾ]{2,})"
+    r"(?<![a-zA-Z0-9'ʿʾ’\-_])\b(al|Al)\s+(?!(?:and|or|is|are|was|were|in|on|at|to|of|for|by|with|into|from|that|this|as|it|an|be|the|not|has|had|have|can|may|will|would|could|should|who|which|what|when|where|why|how|than|then|also|only|more|most|very|such|all|but|if|no|so|up|out|its|their|our|your|his|her|et)\b)([a-zA-Zāīūḥṣḍṭẓʿʾ]{2,})"
 )
 
 # Straight quotes/backticks inside words (potential Hamzah or Ayn)
@@ -50,7 +51,7 @@ MIDWORD_STRAIGHT_QUOTE = re.compile(r"([a-zA-Zāīūḥṣḍṭẓ])'([a-zA-Zā
 MIDWORD_BACKTICK = re.compile(r"([a-zA-Zāīūḥṣḍṭẓ])`([a-zA-Zāīūḥṣḍṭẓ])")
 
 TARGET_EXTENSIONS = {".md", ".txt"}
-TARGET_DIRS = ["Texts", "Fest", "debate", "speech", "Conversation", "Articles", "Poem", "Song"]
+TARGET_DIRS = ["Texts", "debate", "speech", "Conversation", "Articles", "Poem", "Song", "games"]
 
 
 def is_latin_combining(ch):
@@ -80,14 +81,23 @@ def check_and_lint_content(content, filepath="", fix=False):
     changes_made = False
 
     # 1. Unicode NFC Normalization check
-    nfc_content = unicodedata.normalize('NFC', content)
+    is_quran_dir = "/Texts/quran/" in filepath.replace(os.sep, "/")
+    arabic_compose_pat = r'[اوي][\u0654\u0655]' if is_quran_dir else r'[اوي][\u0653\u0654\u0655]'
+    safe_nfc_content = re.sub(
+        rf'([^\u0600-\u06FF]+|{arabic_compose_pat})',
+        lambda m: unicodedata.normalize('NFC', m.group(0)),
+        content,
+    )
     latin_combining_count = sum(1 for ch in content if is_latin_combining(ch))
+    decomposed_arabic_count = len(re.findall(arabic_compose_pat, content))
 
-    if content != nfc_content:
+    if content != safe_nfc_content:
         if latin_combining_count > 0:
-            errors.append(f"Unicode NFD detected ({latin_combining_count} Latin decomposed combining marks). Normalize to NFC.")
+            errors.append(f"Unicode NFD detected ({latin_combining_count} Latin decomposed combining marks). Normalize safely to NFC.")
+        if decomposed_arabic_count > 0:
+            errors.append(f"Decomposed Arabic hamza/maddah detected ({decomposed_arabic_count}). Compose safely without reordering shaddah+vowel.")
         if fix:
-            fixed_content = nfc_content
+            fixed_content = safe_nfc_content
             changes_made = True
 
     lines = (fixed_content if fix else content).splitlines(keepends=True)

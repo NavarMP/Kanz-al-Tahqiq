@@ -2,7 +2,7 @@
 ## ഗ്രന്ഥാവതരണവും ആമുഖവും — Prologue, Methodological Scope & Rhetoric
 
 <!-- Top Navigation Bar -->
-[📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 02. العلم: التصور والتصديق ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/02-al-ilm-tasawwur-wa-tasdiq.md)
+[📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 02. العلم: التصور والتصديق ⏭️](02-al-ilm-tasawwur-wa-tasdiq.md)
 
 ---
 
@@ -102,4 +102,4 @@ flowchart TD
 ---
 
 <!-- Bottom Navigation Bar -->
-[📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 02. العلم: التصور والتصديق ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/02-al-ilm-tasawwur-wa-tasdiq.md)
+[📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 02. العلم: التصور والتصديق ⏭️](02-al-ilm-tasawwur-wa-tasdiq.md)

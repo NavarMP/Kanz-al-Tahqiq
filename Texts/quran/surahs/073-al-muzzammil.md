@@ -1,10 +1,10 @@
 ---
 surah_number: 73
-name_arabic: "المُزَّمِّل"
+name_arabic: "المُزَّمِّل"
 name_transliterated: "Al-Muzzammil"
 name_english: "The Enshrouded One"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 3
 total_verses: 20
 juz: [29]
@@ -12,16 +12,16 @@ pages: [574, 575]
 sajdah_verses: []
 ---
 
-# سُورَةُ المُزَّمِّل
+# سُورَةُ المُزَّمِّل
 ### Al-Muzzammil — The Enshrouded One
 
 <div align="center">
 
-**سُورَةُ المُزَّمِّل** (Al-Muzzammil - The Enshrouded One)
+**سُورَةُ المُزَّمِّل** (Al-Muzzammil - The Enshrouded One)
 
-**رقم السورة**: 73 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 20 | **ترتيب النزول**: 3 | **الجزء**: 29 | **الصفحة**: 574-575
+**رقم السورة**: 73 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 20 | **ترتيب النزول**: 3 | **الجزء**: 29 | **الصفحة**: 574-575
 
-[⬅️ السورة السابقة: الجِنّ (Al-Jinn)](072-al-jinn.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: المُدَّثِّر (Al-Muddaththir) ➡️](074-al-muddaththir.md)
+[⬅️ السورة السابقة: الجِنّ (Al-Jinn)](072-al-jinn.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: المُدَّثِّر (Al-Muddaththir) ➡️](074-al-muddaththir.md)
 
 ---
 
@@ -64,6 +64,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الجِنّ](072-al-jinn.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-073) • [السورة التالية: المُدَّثِّر ➡️](074-al-muddaththir.md)
+[⬅️ السورة السابقة: الجِنّ](072-al-jinn.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-073) • [السورة التالية: المُدَّثِّر ➡️](074-al-muddaththir.md)
 
 </div>

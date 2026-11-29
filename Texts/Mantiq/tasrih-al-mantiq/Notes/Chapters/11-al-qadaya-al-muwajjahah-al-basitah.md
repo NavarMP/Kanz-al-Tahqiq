@@ -2,7 +2,7 @@
 ## ലളിത മോഡൽ വിധിവാക്യങ്ങൾ — Modal Logic I: The Eight Simple Modal Propositions
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 10. القضية المعدولة والمحصلة](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/10-al-qadiyyah-al-ma-dulah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 12. القضايا الموجهة المركبة ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/12-al-qadaya-al-muwajjahah-al-murakkabah.md)
+[⏮️ മുൻ അധ്യായം: 10. القضية المعدولة والمحصلة](10-al-qadiyyah-al-ma-dulah.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 12. القضايا الموجهة المركبة ⏭️](12-al-qadaya-al-muwajjahah-al-murakkabah.md)
 
 ---
 
@@ -168,4 +168,4 @@ flowchart TD
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 10. القضية المعدولة والمحصلة](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/10-al-qadiyyah-al-ma-dulah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 12. القضايا الموجهة المركبة ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/12-al-qadaya-al-muwajjahah-al-murakkabah.md)
+[⏮️ മുൻ അധ്യായം: 10. القضية المعدولة والمحصلة](10-al-qadiyyah-al-ma-dulah.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 12. القضايا الموجهة المركبة ⏭️](12-al-qadaya-al-muwajjahah-al-murakkabah.md)

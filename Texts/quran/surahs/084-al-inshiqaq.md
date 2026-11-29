@@ -4,7 +4,7 @@ name_arabic: "الإِنْشِقَاق"
 name_transliterated: "Al-Inshiqāq"
 name_english: "The Splitting Open"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 83
 total_verses: 25
 juz: [30]
@@ -19,9 +19,9 @@ sajdah_verses: [21]
 
 **سُورَةُ الإِنْشِقَاق** (Al-Inshiqāq - The Splitting Open)
 
-**رقم السورة**: 84 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 25 | **ترتيب النزول**: 83 | **الجزء**: 30 | **الصفحة**: 589
+**رقم السورة**: 84 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 25 | **ترتيب النزول**: 83 | **الجزء**: 30 | **الصفحة**: 589
 
-[⬅️ السورة السابقة: المُطَفِّفِينَ (Al-Muṭaffifīn)](083-al-mutaffifin.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: البُرُوج (Al-Burūj) ➡️](085-al-buruj.md)
+[⬅️ السورة السابقة: المُطَفِّفِينَ (Al-Muṭaffifīn)](083-al-mutaffifin.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: البُرُوج (Al-Burūj) ➡️](085-al-buruj.md)
 
 ---
 
@@ -51,6 +51,6 @@ sajdah_verses: [21]
 
 ---
 
-[⬅️ السورة السابقة: المُطَفِّفِينَ](083-al-mutaffifin.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-084) • [السورة التالية: البُرُوج ➡️](085-al-buruj.md)
+[⬅️ السورة السابقة: المُطَفِّفِينَ](083-al-mutaffifin.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-084) • [السورة التالية: البُرُوج ➡️](085-al-buruj.md)
 
 </div>

@@ -19,7 +19,7 @@
 ## Scholastic Proem & Semantic Transitivity (*al-Lāzim wal-Mutaʿaddī*)
 
 <div dir="rtl" lang="ar">
-الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، وَالْعَاقِبَةُ لِلْمُتَّقِينَ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى سَيِّدِنَا مُحَمَّدٍ، وَآلِهِ وَصَحْبِهِ أَجْمَعِينَ. وَبَعْدُ: فَاعْلَمْ يَا أَخِي -أَسْعَدَكَ اللَّهُ تَعَالَى وَإِيَّانَا فِي الدَّارَيْنِ- أَنَّ الْأَفْعَالَ مِنْ حَيْثُ الْمَعْنَى نَوْعَانِ: لَازِمٌ، وَمُتَعَدٍّ.
+الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، وَالْعَاقِبَةُ لِلْمُتَّقِينَ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى سَيِّدِنَا مُحَمَّدٍ، وَآلِهِ وَصَحْبِهِ أَجْمَعِينَ. وَبَعْدُ: فَاعْلَمْ يَا أَخِي -أَسْعَدَكَ اللَّهُ تَعَالَى وَإِيَّانَا فِي الدَّارَيْنِ- أَنَّ الْأَفْعَالَ مِنْ حَيْثُ الْمَعْنَى نَوْعَانِ: لَازِمٌ، وَمُتَعَدٍّ.
 </div>
 
 **Translation & Commentary:**  
@@ -78,7 +78,7 @@ Taking **Door I (*Naṣara*)** as the exhaustive paradigm, the 20 morphological 
 12. *Amr Ḥāḍir:* <span dir="rtl" lang="ar">انْصُرْ</span> (Second-Person Imperative)
 13. *Nahy Ghāʾib:* <span dir="rtl" lang="ar">لَا يَنْصُرْ</span> (Third-Person Prohibitive)
 14. *Nahy Ḥāḍir:* <span dir="rtl" lang="ar">لَا تَنْصُرْ</span> (Second-Person Prohibitive)
-15. *Nūn al-Tawkīd al-Thaqīlah:* <span dir="rtl" lang="ar">لَيَنْصُرَنَّ / انْصُرَنَّ</span> (Heavy Corroborative Suffix)
+15. *Nūn al-Tawkīd al-Thaqīlah:* <span dir="rtl" lang="ar">لَيَنْصُرَنَّ / انْصُرَنَّ</span> (Heavy Corroborative Suffix)
 16. *Nūn al-Tawkīd al-Khafīfah:* <span dir="rtl" lang="ar">لَيَنْصُرَنْ / انْصُرَنْ</span> (Light Corroborative Suffix)
 17. *Ism al-Zamān wal-Makān:* <span dir="rtl" lang="ar">مَنْصَرٌ</span> (Noun of Time and Place)
 18. *Ism al-Ālah:* <span dir="rtl" lang="ar">مِنْصَرٌ / مِنْصَارٌ</span> (Noun of Instrument)

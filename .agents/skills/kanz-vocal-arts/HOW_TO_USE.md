@@ -13,9 +13,9 @@ This manual explains how to transform raw written texts into broadcast-grade, ma
 - [2. The 4-Stage Studio Pipeline](#2-the-4-stage-studio-pipeline)
 - [3. Script-by-Script CLI Reference](#3-script-by-script-cli-reference)
 - [4. Art-Form Production Playbooks](#4-art-form-production-playbooks)
-  - [Playbook A: Oratorical Speeches (Khuṭbah / Waʿẓ)](#playbook-a-oratorical-speeches-khuṭbah--waz)
+  - [Playbook A: Oratorical Speeches (Khuṭbah / Waʿẓ)](#playbook-a-oratorical-speeches-khuṭbah--waʿẓ)
   - [Playbook B: Stage Debates (Munāḍharah)](#playbook-b-stage-debates-munāḍharah)
-  - [Playbook C: Spiritual Songs & Mehfil Kalam (Naʿat Sharīf)](#playbook-c-spiritual-songs--mehfil-kalam-naat-sharīf)
+  - [Playbook C: Spiritual Songs & Mehfil Kalam (Naʿat Sharīf)](#playbook-c-spiritual-songs--mehfil-kalam-naʿat-sharīf)
   - [Playbook D: Metric Poetry (Shiʿr / Qasīdah / Mappila Pāṭṭu)](#playbook-d-metric-poetry-shiʿr--qasīdah--mappila-pāṭṭu)
   - [Playbook E: Dars Fest Regulations & Announcements](#playbook-e-dars-fest-regulations--announcements)
 - [5. Multilingual Voice Casting Matrix](#5-multilingual-voice-casting-matrix)
@@ -88,7 +88,7 @@ flowchart TD
 
 ## 3. Script-by-Script CLI Reference
 
-All scripts reside in [scripts/](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/.agents/skills/kanz-vocal-arts/scripts/):
+All scripts reside in [scripts/](scripts/):
 
 ### 3.1. `produce_art.py` (The Master Conductor)
 Coordinates Stages 1 through 4 in an automated, single-command run.
@@ -211,7 +211,7 @@ python3 .agents/skills/kanz-vocal-arts/scripts/package_release.py \
 ### Playbook A: Oratorical Speeches (*Khuṭbah / Waʿẓ*)
 - **Target Pace:** 105–125 Words Per Minute (measured competition pace).
 - **Acoustic Profile:** Warm baritone body, sacred sanctuary hall acoustics.
-- **Example File:** [speech/English/spirituality-wahhabism.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/speech/English/spirituality-wahhabism.md)
+- **Example File:** [speech/English/spirituality-wahhabism.md](../../../speech/English/spirituality-wahhabism.md)
 - **Command:**
   ```bash
   python3 .agents/skills/kanz-vocal-arts/scripts/produce_art.py \
@@ -228,8 +228,8 @@ python3 .agents/skills/kanz-vocal-arts/scripts/package_release.py \
 - **Target Pace:** 135–155 Words Per Minute (rapid, persuasive argumentation).
 - **Acoustic Profile:** Punchy broadcast compression, stereo-panned speakers, tighter room acoustics.
 - **Example Files:**
-  - *Full Multi-Speaker Stage Drama:* [06-COMPLETE-AUDIO-DRAMA-SCRIPT.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/debate/malayalam/AI-blessing-or-threat/06-COMPLETE-AUDIO-DRAMA-SCRIPT.md)
-  - *Debate Master Pack / Speech Vault:* [MASTER-PACK.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/debate/malayalam/AI-blessing-or-threat/MASTER-PACK.md)
+  - *Full Multi-Speaker Stage Drama:* [06-COMPLETE-AUDIO-DRAMA-SCRIPT.md](../../../debate/malayalam/AI-blessing-or-threat/06-COMPLETE-AUDIO-DRAMA-SCRIPT.md)
+  - *Debate Master Pack / Speech Vault:* [MASTER-PACK.md](../../../debate/malayalam/AI-blessing-or-threat/MASTER-PACK.md)
 
 **Option 1: Multi-Character Stage Drama with Panning & Procedural SFX (Recommended for Rehearsals):**
 ```bash
@@ -253,7 +253,7 @@ python3 .agents/skills/kanz-vocal-arts/scripts/produce_art.py \
 ### Playbook C: Spiritual Songs & Mehfil Kalam (*Naʿat Sharīf*)
 - **Target Pace:** 85–100 Words Per Minute (rhythmic, melodic recitation).
 - **Acoustic Profile:** Contemplative ambient drone / Ney bed, resonant high-end air.
-- **Example File:** [Song/Urdu/dekhne-ko-ya-muhammad.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Song/Urdu/dekhne-ko-ya-muhammad.md)
+- **Example File:** [Song/Urdu/dekhne-ko-ya-muhammad.md](../../../Song/Urdu/dekhne-ko-ya-muhammad.md)
 - **Command:**
   ```bash
   python3 .agents/skills/kanz-vocal-arts/scripts/produce_art.py \
@@ -268,7 +268,7 @@ python3 .agents/skills/kanz-vocal-arts/scripts/produce_art.py \
 ### Playbook D: Metric Poetry (*Shiʿr / Qasīdah / Mappila Pāṭṭu*)
 - **Target Pace:** Governed by metric feet (*Bahr / Vṛttam*), ~90 WPM.
 - **Key Convention:** Caesura (*ʿArūḍ*) mid-line pause (600ms), stanza pause (1200ms).
-- **Example File:** [Poem/Malayalam/ai-kaalam.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Poem/Malayalam/ai-kaalam.md)
+- **Example File:** [Poem/Malayalam/ai-kaalam.md](../../../Poem/Malayalam/ai-kaalam.md)
 - **Command:**
   ```bash
   python3 .agents/skills/kanz-vocal-arts/scripts/produce_art.py \

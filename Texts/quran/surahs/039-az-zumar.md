@@ -1,10 +1,10 @@
 ---
 surah_number: 39
-name_arabic: "الزُّمَر"
+name_arabic: "الزُّمَر"
 name_transliterated: "Az-Zumar"
 name_english: "The Groups"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 59
 total_verses: 75
 juz: [23, 24]
@@ -12,14 +12,14 @@ pages: [458, 467]
 sajdah_verses: []
 ---
 
-# سُورَةُ الزُّمَر
+# سُورَةُ الزُّمَر
 ### Az-Zumar — The Groups
 
 <div align="center">
 
-**سُورَةُ الزُّمَر** (Az-Zumar - The Groups)
+**سُورَةُ الزُّمَر** (Az-Zumar - The Groups)
 
-**رقم السورة**: 39 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 75 | **ترتيب النزول**: 59 | **الجزء**: 23, 24 | **الصفحة**: 458-467
+**رقم السورة**: 39 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 75 | **ترتيب النزول**: 59 | **الجزء**: 23, 24 | **الصفحة**: 458-467
 
 [⬅️ السورة السابقة: ص (Ṣād)](038-sad.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: غَافِر (Ghāfir) ➡️](040-ghafir.md)
 

@@ -4,7 +4,7 @@
 ### Epilogue: Concluding Praise, Salawat & Hawqalah | സമാപനവും പ്രാർത്ഥനയും ഹൗഖലയും
 
 > **بيانات الباب:** النطاق: **[184 – 188]** | عدد الأبيات: **5**  
-> **التنقل السريع:** [13-adab-al-shaykh-wa-al-suhbah.md](013-adab-al-shaykh-wa-al-suhbah.md) | [📚 الفهرس العام](../README.md) | الخاتمة ➡️
+> **التنقل السريع:** [13-adab-al-shaykh-wa-al-suhbah.md](13-adab-al-shaykh-wa-al-suhbah.md) | [📚 الفهرس العام](../README.md) | الخاتمة ➡️
 
 ---
 

@@ -1,10 +1,10 @@
 ---
 surah_number: 42
-name_arabic: "الشُّورَى"
+name_arabic: "الشُّورَى"
 name_transliterated: "Ash-Shūrā"
 name_english: "The Consultation"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 62
 total_verses: 53
 juz: [25]
@@ -12,16 +12,16 @@ pages: [483, 489]
 sajdah_verses: []
 ---
 
-# سُورَةُ الشُّورَى
+# سُورَةُ الشُّورَى
 ### Ash-Shūrā — The Consultation
 
 <div align="center">
 
-**سُورَةُ الشُّورَى** (Ash-Shūrā - The Consultation)
+**سُورَةُ الشُّورَى** (Ash-Shūrā - The Consultation)
 
-**رقم السورة**: 42 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 53 | **ترتيب النزول**: 62 | **الجزء**: 25 | **الصفحة**: 483-489
+**رقم السورة**: 42 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 53 | **ترتيب النزول**: 62 | **الجزء**: 25 | **الصفحة**: 483-489
 
-[⬅️ السورة السابقة: فُصِّلَت (Fuṣṣilat)](041-fussilat.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الزُّخْرُف (Az-Zukhruf) ➡️](043-az-zukhruf.md)
+[⬅️ السورة السابقة: فُصِّلَت (Fuṣṣilat)](041-fussilat.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الزُّخْرُف (Az-Zukhruf) ➡️](043-az-zukhruf.md)
 
 ---
 
@@ -129,6 +129,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: فُصِّلَت](041-fussilat.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-042) • [السورة التالية: الزُّخْرُف ➡️](043-az-zukhruf.md)
+[⬅️ السورة السابقة: فُصِّلَت](041-fussilat.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-042) • [السورة التالية: الزُّخْرُف ➡️](043-az-zukhruf.md)
 
 </div>

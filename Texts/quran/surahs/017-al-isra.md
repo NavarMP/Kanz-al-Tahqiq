@@ -4,7 +4,7 @@ name_arabic: "الإِسْرَاء"
 name_transliterated: "Al-Isrā’"
 name_english: "The Night Journey"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 50
 total_verses: 111
 juz: [15]
@@ -19,9 +19,9 @@ sajdah_verses: [109]
 
 **سُورَةُ الإِسْرَاء** (Al-Isrā’ - The Night Journey)
 
-**رقم السورة**: 17 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 111 | **ترتيب النزول**: 50 | **الجزء**: 15 | **الصفحة**: 282-293
+**رقم السورة**: 17 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 111 | **ترتيب النزول**: 50 | **الجزء**: 15 | **الصفحة**: 282-293
 
-[⬅️ السورة السابقة: النَّحْل (An-Naḥl)](016-an-nahl.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الكَهْف (Al-Kahf) ➡️](018-al-kahf.md)
+[⬅️ السورة السابقة: النَّحْل (An-Naḥl)](016-an-nahl.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الكَهْف (Al-Kahf) ➡️](018-al-kahf.md)
 
 ---
 
@@ -194,6 +194,6 @@ sajdah_verses: [109]
 
 ---
 
-[⬅️ السورة السابقة: النَّحْل](016-an-nahl.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-017) • [السورة التالية: الكَهْف ➡️](018-al-kahf.md)
+[⬅️ السورة السابقة: النَّحْل](016-an-nahl.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-017) • [السورة التالية: الكَهْف ➡️](018-al-kahf.md)
 
 </div>

@@ -4,7 +4,7 @@ name_arabic: "المَاعُون"
 name_transliterated: "Al-Mā‘ūn"
 name_english: "Small Kindnesses"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 17
 total_verses: 7
 juz: [30]
@@ -19,7 +19,7 @@ sajdah_verses: []
 
 **سُورَةُ المَاعُون** (Al-Mā‘ūn - Small Kindnesses)
 
-**رقم السورة**: 107 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 7 | **ترتيب النزول**: 17 | **الجزء**: 30 | **الصفحة**: 602
+**رقم السورة**: 107 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 7 | **ترتيب النزول**: 17 | **الجزء**: 30 | **الصفحة**: 602
 
 [⬅️ السورة السابقة: قُرَيْش (Quraysh)](106-quraysh.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الكَوْثَر (Al-Kawthar) ➡️](108-al-kawthar.md)
 

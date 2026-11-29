@@ -1,10 +1,10 @@
 ---
 surah_number: 55
-name_arabic: "الرَّحْمَن"
+name_arabic: "الرَّحْمَن"
 name_transliterated: "Ar-Raḥmān"
 name_english: "The Beneficent"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 97
 total_verses: 78
 juz: [27]
@@ -12,14 +12,14 @@ pages: [531, 534]
 sajdah_verses: []
 ---
 
-# سُورَةُ الرَّحْمَن
+# سُورَةُ الرَّحْمَن
 ### Ar-Raḥmān — The Beneficent
 
 <div align="center">
 
-**سُورَةُ الرَّحْمَن** (Ar-Raḥmān - The Beneficent)
+**سُورَةُ الرَّحْمَن** (Ar-Raḥmān - The Beneficent)
 
-**رقم السورة**: 55 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 78 | **ترتيب النزول**: 97 | **الجزء**: 27 | **الصفحة**: 531-534
+**رقم السورة**: 55 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 78 | **ترتيب النزول**: 97 | **الجزء**: 27 | **الصفحة**: 531-534
 
 [⬅️ السورة السابقة: القَمَر (Al-Qamar)](054-al-qamar.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الوَاقِعَة (Al-Wāqi‘ah) ➡️](056-al-waqiah.md)
 

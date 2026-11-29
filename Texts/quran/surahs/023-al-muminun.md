@@ -4,7 +4,7 @@ name_arabic: "المُؤْمِنُون"
 name_transliterated: "Al-Mu’minūn"
 name_english: "The Believers"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 74
 total_verses: 118
 juz: [18]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ المُؤْمِنُون** (Al-Mu’minūn - The Believers)
 
-**رقم السورة**: 23 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 118 | **ترتيب النزول**: 74 | **الجزء**: 18 | **الصفحة**: 342-349
+**رقم السورة**: 23 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 118 | **ترتيب النزول**: 74 | **الجزء**: 18 | **الصفحة**: 342-349
 
-[⬅️ السورة السابقة: الحَجّ (Al-Ḥajj)](022-al-hajj.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: النُّور (An-Nūr) ➡️](024-an-nur.md)
+[⬅️ السورة السابقة: الحَجّ (Al-Ḥajj)](022-al-hajj.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: النُّور (An-Nūr) ➡️](024-an-nur.md)
 
 ---
 
@@ -142,6 +142,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الحَجّ](022-al-hajj.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-023) • [السورة التالية: النُّور ➡️](024-an-nur.md)
+[⬅️ السورة السابقة: الحَجّ](022-al-hajj.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-023) • [السورة التالية: النُّور ➡️](024-an-nur.md)
 
 </div>

@@ -12,7 +12,8 @@ integrating:
 import re
 import os
 
-BASE_DIR = "Kanz-al-Tahqiq-pub/Texts/Nahw/alfiyyah"
+_REPO_ALFIYYAH = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BASE_DIR = _REPO_ALFIYYAH if os.path.isdir(_REPO_ALFIYYAH) else "Kanz-al-Tahqiq-pub/Texts/Nahw/alfiyyah"
 MATN_PATH = os.path.join(BASE_DIR, "alfiyyah-ibn-malik.md")
 NASR_PATH = os.path.join(BASE_DIR, "alfiyyah-nasr-taqdir.md")
 SHARH_PATH = os.path.join(BASE_DIR, "Sharh/Sharh-alfiyyah-by-makhdumayn.md")
@@ -86,7 +87,6 @@ def parse_sharh_data():
             lines = b.strip().split('\n')
             comm_lines = [l for l in lines if not l.startswith('>') and not l.startswith('##') and not l.startswith('---')]
             comm = '\n\n'.join(comm_lines).strip()
-            comm = re.sub(r"</?div[^>]*>", "", comm).strip()
             comm = re.sub(r"</?div[^>]*>", "", comm).strip()
             sharh_dict[v_num] = comm
     return sharh_dict

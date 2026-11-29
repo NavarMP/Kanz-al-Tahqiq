@@ -53,6 +53,6 @@
 
 - **القاعدة الفقهية والسلوكية:** أوتي النبي ﷺ جوامع الكلم؛ فركب الأمر كله على أصلين: صحة الاعتقاد بالله، ثم الثبات وملازمة الطاعة بلا انحراف ولا تردد.
 - **മലയാള വിവരണം:** "അല്ലാഹുവിൽ ഞാൻ വിശ്വസിച്ചു എന്ന് പ്രഖ്യാപിക്കുക, പിന്നീട് അതിൽ നേർവഴിയിൽ ഉറച്ചുനിൽക്കുക."
-- **English Insight:** A crystal-clear blueprint of salvation: firm theological conviction paired with unbroken, patient consistency upon the straight path (*Istiqāmah*).
+- **English Insight:** A crystal-clear blueprint of salvation: firm theological conviction paired with unbroken, patient consistency upon the straight path (*Istiqāmah*).
 
 </div>

@@ -1,10 +1,10 @@
 ---
 surah_number: 65
-name_arabic: "الطَّلَاق"
+name_arabic: "الطَّلَاق"
 name_transliterated: "Aṭ-Ṭalāq"
 name_english: "The Divorce"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 99
 total_verses: 12
 juz: [28]
@@ -12,16 +12,16 @@ pages: [558, 559]
 sajdah_verses: []
 ---
 
-# سُورَةُ الطَّلَاق
+# سُورَةُ الطَّلَاق
 ### Aṭ-Ṭalāq — The Divorce
 
 <div align="center">
 
-**سُورَةُ الطَّلَاق** (Aṭ-Ṭalāq - The Divorce)
+**سُورَةُ الطَّلَاق** (Aṭ-Ṭalāq - The Divorce)
 
-**رقم السورة**: 65 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 12 | **ترتيب النزول**: 99 | **الجزء**: 28 | **الصفحة**: 558-559
+**رقم السورة**: 65 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 12 | **ترتيب النزول**: 99 | **الجزء**: 28 | **الصفحة**: 558-559
 
-[⬅️ السورة السابقة: التَّغَابُن (At-Taghābun)](064-at-taghabun.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: التَّحْرِيم (At-Taḥrīm) ➡️](066-at-tahrim.md)
+[⬅️ السورة السابقة: التَّغَابُن (At-Taghābun)](064-at-taghabun.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: التَّحْرِيم (At-Taḥrīm) ➡️](066-at-tahrim.md)
 
 ---
 
@@ -64,6 +64,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: التَّغَابُن](064-at-taghabun.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-065) • [السورة التالية: التَّحْرِيم ➡️](066-at-tahrim.md)
+[⬅️ السورة السابقة: التَّغَابُن](064-at-taghabun.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-065) • [السورة التالية: التَّحْرِيم ➡️](066-at-tahrim.md)
 
 </div>

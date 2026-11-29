@@ -1,10 +1,10 @@
 ---
 surah_number: 43
-name_arabic: "الزُّخْرُف"
+name_arabic: "الزُّخْرُف"
 name_transliterated: "Az-Zukhruf"
 name_english: "The Ornaments of Gold"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 63
 total_verses: 89
 juz: [25]
@@ -12,16 +12,16 @@ pages: [489, 495]
 sajdah_verses: []
 ---
 
-# سُورَةُ الزُّخْرُف
+# سُورَةُ الزُّخْرُف
 ### Az-Zukhruf — The Ornaments of Gold
 
 <div align="center">
 
-**سُورَةُ الزُّخْرُف** (Az-Zukhruf - The Ornaments of Gold)
+**سُورَةُ الزُّخْرُف** (Az-Zukhruf - The Ornaments of Gold)
 
-**رقم السورة**: 43 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 89 | **ترتيب النزول**: 63 | **الجزء**: 25 | **الصفحة**: 489-495
+**رقم السورة**: 43 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 89 | **ترتيب النزول**: 63 | **الجزء**: 25 | **الصفحة**: 489-495
 
-[⬅️ السورة السابقة: الشُّورَى (Ash-Shūrā)](042-ash-shura.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الدُّخَان (Ad-Dukhān) ➡️](044-ad-dukhan.md)
+[⬅️ السورة السابقة: الشُّورَى (Ash-Shūrā)](042-ash-shura.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الدُّخَان (Ad-Dukhān) ➡️](044-ad-dukhan.md)
 
 ---
 
@@ -129,6 +129,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الشُّورَى](042-ash-shura.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-043) • [السورة التالية: الدُّخَان ➡️](044-ad-dukhan.md)
+[⬅️ السورة السابقة: الشُّورَى](042-ash-shura.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-043) • [السورة التالية: الدُّخَان ➡️](044-ad-dukhan.md)
 
 </div>

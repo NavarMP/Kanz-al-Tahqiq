@@ -1,10 +1,10 @@
 ---
 surah_number: 32
-name_arabic: "السَّجْدَة"
+name_arabic: "السَّجْدَة"
 name_transliterated: "As-Sajdah"
 name_english: "The Prostration"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 75
 total_verses: 30
 juz: [21]
@@ -12,14 +12,14 @@ pages: [415, 417]
 sajdah_verses: [15]
 ---
 
-# سُورَةُ السَّجْدَة
+# سُورَةُ السَّجْدَة
 ### As-Sajdah — The Prostration
 
 <div align="center">
 
-**سُورَةُ السَّجْدَة** (As-Sajdah - The Prostration)
+**سُورَةُ السَّجْدَة** (As-Sajdah - The Prostration)
 
-**رقم السورة**: 32 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 30 | **ترتيب النزول**: 75 | **الجزء**: 21 | **الصفحة**: 415-417
+**رقم السورة**: 32 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 30 | **ترتيب النزول**: 75 | **الجزء**: 21 | **الصفحة**: 415-417
 
 [⬅️ السورة السابقة: لُقْمَان (Luqmān)](031-luqman.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الأَحْزَاب (Al-Aḥzāb) ➡️](033-al-ahzab.md)
 

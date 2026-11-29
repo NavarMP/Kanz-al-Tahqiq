@@ -1,6 +1,8 @@
-# SPIRITUALITY IS FAR FROM WAHHABISM
+# Spirituality Is Far from Wahhabism
 
-**بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ**
+> **Companion Editions:** See also the [Primary Fest Speech](spirituality-wahhabism.md) and the [Group Debate Draft](spirituality-wahabism-group.md).
+
+<p dir="rtl" lang="ar"><b>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</b></p>
 
 All praise belongs to Allah, the Lord of all worlds. May peace and blessings be upon our beloved Prophet Muhammad ﷺ, his family, his companions, and all those who follow his noble path.
 
@@ -18,9 +20,11 @@ Dear audience,
 
 Islam is not merely a religion of outward forms. It is a religion of the body, the mind and, above all, the heart.
 
-The Prophet Muhammad ﷺ explained the highest spiritual station in the famous Hadith of Jibril:
+The Prophet Muḥammad ﷺ explained the highest spiritual station in the famous *Ḥadīth* of Jibrīl:
 
-**أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ، فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ**
+<p dir="rtl" lang="ar"><b>أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ، فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ</b></p>
+
+([Riyāḍ al-Ṣāliḥīn: 60](https://sunnah.com/riyadussalihin:60))
 
 “To worship Allah as though you see Him; and if you do not see Him, indeed He sees you.”
 
@@ -30,7 +34,9 @@ Notice something beautiful: the Prophet ﷺ did not describe spirituality as a b
 
 Allah says in the Holy Qur’an:
 
-**قَدْ أَفْلَحَ مَنْ زَكَّاهَا**
+<p dir="rtl" lang="ar"><b>قَدْ أَفْلَحَ مَنْ زَكَّاهَا</b></p>
+
+([Qurʾān 91:9](https://quran.com/91/9))
 
 “Successful indeed is the one who purifies the soul.”
 
@@ -50,7 +56,9 @@ We must be careful here: not every person associated with Wahhabism rejects spir
 
 The Prophet ﷺ gave us a remarkable measure of human worth:
 
-**إِنَّ اللَّهَ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ**
+<p dir="rtl" lang="ar"><b>إِنَّ اللَّهَ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ</b></p>
+
+([Ṣaḥīḥ Muslim: 2564](https://sunnah.com/muslim:2564))
 
 “Indeed, Allah does not look at your appearance or your wealth, but He looks at your hearts and your deeds.”
 
@@ -91,6 +99,6 @@ May Allah grant us knowledge that benefits, hearts that are pure, worship that i
 
 May He unite our hearts upon truth, protect us from arrogance and hatred, and make us people of both sound knowledge and beautiful spirituality.
 
-وَصَلَّى اللهُ تَعَالَى عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ وَسَلَّمَ.
+<p dir="rtl" lang="ar">وَصَلَّى اللَّهُ تَعَالَى عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ وَسَلَّمَ.</p>
 
 Thank you. **Assalamu Alaikum wa Rahmatullahi wa Barakatuh.**

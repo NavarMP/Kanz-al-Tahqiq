@@ -18,7 +18,7 @@
 ## Introduction: The Genus of Verbs (*Ajnās al-Afʿāl*)
 
 <div dir="rtl" lang="ar">
-فَصْلٌ: فِي أَجْنَاسِ الْأَفْعَالِ: اعْلَمْ أَنَّ الْأَفْعَالَ: إِمَّا ثُلَاثِيٌّ، وَإِمَّا رُبَاعِيٌّ. وَكُلُّ وَاحِدٍ مِنْهُمَا: إِمَّا مُجَرَّدٌ، أَوْ مَزِيدٌ فِيهِ.
+فَصْلٌ: فِي أَجْنَاسِ الْأَفْعَالِ: اعْلَمْ أَنَّ الْأَفْعَالَ: إِمَّا ثُلَاثِيٌّ، وَإِمَّا رُبَاعِيٌّ. وَكُلُّ وَاحِدٍ مِنْهُمَا: إِمَّا مُجَرَّدٌ، أَوْ مَزِيدٌ فِيهِ.
 </div>
 
 **Translation & Grammatical Exposition:**  
@@ -57,7 +57,7 @@ In the pedagogical framework of *al-Ajnās al-Ṣughrā*, the unaugmented trilat
 - **Base Paradigm:** <span dir="rtl" lang="ar">سَمِعَ - يَسْمَعُ</span> (*samiʿa - yasmaʿu* - to hear).
 - Imperative: *ismaʿ* (اسْمَعْ); Prohibitive: *lā tasmaʿ* (لَا تَسْمَعْ).
 
-### 5. Door V: *Faʿula - Yafʿulu* (ضمَّتـان)
+### 5. Door V: *Faʿula - Yafʿulu* (ضمَّتـان)
 - **Base Paradigm:** <span dir="rtl" lang="ar">كَرُمَ - يَكْرُمُ</span> (*karuma - yakrumu* - to be noble/generous).
 - Syntactic Constraint: Strictly intransitive (*Lāzim*), conveying inherent character traits, dispositions, or permanent attributes. Neither passive forms nor passive participles are derived from this gate.
 - Imperative: *ukrum* (اكْرُمْ); Prohibitive: *lā takrum* (لَا تَكْرُمْ).
@@ -70,21 +70,21 @@ The 14 augmented trilateral patterns are systematically grouped by the quantity 
 
 ### 1. Group A: One-Letter Augmentations (Forms II, III, IV)
 - **Bāb al-Ifʿāl:** <span dir="rtl" lang="ar">أَفْعَلَ يُفْعِلُ إِفْعَالًا</span> (*akrama - yukrimu - ikrāman*). Primarily transitivizing (*Taʿdiyah*).
-- **Bāb al-Tafʿīl:** <span dir="rtl" lang="ar">فَعَّلَ يُفَعِّلُ تَفْعِيلًا</span> (*farraḥa - yufarriḥu - tafrīḥan*). Denotes intensification and causativity.
+- **Bāb al-Tafʿīl:** <span dir="rtl" lang="ar">فَعَّلَ يُفَعِّلُ تَفْعِيلًا</span> (*farraḥa - yufarriḥu - tafrīḥan*). Denotes intensification and causativity.
 - **Bāb al-Mufāʿalah:** <span dir="rtl" lang="ar">فَاعَلَ يُفَاعِلُ مُفَاعَلَةً</span> (*qātala - yuqātilu - muqātalah*). Denotes reciprocal action between two parties.
 
 ### 2. Group B: Two-Letter Augmentations (Forms V, VI, VII, VIII, IX)
 - **Bāb al-Infiʿāl:** <span dir="rtl" lang="ar">انْفَعَلَ يَنْفَعِلُ انْفِعَالًا</span> (*inkasara - yankasiru*). Strictly intransitive and reflexive (*Muṭāwaʿah*).
 - **Bāb al-Iftiʿāl:** <span dir="rtl" lang="ar">افْتَعَلَ يَفْتَعِلُ افْتِعَالًا</span> (*ijtamaʿa - yajtamiʿu*). Denotes effort, acquisition, and reflexivity.
-- **Bāb al-Ifʿilāl:** <span dir="rtl" lang="ar">افْعَلَّ يَفْعَلُّ افْعِلَالًا</span> (*iḥmarra - yaḥmarru*). Conveys intensification of colours and sensory flaws.
-- **Bāb al-Tafaʿʿul:** <span dir="rtl" lang="ar">تَفَعَّلَ يَتَفَعَّلُ تَفَعُّلًا</span> (*taʿallama - yataʿallamu*). Denotes gradual, conscious exertion (*Takalluf*).
+- **Bāb al-Ifʿilāl:** <span dir="rtl" lang="ar">افْعَلَّ يَفْعَلُّ افْعِلَالًا</span> (*iḥmarra - yaḥmarru*). Conveys intensification of colours and sensory flaws.
+- **Bāb al-Tafaʿʿul:** <span dir="rtl" lang="ar">تَفَعَّلَ يَتَفَعَّلُ تَفَعُّلًا</span> (*taʿallama - yataʿallamu*). Denotes gradual, conscious exertion (*Takalluf*).
 - **Bāb al-Tafāʿul:** <span dir="rtl" lang="ar">تَفَاعَلَ يَتَفَاعَلُ تَفَاعُلًا</span> (*tabāʿada - yatabāʿadu*). Denotes mutual participation or pretense (*Taẓāhur*).
 
 ### 3. Group C: Three-Letter Augmentations (Forms X, XI, XII, XIII)
 - **Bāb al-Istifʿāl:** <span dir="rtl" lang="ar">اسْتَفْعَلَ يَسْتَفْعِلُ اسْتِفْعَالًا</span> (*istakhraja - yastakhriju*). Conveys petition/request (*Ṭalab*) or transformation (*Ṣayrūrah*).
 - **Bāb al-Ifʿīʿāl:** <span dir="rtl" lang="ar">افْعَوْعَلَ يَفْعَوْعِلُ افْعِيعَالًا</span> (*iʿshawshaba - yaʿshawshibu*). Expresses extreme qualitative exuberance.
-- **Bāb al-Ifʿiwwāl:** <span dir="rtl" lang="ar">افْعَوَّلَ يَفْعَوِّلُ افْعِوَّالًا</span> (*ijlawwadha - yajlawwidhu*). Indicates accelerated, continuous velocity.
-- **Bāb al-Ifʿīlāl:** <span dir="rtl" lang="ar">افْعَالَّ يَفْعَالُّ افْعِيلَالًا</span> (*iḥmārra - yaḥmārru*). Intensive permanent pigmentation.
+- **Bāb al-Ifʿiwwāl:** <span dir="rtl" lang="ar">افْعَوَّلَ يَفْعَوِّلُ افْعِوَّالًا</span> (*ijlawwadha - yajlawwidhu*). Indicates accelerated, continuous velocity.
+- **Bāb al-Ifʿīlāl:** <span dir="rtl" lang="ar">افْعَالَّ يَفْعَالُّ افْعِيلَالًا</span> (*iḥmārra - yaḥmārru*). Intensive permanent pigmentation.
 
 ---
 
@@ -97,7 +97,7 @@ The 14 augmented trilateral patterns are systematically grouped by the quantity 
    - *Fawʿala* (*ḥawqala*), *Fayʿala* (*bayṭara*), *Faʿwala* (*jahwara*), *Faʿyala* (*ʿathyara*), *Faʿlala* (*jalbaba*), *Faʿlā* (*salqā*).
 3. **Augmented Quadrilaterals:**
    - 1-Letter Augmentation: <span dir="rtl" lang="ar">تَفَعْلَلَ يَتَفَعْلَلُ</span> (*tadaḥraja* - reflexive rolling).
-   - 2-Letter Augmentation: <span dir="rtl" lang="ar">افْعَنْلَلَ</span> (*iḥranjama* - to flock together), <span dir="rtl" lang="ar">افْعَلَلَّ</span> (*iqshaʿarra* - to shudder/tremble).
+   - 2-Letter Augmentation: <span dir="rtl" lang="ar">افْعَنْلَلَ</span> (*iḥranjama* - to flock together), <span dir="rtl" lang="ar">افْعَلَلَّ</span> (*iqshaʿarra* - to shudder/tremble).
 
 ---
 

@@ -2,7 +2,7 @@
 ## സൂചനകളുടെ ആറ് ഇനങ്ങളും വദ്ഈ ദലാലത്തും — Semiotics: Six Significations & Tripartite Verbal Signification
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 02. العلم: التصور والتصديق](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/02-al-ilm-tasawwur-wa-tasdiq.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 04. المركب والمفرد وأقسامهما ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/04-al-murakkab-wal-mufrad.md)
+[⏮️ മുൻ അധ്യായം: 02. العلم: التصور والتصديق](02-al-ilm-tasawwur-wa-tasdiq.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 04. المركب والمفرد وأقسامهما ⏭️](04-al-murakkab-wal-mufrad.md)
 
 ---
 
@@ -152,4 +152,4 @@ flowchart LR
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 02. العلم: التصور والتصديق](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/02-al-ilm-tasawwur-wa-tasdiq.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 04. المركب والمفرد وأقسامهما ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/04-al-murakkab-wal-mufrad.md)
+[⏮️ മുൻ അധ്യായം: 02. العلم: التصور والتصديق](02-al-ilm-tasawwur-wa-tasdiq.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 04. المركب والمفرد وأقسامهما ⏭️](04-al-murakkab-wal-mufrad.md)

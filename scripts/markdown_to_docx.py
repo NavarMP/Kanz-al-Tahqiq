@@ -206,6 +206,7 @@ def convert_markdown_to_docx(md_path: str, docx_path: str):
         doc.add_page_break()
 
     in_rtl_block = False
+    rtl_div_depth = 0
     in_code_block = False
     table_buffer: List[str] = []
 
@@ -263,25 +264,7 @@ def convert_markdown_to_docx(md_path: str, docx_path: str):
         line = lines[i]
         stripped = line.strip()
 
-        # Handle RTL div boundaries
-        if '<div dir="rtl"' in stripped or 'dir="rtl"' in stripped:
-            in_rtl_block = True
-            i += 1
-            continue
-        elif '</div>' in stripped and in_rtl_block:
-            in_rtl_block = False
-            i += 1
-            continue
-
-        # Handle page breaks
-        if 'page-break-after: always' in stripped or stripped == '\\newpage':
-            flush_table(table_buffer)
-            table_buffer = []
-            doc.add_page_break()
-            i += 1
-            continue
-
-        # Handle code blocks
+        # Handle code blocks first so literal HTML examples inside ``` are not treated as layout tags
         if stripped.startswith('```'):
             flush_table(table_buffer)
             table_buffer = []
@@ -297,6 +280,29 @@ def convert_markdown_to_docx(md_path: str, docx_path: str):
             run = p.add_run(line.rstrip('\n'))
             run.font.name = "Courier New"
             run.font.size = Pt(9.5)
+            i += 1
+            continue
+
+        # Handle RTL div boundaries (supporting nested divs)
+        if re.match(r'^<div\b', stripped, re.IGNORECASE):
+            if 'dir="rtl"' in stripped or "dir='rtl'" in stripped:
+                in_rtl_block = True
+            if in_rtl_block and not stripped.endswith('</div>'):
+                rtl_div_depth += 1
+            i += 1
+            continue
+        elif stripped == '</div>' and (in_rtl_block or rtl_div_depth > 0):
+            rtl_div_depth = max(0, rtl_div_depth - 1)
+            if rtl_div_depth == 0:
+                in_rtl_block = False
+            i += 1
+            continue
+
+        # Handle page breaks
+        if 'page-break-after: always' in stripped or stripped == '\\newpage':
+            flush_table(table_buffer)
+            table_buffer = []
+            doc.add_page_break()
             i += 1
             continue
 

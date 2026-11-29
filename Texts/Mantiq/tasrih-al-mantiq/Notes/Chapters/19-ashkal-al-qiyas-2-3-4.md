@@ -2,7 +2,7 @@
 ## രണ്ടും മൂന്നും നാലും രൂപങ്ങൾ — Syllogistic Figures 2, 3, & 4: Conditions, Moods & Reductions
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 18. القياس الحملي والشكل الأول](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/18-al-qiyas-al-iqtirani-al-hamli.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 20. القياس الشرطي الاقتراني ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/20-al-qiyas-al-sharti.md)
+[⏮️ മുൻ അധ്യായം: 18. القياس الحملي والشكل الأول](18-al-qiyas-al-iqtirani-al-hamli.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 20. القياس الشرطي الاقتراني ⏭️](20-al-qiyas-al-sharti.md)
 
 ---
 
@@ -139,4 +139,4 @@ flowchart TD
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 18. القياس الحملي والشكل الأول](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/18-al-qiyas-al-iqtirani-al-hamli.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 20. القياس الشرطي الاقتراني ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/20-al-qiyas-al-sharti.md)
+[⏮️ മുൻ അധ്യായം: 18. القياس الحملي والشكل الأول](18-al-qiyas-al-iqtirani-al-hamli.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 20. القياس الشرطي الاقتراني ⏭️](20-al-qiyas-al-sharti.md)

@@ -1,10 +1,10 @@
 ---
 surah_number: 83
-name_arabic: "المُطَفِّفِينَ"
+name_arabic: "المُطَفِّفِينَ"
 name_transliterated: "Al-Muṭaffifīn"
 name_english: "Defrauding"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 86
 total_verses: 36
 juz: [30]
@@ -12,14 +12,14 @@ pages: [587, 589]
 sajdah_verses: []
 ---
 
-# سُورَةُ المُطَفِّفِينَ
+# سُورَةُ المُطَفِّفِينَ
 ### Al-Muṭaffifīn — Defrauding
 
 <div align="center">
 
-**سُورَةُ المُطَفِّفِينَ** (Al-Muṭaffifīn - Defrauding)
+**سُورَةُ المُطَفِّفِينَ** (Al-Muṭaffifīn - Defrauding)
 
-**رقم السورة**: 83 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 36 | **ترتيب النزول**: 86 | **الجزء**: 30 | **الصفحة**: 587-589
+**رقم السورة**: 83 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 36 | **ترتيب النزول**: 86 | **الجزء**: 30 | **الصفحة**: 587-589
 
 [⬅️ السورة السابقة: الإِنْفِطَار (Al-Infiṭār)](082-al-infitar.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الإِنْشِقَاق (Al-Inshiqāq) ➡️](084-al-inshiqaq.md)
 

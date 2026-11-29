@@ -4,7 +4,7 @@ name_arabic: "الأَعْلَى"
 name_transliterated: "Al-A‘lā"
 name_english: "The Most High"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 8
 total_verses: 19
 juz: [30]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ الأَعْلَى** (Al-A‘lā - The Most High)
 
-**رقم السورة**: 87 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 19 | **ترتيب النزول**: 8 | **الجزء**: 30 | **الصفحة**: 591-592
+**رقم السورة**: 87 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 19 | **ترتيب النزول**: 8 | **الجزء**: 30 | **الصفحة**: 591-592
 
-[⬅️ السورة السابقة: الطَّارِق (Aṭ-Ṭāriq)](086-at-tariq.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الغَاشِيَة (Al-Ghāshiyah) ➡️](088-al-ghashiyah.md)
+[⬅️ السورة السابقة: الطَّارِق (Aṭ-Ṭāriq)](086-at-tariq.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الغَاشِيَة (Al-Ghāshiyah) ➡️](088-al-ghashiyah.md)
 
 ---
 
@@ -64,6 +64,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الطَّارِق](086-at-tariq.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-087) • [السورة التالية: الغَاشِيَة ➡️](088-al-ghashiyah.md)
+[⬅️ السورة السابقة: الطَّارِق](086-at-tariq.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-087) • [السورة التالية: الغَاشِيَة ➡️](088-al-ghashiyah.md)
 
 </div>

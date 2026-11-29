@@ -2,7 +2,7 @@
 ## മസീദായ മൂന്നക്ഷര ക്രിയകളും അധികാക്ഷരങ്ങളുടെ അർത്ഥങ്ങളും — Augmented Triliteral Verbs: Morphological Affixes & Semantic Shifts
 
 <!-- Top Navigation Bar -->
-[⬅️ മുൻ അധ്യായം: 03. أبواب الثلاثي المجرد](file:///Users/apple/Desktop/docs/Kanz-al-Tahqiq/Kanz-al-Tahqiq-pub/Texts/Sarf/zanjan/Notes/Chapters/03-abwab-al-thulathi-al-mujarrad.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs/Kanz-al-Tahqiq/Kanz-al-Tahqiq-pub/Texts/Sarf/zanjan/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 05. الرباعي المجرد والمزيد ⏭️](file:///Users/apple/Desktop/docs/Kanz-al-Tahqiq/Kanz-al-Tahqiq-pub/Texts/Sarf/zanjan/Notes/Chapters/05-al-rubai-al-mujarrad-wal-mulhaq.md)
+[⬅️ മുൻ അധ്യായം: 03. أبواب الثلاثي المجرد](03-abwab-al-thulathi-al-mujarrad.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 05. الرباعي المجرد والمزيد ⏭️](05-al-rubai-al-mujarrad-wal-mulhaq.md)
 
 ---
 

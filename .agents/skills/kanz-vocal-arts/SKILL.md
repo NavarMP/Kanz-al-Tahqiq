@@ -12,7 +12,7 @@ description: >-
 
 Welcome to **Kanz Vocal Arts** (كنز الفنون الصوتية), the dedicated audio production engine of the Kanz al-Taḥqīq library.
 
-📖 **Comprehensive User Manual:** For complete step-by-step playbooks, CLI references, and genre guides, consult the [Master Production Guide (HOW_TO_USE.md)](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/.agents/skills/kanz-vocal-arts/HOW_TO_USE.md).
+📖 **Comprehensive User Manual:** For complete step-by-step playbooks, CLI references, and genre guides, consult the [Master Production Guide (HOW_TO_USE.md)](HOW_TO_USE.md).
 
 This skill equips the agent with a complete digital audio workstation (DAW) pipeline directly within the repository. It transforms written speeches, debates, songs, and poetry into broadcast-ready, award-winning master audio files across Malayalam, Arabic, English, Urdu, and multilingual blends.
 
@@ -69,7 +69,7 @@ python3 .agents/skills/kanz-vocal-arts/scripts/produce_art.py \
 
 ## 3. Supported Art Forms & Archetypes
 
-See the comprehensive [Oral Arts Taxonomy Guide](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/.agents/skills/kanz-vocal-arts/references/oral_arts_taxonomy.md) for detailed structural breakdowns:
+See the comprehensive [Oral Arts Taxonomy Guide](references/oral_arts_taxonomy.md) for detailed structural breakdowns:
 
 1. **Oratorical Speeches (*Khuṭbah / Waʿẓ / Fest Oratory*):**
    - Measured cadence (105–125 WPM), solemn exordium, sacred Arabic Quran/Hadith pauses, and gradual rhetorical crescendo.
@@ -84,7 +84,7 @@ See the comprehensive [Oral Arts Taxonomy Guide](file:///Users/apple/Desktop/doc
 
 ## 4. Multilingual & Code-Switching Standards
 
-See the full [Voice Casting Matrix](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/.agents/skills/kanz-vocal-arts/references/voice_casting_matrix.md) for available voices:
+See the full [Voice Casting Matrix](references/voice_casting_matrix.md) for available voices:
 
 - **English Oratory:** `en-GB-RyanNeural` (prestigious scholarly orator) or `en-US-ChristopherNeural` (authoritative debater).
 - **Arabic Invocations & Shawāhid:** `ar-SA-HamedNeural` (reverent classical *Khaṭīb*) or `ar-AE-HamdanNeural` (Hadith/Tajwīd).
@@ -95,6 +95,6 @@ See the full [Voice Casting Matrix](file:///Users/apple/Desktop/docs:books/Kanz-
 
 ## 5. Reference Documentation
 
-- [Voice Casting Matrix](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/.agents/skills/kanz-vocal-arts/references/voice_casting_matrix.md)
-- [Oral Arts Taxonomy](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/.agents/skills/kanz-vocal-arts/references/oral_arts_taxonomy.md)
-- [Audio Mastering Standards](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/.agents/skills/kanz-vocal-arts/references/mastering_standards.md)
+- [Voice Casting Matrix](references/voice_casting_matrix.md)
+- [Oral Arts Taxonomy](references/oral_arts_taxonomy.md)
+- [Audio Mastering Standards](references/mastering_standards.md)

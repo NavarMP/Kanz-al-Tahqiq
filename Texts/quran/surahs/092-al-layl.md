@@ -1,10 +1,10 @@
 ---
 surah_number: 92
-name_arabic: "اللَّيْل"
+name_arabic: "اللَّيْل"
 name_transliterated: "Al-Layl"
 name_english: "The Night"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 9
 total_verses: 21
 juz: [30]
@@ -12,16 +12,16 @@ pages: [595, 596]
 sajdah_verses: []
 ---
 
-# سُورَةُ اللَّيْل
+# سُورَةُ اللَّيْل
 ### Al-Layl — The Night
 
 <div align="center">
 
-**سُورَةُ اللَّيْل** (Al-Layl - The Night)
+**سُورَةُ اللَّيْل** (Al-Layl - The Night)
 
-**رقم السورة**: 92 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 21 | **ترتيب النزول**: 9 | **الجزء**: 30 | **الصفحة**: 595-596
+**رقم السورة**: 92 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 21 | **ترتيب النزول**: 9 | **الجزء**: 30 | **الصفحة**: 595-596
 
-[⬅️ السورة السابقة: الشَّمْس (Ash-Shams)](091-ash-shams.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الضُّحَى (Aḍ-Ḍuḥā) ➡️](093-ad-duha.md)
+[⬅️ السورة السابقة: الشَّمْس (Ash-Shams)](091-ash-shams.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الضُّحَى (Aḍ-Ḍuḥā) ➡️](093-ad-duha.md)
 
 ---
 
@@ -64,6 +64,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الشَّمْس](091-ash-shams.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-092) • [السورة التالية: الضُّحَى ➡️](093-ad-duha.md)
+[⬅️ السورة السابقة: الشَّمْس](091-ash-shams.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-092) • [السورة التالية: الضُّحَى ➡️](093-ad-duha.md)
 
 </div>

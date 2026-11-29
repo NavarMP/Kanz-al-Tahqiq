@@ -1,11 +1,11 @@
-# 05. بِطَاقَةُ الرُّدُودِ السَّرِيعَةِ وَعِبَارَاتُ المُنَاظَرَةِ (Rebuttal & Phrases)
-## التَّفْنِيدُ المُوجَزُ · حَرَكَةُ التَّقَاطُعِ · المُصْطَلَحَاتُ الإِلْقَائِيَّةُ
+# 05. بِطَاقَةُ الرُّدُودِ السَّرِيعَةِ وَعِبَارَاتُ المُنَاظَرَةِ (Rebuttal & Phrases)
+## التَّفْنِيدُ المُوجَزُ · حَرَكَةُ التَّقَاطُعِ · المُصْطَلَحَاتُ الإِلْقَائِيَّةُ
 
 ---
 
-## 7. Quick Rebuttal Card (بِطَاقَةُ الرُّدُودِ السَّرِيعَةِ)
+## 7. Quick Rebuttal Card (بِطَاقَةُ الرُّدُودِ السَّرِيعَةِ)
 
-| مَا يَقُولُونَهُ (Their Anticipated Point) | رَدُّنَا فِي جُمْلَةٍ وَاحِدَةٍ (Our Decisive One-Line Counter) | الدَّلِيلُ الشَّرْعِيُّ أَوِ العَقْلِيُّ (Reference) |
+| مَا يَقُولُونَهُ (Their Anticipated Point) | رَدُّنَا فِي جُمْلَةٍ وَاحِدَةٍ (Our Decisive One-Line Counter) | الدَّلِيلُ الشَّرْعِيُّ أَوِ العَقْلِيُّ (Reference) |
 | :--- | :--- | :--- |
 | **“Jobs will be lost”** | Jobs change, skills must grow; seeking knowledge is an obligation upon every Muslim. | Hadith Ibn Majah: 224; Speech 2 |
 | **“Fake news and deepfakes”** | Crime of unethical people; the Quran’s divine cure is *Tabayyun* (verification) and regulatory law. | Surah Al-Hujurat 49:6 |
@@ -18,10 +18,10 @@
 
 ---
 
-### 🤝 Common-Ground Move (حَرَكَةُ التَّقَاطُعِ المُشْتَرَكِ):
+### 🤝 Common-Ground Move (حَرَكَةُ التَّقَاطُعِ المُشْتَرَكِ):
 <div dir="rtl" lang="ar">
 
-> «نَتَّفِقُ مَعَكُمْ أَنَّ هُنَاكَ مَخَاطِرَ، لٰكِنَّ الحَلَّ التَّنْظِيمُ لَا الرَّفْضُ.»
+> «نَتَّفِقُ مَعَكُمْ أَنَّ هُنَاكَ مَخَاطِرَ، لٰكِنَّ الحَلَّ التَّنْظِيمُ لَا الرَّفْضُ.»
 
 </div>
 
@@ -34,27 +34,27 @@
 
 ### 🎙️ Opening, Transitions & Evidence:
 - <div dir="rtl" lang="ar">«نَبْدَأُ بِاسْمِ اللهِ» *(We begin in Allah’s name)*</div>
-- <div dir="rtl" lang="ar">«دَعُونِي أُوَضِّحُ» *(Let me clarify)*</div>
+- <div dir="rtl" lang="ar">«دَعُونِي أُوَضِّحُ» *(Let me clarify)*</div>
 - <div dir="rtl" lang="ar">«بِاخْتِصَارٍ» *(In short / To summarize)*</div>
-- <div dir="rtl" lang="ar">«الدَّلِيلُ عَلَى ذٰلِكَ» *(The proof of that is...)*</div>
+- <div dir="rtl" lang="ar">«الدَّلِيلُ عَلَى ذٰلِكَ» *(The proof of that is...)*</div>
 - <div dir="rtl" lang="ar">«مِثَالٌ عَلَى ذٰلِكَ» *(An example illustrating this...)*</div>
 - <div dir="rtl" lang="ar">«أَيْ...» *(That is to say...)*</div>
 
 ### 🤝 Scholarly Courtesy & Cross-Examination:
 - <div dir="rtl" lang="ar">«احْتِرَامًا لِرَأْيِكُمْ، لٰكِنْ...» *(With due respect to your perspective, yet...)*</div>
 - <div dir="rtl" lang="ar">«هٰذَا سُؤَالٌ مُمْتَازٌ» *(That is an excellent question)*</div>
-- <div dir="rtl" lang="ar">«نَتَّفِقُ مَعَكُمْ فِي... وَنَخْتَلِفُ فِي...» *(We agree with you regarding... but diverge on...)*</div>
+- <div dir="rtl" lang="ar">«نَتَّفِقُ مَعَكُمْ فِي... وَنَخْتَلِفُ فِي...» *(We agree with you regarding... but diverge on...)*</div>
 - <div dir="rtl" lang="ar">«جَزَاكُمُ اللهُ خَيْرًا» *(May Allah reward you with goodness)*</div>
 - <div dir="rtl" lang="ar">«مَا شَاءَ اللهُ» *(As Allah wills)*</div>
 - <div dir="rtl" lang="ar">«أَسْتَأْذِنُكُمْ» *(With your kind permission)*</div>
 
 ---
 
-### 🏆 Post-Result Etiquette (أَدَبُ إِعْلَانِ النَّتِيجَةِ):
+### 🏆 Post-Result Etiquette (أَدَبُ إِعْلَانِ النَّتِيجَةِ):
 *(Say this regardless of the judges' decision):*
 <div dir="rtl" lang="ar">
 
-«الحَمْدُ لِلهِ عَلَى كُلِّ حَالٍ، وَنُهَنِّئُ الفَرِيقَ الآخَرَ، وَقَدْ تَعَلَّمْنَا كَثِيرًا.»
+«الحَمْدُ لِلهِ عَلَى كُلِّ حَالٍ، وَنُهَنِّئُ الفَرِيقَ الآخَرَ، وَقَدْ تَعَلَّمْنَا كَثِيرًا.»
 
 </div>
 

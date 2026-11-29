@@ -1,10 +1,10 @@
 ---
 surah_number: 53
-name_arabic: "النَّجْم"
+name_arabic: "النَّجْم"
 name_transliterated: "An-Najm"
 name_english: "The Star"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 23
 total_verses: 62
 juz: [27]
@@ -12,16 +12,16 @@ pages: [526, 528]
 sajdah_verses: [62]
 ---
 
-# سُورَةُ النَّجْم
+# سُورَةُ النَّجْم
 ### An-Najm — The Star
 
 <div align="center">
 
-**سُورَةُ النَّجْم** (An-Najm - The Star)
+**سُورَةُ النَّجْم** (An-Najm - The Star)
 
-**رقم السورة**: 53 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 62 | **ترتيب النزول**: 23 | **الجزء**: 27 | **الصفحة**: 526-528
+**رقم السورة**: 53 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 62 | **ترتيب النزول**: 23 | **الجزء**: 27 | **الصفحة**: 526-528
 
-[⬅️ السورة السابقة: الطُّور (Aṭ-Ṭūr)](052-at-tur.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: القَمَر (Al-Qamar) ➡️](054-al-qamar.md)
+[⬅️ السورة السابقة: الطُّور (Aṭ-Ṭūr)](052-at-tur.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: القَمَر (Al-Qamar) ➡️](054-al-qamar.md)
 
 ---
 
@@ -77,6 +77,6 @@ sajdah_verses: [62]
 
 ---
 
-[⬅️ السورة السابقة: الطُّور](052-at-tur.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-053) • [السورة التالية: القَمَر ➡️](054-al-qamar.md)
+[⬅️ السورة السابقة: الطُّور](052-at-tur.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-053) • [السورة التالية: القَمَر ➡️](054-al-qamar.md)
 
 </div>

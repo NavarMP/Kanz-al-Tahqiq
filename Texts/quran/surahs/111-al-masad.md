@@ -4,7 +4,7 @@ name_arabic: "المَسَد"
 name_transliterated: "Al-Masad"
 name_english: "The Palm Fibre"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 6
 total_verses: 5
 juz: [30]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ المَسَد** (Al-Masad - The Palm Fibre)
 
-**رقم السورة**: 111 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 5 | **ترتيب النزول**: 6 | **الجزء**: 30 | **الصفحة**: 603
+**رقم السورة**: 111 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 5 | **ترتيب النزول**: 6 | **الجزء**: 30 | **الصفحة**: 603
 
-[⬅️ السورة السابقة: النَّصْر (An-Naṣr)](110-an-nasr.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الإِخْلَاص (Al-Ikhlāṣ) ➡️](112-al-ikhlas.md)
+[⬅️ السورة السابقة: النَّصْر (An-Naṣr)](110-an-nasr.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الإِخْلَاص (Al-Ikhlāṣ) ➡️](112-al-ikhlas.md)
 
 ---
 
@@ -51,6 +51,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: النَّصْر](110-an-nasr.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-111) • [السورة التالية: الإِخْلَاص ➡️](112-al-ikhlas.md)
+[⬅️ السورة السابقة: النَّصْر](110-an-nasr.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-111) • [السورة التالية: الإِخْلَاص ➡️](112-al-ikhlas.md)
 
 </div>

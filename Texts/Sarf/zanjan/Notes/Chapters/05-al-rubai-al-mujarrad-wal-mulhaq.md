@@ -2,7 +2,7 @@
 ## നാലക്ഷര ക്രിയകളും അവയോട് സാദൃശ്യപ്പെടുത്തിയവയും — Quadriliteral Verbs: Bare Root, Augmented Forms & Morphological Annexes (Mulḥaqāt)
 
 <!-- Top Navigation Bar -->
-[⬅️ മുൻ അധ്യായം: 04. الثلاثي المزيد فيه](file:///Users/apple/Desktop/docs/Kanz-al-Tahqiq/Kanz-al-Tahqiq-pub/Texts/Sarf/zanjan/Notes/Chapters/04-al-thulathi-al-mazid-fih.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs/Kanz-al-Tahqiq/Kanz-al-Tahqiq-pub/Texts/Sarf/zanjan/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 06. المتعدي واللازم ⏭️](file:///Users/apple/Desktop/docs/Kanz-al-Tahqiq/Kanz-al-Tahqiq-pub/Texts/Sarf/zanjan/Notes/Chapters/06-al-mutaaddi-wal-lazim.md)
+[⬅️ മുൻ അധ്യായം: 04. الثلاثي المزيد فيه](04-al-thulathi-al-mazid-fih.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 06. المتعدي واللازم ⏭️](06-al-mutaaddi-wal-lazim.md)
 
 ---
 

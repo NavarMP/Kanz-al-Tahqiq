@@ -4,7 +4,7 @@ name_arabic: "الهُمَزَة"
 name_transliterated: "Al-Humazah"
 name_english: "The Scorner"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 32
 total_verses: 9
 juz: [30]
@@ -19,7 +19,7 @@ sajdah_verses: []
 
 **سُورَةُ الهُمَزَة** (Al-Humazah - The Scorner)
 
-**رقم السورة**: 104 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 9 | **ترتيب النزول**: 32 | **الجزء**: 30 | **الصفحة**: 601
+**رقم السورة**: 104 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 9 | **ترتيب النزول**: 32 | **الجزء**: 30 | **الصفحة**: 601
 
 [⬅️ السورة السابقة: العَصْر (Al-‘Aṣr)](103-al-asr.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الفِيل (Al-Fīl) ➡️](105-al-fil.md)
 

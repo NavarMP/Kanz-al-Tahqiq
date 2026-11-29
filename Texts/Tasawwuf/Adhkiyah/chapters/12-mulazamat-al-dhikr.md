@@ -4,7 +4,7 @@
 ### Perpetual Dhikr: The Method of Tahlil & Muraqabah | ദിക്ർ പതിവാക്കലും തഹ്‌ലീലിന്റെ രീതിയും മുറാഖബയും
 
 > **بيانات الباب:** النطاق: **[145 – 171]** | عدد الأبيات: **27**  
-> **التنقل السريع:** [11-qiyam-al-layl-wa-al-sahar.md](011-qiyam-al-layl-wa-al-sahar.md) | [📚 الفهرس العام](../README.md) | [13-adab-al-shaykh-wa-al-suhbah.md](013-adab-al-shaykh-wa-al-suhbah.md)
+> **التنقل السريع:** [11-qiyam-al-layl-wa-al-sahar.md](11-qiyam-al-layl-wa-al-sahar.md) | [📚 الفهرس العام](../README.md) | [13-adab-al-shaykh-wa-al-suhbah.md](13-adab-al-shaykh-wa-al-suhbah.md)
 
 ---
 

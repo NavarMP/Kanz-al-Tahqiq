@@ -4,7 +4,7 @@ name_arabic: "القَلَم"
 name_transliterated: "Al-Qalam"
 name_english: "The Pen"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 2
 total_verses: 52
 juz: [29]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ القَلَم** (Al-Qalam - The Pen)
 
-**رقم السورة**: 68 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 52 | **ترتيب النزول**: 2 | **الجزء**: 29 | **الصفحة**: 564-566
+**رقم السورة**: 68 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 52 | **ترتيب النزول**: 2 | **الجزء**: 29 | **الصفحة**: 564-566
 
-[⬅️ السورة السابقة: المُلْك (Al-Mulk)](067-al-mulk.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الحَاقَّة (Al-Ḥāqqah) ➡️](069-al-haqqah.md)
+[⬅️ السورة السابقة: المُلْك (Al-Mulk)](067-al-mulk.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الحَاقَّة (Al-Ḥāqqah) ➡️](069-al-haqqah.md)
 
 ---
 
@@ -77,6 +77,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: المُلْك](067-al-mulk.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-068) • [السورة التالية: الحَاقَّة ➡️](069-al-haqqah.md)
+[⬅️ السورة السابقة: المُلْك](067-al-mulk.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-068) • [السورة التالية: الحَاقَّة ➡️](069-al-haqqah.md)
 
 </div>

@@ -1,10 +1,10 @@
 ---
 surah_number: 94
-name_arabic: "الشَّرْح"
+name_arabic: "الشَّرْح"
 name_transliterated: "Ash-Sharḥ"
 name_english: "The Expansion"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 12
 total_verses: 8
 juz: [30]
@@ -12,16 +12,16 @@ pages: [596, 596]
 sajdah_verses: []
 ---
 
-# سُورَةُ الشَّرْح
+# سُورَةُ الشَّرْح
 ### Ash-Sharḥ — The Expansion
 
 <div align="center">
 
-**سُورَةُ الشَّرْح** (Ash-Sharḥ - The Expansion)
+**سُورَةُ الشَّرْح** (Ash-Sharḥ - The Expansion)
 
-**رقم السورة**: 94 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 8 | **ترتيب النزول**: 12 | **الجزء**: 30 | **الصفحة**: 596
+**رقم السورة**: 94 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 8 | **ترتيب النزول**: 12 | **الجزء**: 30 | **الصفحة**: 596
 
-[⬅️ السورة السابقة: الضُّحَى (Aḍ-Ḍuḥā)](093-ad-duha.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: التِّين (At-Tīn) ➡️](095-at-tin.md)
+[⬅️ السورة السابقة: الضُّحَى (Aḍ-Ḍuḥā)](093-ad-duha.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: التِّين (At-Tīn) ➡️](095-at-tin.md)
 
 ---
 
@@ -51,6 +51,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الضُّحَى](093-ad-duha.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-094) • [السورة التالية: التِّين ➡️](095-at-tin.md)
+[⬅️ السورة السابقة: الضُّحَى](093-ad-duha.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-094) • [السورة التالية: التِّين ➡️](095-at-tin.md)
 
 </div>

@@ -4,7 +4,7 @@ name_arabic: "الكَوْثَر"
 name_transliterated: "Al-Kawthar"
 name_english: "Abundance"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 15
 total_verses: 3
 juz: [30]
@@ -19,7 +19,7 @@ sajdah_verses: []
 
 **سُورَةُ الكَوْثَر** (Al-Kawthar - Abundance)
 
-**رقم السورة**: 108 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 3 | **ترتيب النزول**: 15 | **الجزء**: 30 | **الصفحة**: 602
+**رقم السورة**: 108 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 3 | **ترتيب النزول**: 15 | **الجزء**: 30 | **الصفحة**: 602
 
 [⬅️ السورة السابقة: المَاعُون (Al-Mā‘ūn)](107-al-maun.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الكَافِرُون (Al-Kāfirūn) ➡️](109-al-kafirun.md)
 

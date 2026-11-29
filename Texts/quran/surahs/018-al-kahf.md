@@ -4,7 +4,7 @@ name_arabic: "الكَهْف"
 name_transliterated: "Al-Kahf"
 name_english: "The Cave"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 69
 total_verses: 110
 juz: [15, 16]
@@ -19,7 +19,7 @@ sajdah_verses: []
 
 **سُورَةُ الكَهْف** (Al-Kahf - The Cave)
 
-**رقم السورة**: 18 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 110 | **ترتيب النزول**: 69 | **الجزء**: 15, 16 | **الصفحة**: 293-304
+**رقم السورة**: 18 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 110 | **ترتيب النزول**: 69 | **الجزء**: 15, 16 | **الصفحة**: 293-304
 
 [⬅️ السورة السابقة: الإِسْرَاء (Al-Isrā’)](017-al-isra.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: مَرْيَم (Maryam) ➡️](019-maryam.md)
 

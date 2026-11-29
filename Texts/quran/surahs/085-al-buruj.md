@@ -4,7 +4,7 @@ name_arabic: "البُرُوج"
 name_transliterated: "Al-Burūj"
 name_english: "The Mansions of the Stars"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 27
 total_verses: 22
 juz: [30]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ البُرُوج** (Al-Burūj - The Mansions of the Stars)
 
-**رقم السورة**: 85 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 22 | **ترتيب النزول**: 27 | **الجزء**: 30 | **الصفحة**: 590
+**رقم السورة**: 85 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 22 | **ترتيب النزول**: 27 | **الجزء**: 30 | **الصفحة**: 590
 
-[⬅️ السورة السابقة: الإِنْشِقَاق (Al-Inshiqāq)](084-al-inshiqaq.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الطَّارِق (Aṭ-Ṭāriq) ➡️](086-at-tariq.md)
+[⬅️ السورة السابقة: الإِنْشِقَاق (Al-Inshiqāq)](084-al-inshiqaq.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الطَّارِق (Aṭ-Ṭāriq) ➡️](086-at-tariq.md)
 
 ---
 
@@ -51,6 +51,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الإِنْشِقَاق](084-al-inshiqaq.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-085) • [السورة التالية: الطَّارِق ➡️](086-at-tariq.md)
+[⬅️ السورة السابقة: الإِنْشِقَاق](084-al-inshiqaq.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-085) • [السورة التالية: الطَّارِق ➡️](086-at-tariq.md)
 
 </div>

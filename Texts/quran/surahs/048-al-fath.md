@@ -4,7 +4,7 @@ name_arabic: "الفَتْح"
 name_transliterated: "Al-Fatḥ"
 name_english: "The Victory"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 111
 total_verses: 29
 juz: [26]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ الفَتْح** (Al-Fatḥ - The Victory)
 
-**رقم السورة**: 48 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 29 | **ترتيب النزول**: 111 | **الجزء**: 26 | **الصفحة**: 511-515
+**رقم السورة**: 48 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 29 | **ترتيب النزول**: 111 | **الجزء**: 26 | **الصفحة**: 511-515
 
-[⬅️ السورة السابقة: مُحَمَّد (Muḥammad)](047-muhammad.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الحُجُرَات (Al-Ḥujurāt) ➡️](049-al-hujurat.md)
+[⬅️ السورة السابقة: مُحَمَّد (Muḥammad)](047-muhammad.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الحُجُرَات (Al-Ḥujurāt) ➡️](049-al-hujurat.md)
 
 ---
 
@@ -103,6 +103,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: مُحَمَّد](047-muhammad.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-048) • [السورة التالية: الحُجُرَات ➡️](049-al-hujurat.md)
+[⬅️ السورة السابقة: مُحَمَّد](047-muhammad.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-048) • [السورة التالية: الحُجُرَات ➡️](049-al-hujurat.md)
 
 </div>

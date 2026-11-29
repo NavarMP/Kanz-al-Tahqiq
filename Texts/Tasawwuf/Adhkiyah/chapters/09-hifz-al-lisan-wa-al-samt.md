@@ -4,7 +4,7 @@
 ### Guarding the Tongue & the Virtue of Noble Silence | നാവ് സൂക്ഷിക്കലും മൗനത്തിന്റെ ശ്രേഷ്ഠതയും
 
 > **بيانات الباب:** النطاق: **[84 – 105]** | عدد الأبيات: **22**  
-> **التنقل السريع:** [08-al-uzlah-wa-hifz-al-waqt.md](08-al-uzlah-wa-hifz-al-waqt.md) | [📚 الفهرس العام](../README.md) | [10-kasr-al-shahawat-wa-al-sawm.md](010-kasr-al-shahawat-wa-al-sawm.md)
+> **التنقل السريع:** [08-al-uzlah-wa-hifz-al-waqt.md](08-al-uzlah-wa-hifz-al-waqt.md) | [📚 الفهرس العام](../README.md) | [10-kasr-al-shahawat-wa-al-sawm.md](10-kasr-al-shahawat-wa-al-sawm.md)
 
 ---
 

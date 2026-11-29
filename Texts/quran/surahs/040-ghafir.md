@@ -4,7 +4,7 @@ name_arabic: "غَافِر"
 name_transliterated: "Ghāfir"
 name_english: "The Forgiver"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 60
 total_verses: 85
 juz: [24]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ غَافِر** (Ghāfir - The Forgiver)
 
-**رقم السورة**: 40 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 85 | **ترتيب النزول**: 60 | **الجزء**: 24 | **الصفحة**: 467-476
+**رقم السورة**: 40 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 85 | **ترتيب النزول**: 60 | **الجزء**: 24 | **الصفحة**: 467-476
 
-[⬅️ السورة السابقة: الزُّمَر (Az-Zumar)](039-az-zumar.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: فُصِّلَت (Fuṣṣilat) ➡️](041-fussilat.md)
+[⬅️ السورة السابقة: الزُّمَر (Az-Zumar)](039-az-zumar.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: فُصِّلَت (Fuṣṣilat) ➡️](041-fussilat.md)
 
 ---
 
@@ -168,6 +168,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الزُّمَر](039-az-zumar.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-040) • [السورة التالية: فُصِّلَت ➡️](041-fussilat.md)
+[⬅️ السورة السابقة: الزُّمَر](039-az-zumar.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-040) • [السورة التالية: فُصِّلَت ➡️](041-fussilat.md)
 
 </div>

@@ -4,7 +4,7 @@ name_arabic: "فَاطِر"
 name_transliterated: "Fāṭir"
 name_english: "The Originator"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 43
 total_verses: 45
 juz: [22]
@@ -19,7 +19,7 @@ sajdah_verses: []
 
 **سُورَةُ فَاطِر** (Fāṭir - The Originator)
 
-**رقم السورة**: 35 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 45 | **ترتيب النزول**: 43 | **الجزء**: 22 | **الصفحة**: 434-440
+**رقم السورة**: 35 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 45 | **ترتيب النزول**: 43 | **الجزء**: 22 | **الصفحة**: 434-440
 
 [⬅️ السورة السابقة: سَبَأ (Saba’)](034-saba.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: يس (Yā Sīn) ➡️](036-ya-sin.md)
 

@@ -103,10 +103,10 @@ The materials are intended to support a simple sequence: read the text, consult 
 flowchart LR
     accTitle: A study path through the collection
     accDescr: Read a source text, consult a translation and study notes, then check citations before teaching or improving the material.
-    A[Source text] --> B[Translation, where available]
-    B --> C[Study notes and examples]
-    C --> D[Check citations and edition details]
-    D --> E[Teach, discuss, and improve]
+    A["Source text"] --> B["Translation, where available"]
+    B --> C["Study notes and examples"]
+    C --> D["Check citations and edition details"]
+    D --> E["Teach, discuss, and improve"]
 ```
 
 ## How the materials are prepared

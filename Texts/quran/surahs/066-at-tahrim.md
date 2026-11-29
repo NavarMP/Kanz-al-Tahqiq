@@ -1,10 +1,10 @@
 ---
 surah_number: 66
-name_arabic: "التَّحْرِيم"
+name_arabic: "التَّحْرِيم"
 name_transliterated: "At-Taḥrīm"
 name_english: "The Prohibition"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 107
 total_verses: 12
 juz: [28]
@@ -12,16 +12,16 @@ pages: [560, 561]
 sajdah_verses: []
 ---
 
-# سُورَةُ التَّحْرِيم
+# سُورَةُ التَّحْرِيم
 ### At-Taḥrīm — The Prohibition
 
 <div align="center">
 
-**سُورَةُ التَّحْرِيم** (At-Taḥrīm - The Prohibition)
+**سُورَةُ التَّحْرِيم** (At-Taḥrīm - The Prohibition)
 
-**رقم السورة**: 66 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 12 | **ترتيب النزول**: 107 | **الجزء**: 28 | **الصفحة**: 560-561
+**رقم السورة**: 66 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 12 | **ترتيب النزول**: 107 | **الجزء**: 28 | **الصفحة**: 560-561
 
-[⬅️ السورة السابقة: الطَّلَاق (Aṭ-Ṭalāq)](065-at-talaq.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: المُلْك (Al-Mulk) ➡️](067-al-mulk.md)
+[⬅️ السورة السابقة: الطَّلَاق (Aṭ-Ṭalāq)](065-at-talaq.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: المُلْك (Al-Mulk) ➡️](067-al-mulk.md)
 
 ---
 
@@ -64,6 +64,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الطَّلَاق](065-at-talaq.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-066) • [السورة التالية: المُلْك ➡️](067-al-mulk.md)
+[⬅️ السورة السابقة: الطَّلَاق](065-at-talaq.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-066) • [السورة التالية: المُلْك ➡️](067-al-mulk.md)
 
 </div>

@@ -4,7 +4,7 @@ name_arabic: "العَادِيَات"
 name_transliterated: "Al-‘Ādiyāt"
 name_english: "The Courser"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 14
 total_verses: 11
 juz: [30]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ العَادِيَات** (Al-‘Ādiyāt - The Courser)
 
-**رقم السورة**: 100 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 11 | **ترتيب النزول**: 14 | **الجزء**: 30 | **الصفحة**: 599-600
+**رقم السورة**: 100 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 11 | **ترتيب النزول**: 14 | **الجزء**: 30 | **الصفحة**: 599-600
 
-[⬅️ السورة السابقة: الزَّلْزَلَة (Az-Zalzalah)](099-az-zalzalah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: القَارِعَة (Al-Qāri‘ah) ➡️](101-al-qariah.md)
+[⬅️ السورة السابقة: الزَّلْزَلَة (Az-Zalzalah)](099-az-zalzalah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: القَارِعَة (Al-Qāri‘ah) ➡️](101-al-qariah.md)
 
 ---
 
@@ -64,6 +64,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الزَّلْزَلَة](099-az-zalzalah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-100) • [السورة التالية: القَارِعَة ➡️](101-al-qariah.md)
+[⬅️ السورة السابقة: الزَّلْزَلَة](099-az-zalzalah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-100) • [السورة التالية: القَارِعَة ➡️](101-al-qariah.md)
 
 </div>

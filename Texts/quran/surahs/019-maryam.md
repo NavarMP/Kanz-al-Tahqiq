@@ -4,7 +4,7 @@ name_arabic: "مَرْيَم"
 name_transliterated: "Maryam"
 name_english: "Mary"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 44
 total_verses: 98
 juz: [16]
@@ -19,7 +19,7 @@ sajdah_verses: [58]
 
 **سُورَةُ مَرْيَم** (Maryam - Mary)
 
-**رقم السورة**: 19 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 98 | **ترتيب النزول**: 44 | **الجزء**: 16 | **الصفحة**: 305-312
+**رقم السورة**: 19 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 98 | **ترتيب النزول**: 44 | **الجزء**: 16 | **الصفحة**: 305-312
 
 [⬅️ السورة السابقة: الكَهْف (Al-Kahf)](018-al-kahf.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: طه (Ṭā Hā) ➡️](020-taha.md)
 

@@ -4,7 +4,7 @@ name_arabic: "المُلْك"
 name_transliterated: "Al-Mulk"
 name_english: "The Sovereignty"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 77
 total_verses: 30
 juz: [29]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ المُلْك** (Al-Mulk - The Sovereignty)
 
-**رقم السورة**: 67 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 30 | **ترتيب النزول**: 77 | **الجزء**: 29 | **الصفحة**: 562-564
+**رقم السورة**: 67 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 30 | **ترتيب النزول**: 77 | **الجزء**: 29 | **الصفحة**: 562-564
 
-[⬅️ السورة السابقة: التَّحْرِيم (At-Taḥrīm)](066-at-tahrim.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: القَلَم (Al-Qalam) ➡️](068-al-qalam.md)
+[⬅️ السورة السابقة: التَّحْرِيم (At-Taḥrīm)](066-at-tahrim.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: القَلَم (Al-Qalam) ➡️](068-al-qalam.md)
 
 ---
 
@@ -77,6 +77,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: التَّحْرِيم](066-at-tahrim.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-067) • [السورة التالية: القَلَم ➡️](068-al-qalam.md)
+[⬅️ السورة السابقة: التَّحْرِيم](066-at-tahrim.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-067) • [السورة التالية: القَلَم ➡️](068-al-qalam.md)
 
 </div>

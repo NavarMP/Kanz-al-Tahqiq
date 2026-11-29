@@ -4,7 +4,7 @@ name_arabic: "الوَاقِعَة"
 name_transliterated: "Al-Wāqi‘ah"
 name_english: "The Inevitable Event"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 46
 total_verses: 96
 juz: [27]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ الوَاقِعَة** (Al-Wāqi‘ah - The Inevitable Event)
 
-**رقم السورة**: 56 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 96 | **ترتيب النزول**: 46 | **الجزء**: 27 | **الصفحة**: 534-537
+**رقم السورة**: 56 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 96 | **ترتيب النزول**: 46 | **الجزء**: 27 | **الصفحة**: 534-537
 
-[⬅️ السورة السابقة: الرَّحْمَن (Ar-Raḥmān)](055-ar-rahman.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الحَدِيد (Al-Ḥadīd) ➡️](057-al-hadid.md)
+[⬅️ السورة السابقة: الرَّحْمَن (Ar-Raḥmān)](055-ar-rahman.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الحَدِيد (Al-Ḥadīd) ➡️](057-al-hadid.md)
 
 ---
 
@@ -90,6 +90,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الرَّحْمَن](055-ar-rahman.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-056) • [السورة التالية: الحَدِيد ➡️](057-al-hadid.md)
+[⬅️ السورة السابقة: الرَّحْمَن](055-ar-rahman.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-056) • [السورة التالية: الحَدِيد ➡️](057-al-hadid.md)
 
 </div>

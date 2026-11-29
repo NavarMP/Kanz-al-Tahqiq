@@ -1,10 +1,10 @@
 ---
 surah_number: 9
-name_arabic: "التَّوْبَة"
+name_arabic: "التَّوْبَة"
 name_transliterated: "At-Tawbah"
 name_english: "The Repentance"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 113
 total_verses: 129
 juz: [10, 11]
@@ -12,14 +12,14 @@ pages: [187, 207]
 sajdah_verses: []
 ---
 
-# سُورَةُ التَّوْبَة
+# سُورَةُ التَّوْبَة
 ### At-Tawbah — The Repentance
 
 <div align="center">
 
-**سُورَةُ التَّوْبَة** (At-Tawbah - The Repentance)
+**سُورَةُ التَّوْبَة** (At-Tawbah - The Repentance)
 
-**رقم السورة**: 9 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 129 | **ترتيب النزول**: 113 | **الجزء**: 10, 11 | **الصفحة**: 187-207
+**رقم السورة**: 9 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 129 | **ترتيب النزول**: 113 | **الجزء**: 10, 11 | **الصفحة**: 187-207
 
 [⬅️ السورة السابقة: الأَنْفَال (Al-Anfāl)](008-al-anfal.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: يُونُس (Yūnus) ➡️](010-yunus.md)
 

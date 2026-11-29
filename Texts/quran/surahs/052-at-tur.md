@@ -1,10 +1,10 @@
 ---
 surah_number: 52
-name_arabic: "الطُّور"
+name_arabic: "الطُّور"
 name_transliterated: "Aṭ-Ṭūr"
 name_english: "The Mount"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 76
 total_verses: 49
 juz: [27]
@@ -12,16 +12,16 @@ pages: [523, 525]
 sajdah_verses: []
 ---
 
-# سُورَةُ الطُّور
+# سُورَةُ الطُّور
 ### Aṭ-Ṭūr — The Mount
 
 <div align="center">
 
-**سُورَةُ الطُّور** (Aṭ-Ṭūr - The Mount)
+**سُورَةُ الطُّور** (Aṭ-Ṭūr - The Mount)
 
-**رقم السورة**: 52 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 49 | **ترتيب النزول**: 76 | **الجزء**: 27 | **الصفحة**: 523-525
+**رقم السورة**: 52 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 49 | **ترتيب النزول**: 76 | **الجزء**: 27 | **الصفحة**: 523-525
 
-[⬅️ السورة السابقة: الذَّارِيَات (Adh-Dhāriyāt)](051-adh-dhariyat.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: النَّجْم (An-Najm) ➡️](053-an-najm.md)
+[⬅️ السورة السابقة: الذَّارِيَات (Adh-Dhāriyāt)](051-adh-dhariyat.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: النَّجْم (An-Najm) ➡️](053-an-najm.md)
 
 ---
 
@@ -77,6 +77,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الذَّارِيَات](051-adh-dhariyat.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-052) • [السورة التالية: النَّجْم ➡️](053-an-najm.md)
+[⬅️ السورة السابقة: الذَّارِيَات](051-adh-dhariyat.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-052) • [السورة التالية: النَّجْم ➡️](053-an-najm.md)
 
 </div>

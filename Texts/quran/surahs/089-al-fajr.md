@@ -4,7 +4,7 @@ name_arabic: "الفَجْر"
 name_transliterated: "Al-Fajr"
 name_english: "The Dawn"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 10
 total_verses: 30
 juz: [30]
@@ -19,7 +19,7 @@ sajdah_verses: []
 
 **سُورَةُ الفَجْر** (Al-Fajr - The Dawn)
 
-**رقم السورة**: 89 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 30 | **ترتيب النزول**: 10 | **الجزء**: 30 | **الصفحة**: 593-594
+**رقم السورة**: 89 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 30 | **ترتيب النزول**: 10 | **الجزء**: 30 | **الصفحة**: 593-594
 
 [⬅️ السورة السابقة: الغَاشِيَة (Al-Ghāshiyah)](088-al-ghashiyah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: البَلَد (Al-Balad) ➡️](090-al-balad.md)
 

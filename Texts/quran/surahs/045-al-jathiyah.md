@@ -4,7 +4,7 @@ name_arabic: "الجَاثِيَة"
 name_transliterated: "Al-Jāthiyah"
 name_english: "The Kneeling"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 65
 total_verses: 37
 juz: [25]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ الجَاثِيَة** (Al-Jāthiyah - The Kneeling)
 
-**رقم السورة**: 45 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 37 | **ترتيب النزول**: 65 | **الجزء**: 25 | **الصفحة**: 499-502
+**رقم السورة**: 45 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 37 | **ترتيب النزول**: 65 | **الجزء**: 25 | **الصفحة**: 499-502
 
-[⬅️ السورة السابقة: الدُّخَان (Ad-Dukhān)](044-ad-dukhan.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الأَحْقَاف (Al-Aḥqāf) ➡️](046-al-ahqaf.md)
+[⬅️ السورة السابقة: الدُّخَان (Ad-Dukhān)](044-ad-dukhan.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الأَحْقَاف (Al-Aḥqāf) ➡️](046-al-ahqaf.md)
 
 ---
 
@@ -90,6 +90,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الدُّخَان](044-ad-dukhan.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-045) • [السورة التالية: الأَحْقَاف ➡️](046-al-ahqaf.md)
+[⬅️ السورة السابقة: الدُّخَان](044-ad-dukhan.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-045) • [السورة التالية: الأَحْقَاف ➡️](046-al-ahqaf.md)
 
 </div>

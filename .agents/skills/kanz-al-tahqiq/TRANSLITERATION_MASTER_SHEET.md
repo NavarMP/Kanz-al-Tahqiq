@@ -143,9 +143,9 @@ Scholarly Arabic romanization has historically diverged across national traditio
 | **ʿAyn** | ع | `ʿ` (`U+02BF`) | `ʿ` (`U+02BF`) | `ʿ` (`U+02BF`) | `ʿ` (`U+02BF`) | `ʿ` (`U+02BF`) | `ʿ` | `ʿ` | `[ʕ]` |
 | **Ghayn** | غ | `gh` | `gh` | `gh` | `gh` (or `ġ`) | `ġ` (`U+0121`) | `ġ` | `ġ` | `[ɣ]` / `[ʁ]` |
 | **Qāf** | ق | `q` | `q` | `q` | `q` (EI2: `ḳ`) | `q` | `q` | `q` | `[q]` |
-| **Tāʾ Marbūṭah (Waqf)** | ة | `-ah` | `-ah` | `-a` | `-h` / `-a` | `-ẗ` | `-a` / `-ah` | `[a]` / `[h]` |
-| **Tāʾ Marbūṭah (Iḍāfah)**| ة | `-at` | `-at` | `-at` | `-at` | `-ẗ` | `-at` | `[at]` |
-| **Alif Maqṣūrah** | ى | `ā` | `á` (or `ā`) | `ā` | `ỳ` / `ā` | `ỳ` | `ā` | `[aː]` |
+| **Tāʾ Marbūṭah (Waqf)** | ة | `-ah` | `-ah` | `-a` | `-h` / `-a` | `-a` / `-h` | `-ẗ` | `-a` / `-ah` | `[a]` / `[h]` |
+| **Tāʾ Marbūṭah (Iḍāfah)**| ة | `-at` | `-at` | `-at` | `-at` | `-at` | `-ẗ` | `-at` | `[at]` |
+| **Alif Maqṣūrah** | ى | `ā` | `á` (or `ā`) | `ā` | `ỳ` / `ā` | `ā` | `ỳ` | `ā` | `[aː]` |
 | **Definite Article** | الـ | `al-` (universal) | `al-` (always) | `al-` / `ash-` | `al-` / `ash-` | `al-` / `aš-` | `al-` | `al-` / `aš-` | `[ʔal-]` / `[ʔaC-]` |
 | **Solar Assimilation** | الشمس | `al-shams` | `al-shams` | `ash-shams` | `ash-shams` | `aš-šams` | `al-šams` | `aš-šams` | `[ʔaʃ.ʃams]` |
 
@@ -177,33 +177,33 @@ Every entry specifies the isolated and contextual forms, primary standard, schol
 | Glyph | Forms (Iso/Init/Med/Fin) | Arabic Name | Standard | ALA-LC | DIN 31635 | IPA | Classical Articulation (المخرج والصفات) | Unicode (NFC) | HTML Entity | LaTeX | Exemplar (عربي · Roman · English) |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|---|:---:|:---:|:---:|---|
 | **ء** | ء / أ / ؤ / ئ | هَمْزَة | `ʾ` | `ʾ` | `ʾ` | `[ʔ]` | أَقْصَى الحَلْقِ (Glottis) · جهر، شدة | `U+02BE` | `&#x02BE;` | `\textquoteright` | مَسْأَلَة · *masʾalah* · Question |
-| **ب** | ب / بـ / ـبـ / ـب | بَاء | `b` | `b` | `b` | `[b]` | الشَّفَتَانِ (Lips) · جهر، شدة، قلقلة | `U+0062` | `&#x0062;` | `b` | بَاب · *bāb* · Chapter |
-| **ت** | ت / تـ / ـتـ / ـت | تَاء | `t` | `t` | `t` | `[t]` | طَرَفُ اللِّسَانِ مَعَ أُصُولِ الثَّنَايَا العُلْيَا · همس، شدة | `U+0074` | `&#x0074;` | `t` | تَرْتِيب · *tartīb* · Arrangement |
-| **ث** | ث / ثـ / ـثـ / ـث | ثَاء | `th` | `th` | `ṯ` | `[θ]` | طَرَفُ اللِّسَانِ مَعَ أَطْرَافِ الثَّنَايَا العُلْيَا · همس، رخاوة | `th` / `U+1E6F` | `&#x1E6F;` | `\b{t}` / `th` | ثُبُوت · *thubūt* · Inherent reality |
-| **ج** | ج / جـ / ـجـ / ـج | جِيم | `j` | `j` | `ǧ` | `[d͡ʒ]` | وَسَطُ اللِّسَانِ مَعَ الحَنَكِ الأَعْلَى · جهر، شدة | `U+006A` | `&#x006A;` | `j` | جَوْهَر · *jawhar* · Substance |
+| **ب** | ب / بـ / ـبـ / ـب | بَاء | `b` | `b` | `b` | `[b]` | الشَّفَتَانِ (Lips) · جهر، شدة، قلقلة | `U+0062` | `&#x0062;` | `b` | بَاب · *bāb* · Chapter |
+| **ت** | ت / تـ / ـتـ / ـت | تَاء | `t` | `t` | `t` | `[t]` | طَرَفُ اللِّسَانِ مَعَ أُصُولِ الثَّنَايَا العُلْيَا · همس، شدة | `U+0074` | `&#x0074;` | `t` | تَرْتِيب · *tartīb* · Arrangement |
+| **ث** | ث / ثـ / ـثـ / ـث | ثَاء | `th` | `th` | `ṯ` | `[θ]` | طَرَفُ اللِّسَانِ مَعَ أَطْرَافِ الثَّنَايَا العُلْيَا · همس، رخاوة | `th` / `U+1E6F` | `&#x1E6F;` | `\b{t}` / `th` | ثُبُوت · *thubūt* · Inherent reality |
+| **ج** | ج / جـ / ـجـ / ـج | جِيم | `j` | `j` | `ǧ` | `[d͡ʒ]` | وَسَطُ اللِّسَانِ مَعَ الحَنَكِ الأَعْلَى · جهر، شدة | `U+006A` | `&#x006A;` | `j` | جَوْهَر · *jawhar* · Substance |
 | **ح** | ح / حـ / ـحـ / ـح | حَاء | `ḥ` | `ḥ` | `ḥ` | `[ħ]` | وَسَطُ الحَلْقِ (Pharynx) · همس، رخاوة | `U+1E25` | `&#x1E25;` | `\d{h}` | حُكْم · *ḥukm* · Legal ruling |
 | **خ** | خ / خـ / ـخـ / ـخ | خَاء | `kh` | `kh` | `ḫ` | `[x]` | أَدْنَى الحَلْقِ (Uvula/Velum) · همس، رخاوة، استعلاء | `kh` / `U+1E2B` | `&#x1E2B;` | `\b{h}` / `kh` | خَبَر · *khabar* · Predicate |
-| **د** | د / ـد | دَال | `d` | `d` | `d` | `[d]` | طَرَفُ اللِّسَانِ مَعَ أُصُولِ الثَّنَايَا · جهر، شدة، قلقلة | `U+0064` | `&#x0064;` | `d` | دَلِيل · *dalīl* · Proof |
-| **ذ** | ذ / ـذ | ذَال | `dh` | `dh` | `ḏ` | `[ð]` | طَرَفُ اللِّسَانِ مَعَ أَطْرَافِ الثَّنَايَا · جهر، رخاوة | `dh` / `U+1E0F` | `&#x1E0F;` | `\b{d}` / `dh` | ذَات · *dhāt* · Essence |
-| **ر** | ر / ـر | رَاء | `r` | `r` | `r` | `[r]` | طَرَفُ اللِّسَانِ مَعَ لِثَةِ الثَّنَايَا · انحراف، تكرير | `U+0072` | `&#x0072;` | `r` | رَسْم · *rasm* · Description |
-| **ز** | ز / ـز | زَاي | `z` | `z` | `z` | `[z]` | طَرَفُ اللِّسَانِ فَوْقَ الثَّنَايَا السُّفْلَى · صفير، جهر | `U+007A` | `&#x007A;` | `z` | زَمَان · *zamān* · Temporal span |
-| **س** | س / سـ / ـسـ / ـس | سِين | `s` | `s` | `s` | `[s]` | طَرَفُ اللِّسَانِ فَوْقَ الثَّنَايَا السُّفْلَى · صفير، همس | `U+0073` | `&#x0073;` | `s` | سَبَب · *sabab* · Causal factor |
-| **ش** | ش / شـ / ـشـ / ـش | شِين | `sh` | `sh` | `š` | `[ʃ]` | وَسَطُ اللِّسَانِ (Hard Palate) · تفشي، همس | `sh` / `U+0161` | `&#x0161;` | `\v{s}` / `sh` | شَرْط · *sharṭ* · Prerequisite |
-| **ص** | ص / صـ / ـصـ / ـص | صَاد | `ṣ` | `ṣ` | `ṣ` | `[sˤ]` | طَرَفُ اللِّسَانِ مَعَ الصَّفِيرِ · إطباق، استعلاء | `U+1E63` | `&#x1E63;` | `\d{s}` | صِفَة · *ṣifah* · Attributive quality |
-| **ض** | ض / ضـ / ـضـ / ـض | ضَاد | `ḍ` | `ḍ` | `ḍ` | `[dˤ]` | إِحْدَى حَافَتَيِ اللِّسَانِ مَعَ الأَضْرَاسِ · إطباق، استطالة | `U+1E0D` | `&#x1E0D;` | `\d{d}` | ضَرُورَة · *ḍarūrah* · Necessity |
-| **ط** | ط / طـ / ـطـ / ـط | طَاء | `ṭ` | `ṭ` | `ṭ` | `[tˤ]` | طَرَفُ اللِّسَانِ مَعَ أُصُولِ الثَّنَايَا · إطباق، قلقلة | `U+1E6D` | `&#x1E6D;` | `\d{t}` | طَلَب · *ṭalab* · Requisition |
-| **ظ** | ظ / ظـ / ـظـ / ـظ | ظَاء | `ẓ` | `ẓ` | `ẓ` | `[ðˤ]` | طَرَفُ اللِّسَانِ مَعَ أَطْرَافِ الثَّنَايَا · إطباق، جهر | `U+1E93` | `&#x1E93;` | `\d{z}` | ظَنّ · *ẓann* · Probable thought |
+| **د** | د / ـد | دَال | `d` | `d` | `d` | `[d]` | طَرَفُ اللِّسَانِ مَعَ أُصُولِ الثَّنَايَا · جهر، شدة، قلقلة | `U+0064` | `&#x0064;` | `d` | دَلِيل · *dalīl* · Proof |
+| **ذ** | ذ / ـذ | ذَال | `dh` | `dh` | `ḏ` | `[ð]` | طَرَفُ اللِّسَانِ مَعَ أَطْرَافِ الثَّنَايَا · جهر، رخاوة | `dh` / `U+1E0F` | `&#x1E0F;` | `\b{d}` / `dh` | ذَات · *dhāt* · Essence |
+| **ر** | ر / ـر | رَاء | `r` | `r` | `r` | `[r]` | طَرَفُ اللِّسَانِ مَعَ لِثَةِ الثَّنَايَا · انحراف، تكرير | `U+0072` | `&#x0072;` | `r` | رَسْم · *rasm* · Description |
+| **ز** | ز / ـز | زَاي | `z` | `z` | `z` | `[z]` | طَرَفُ اللِّسَانِ فَوْقَ الثَّنَايَا السُّفْلَى · صفير، جهر | `U+007A` | `&#x007A;` | `z` | زَمَان · *zamān* · Temporal span |
+| **س** | س / سـ / ـسـ / ـس | سِين | `s` | `s` | `s` | `[s]` | طَرَفُ اللِّسَانِ فَوْقَ الثَّنَايَا السُّفْلَى · صفير، همس | `U+0073` | `&#x0073;` | `s` | سَبَب · *sabab* · Causal factor |
+| **ش** | ش / شـ / ـشـ / ـش | شِين | `sh` | `sh` | `š` | `[ʃ]` | وَسَطُ اللِّسَانِ (Hard Palate) · تفشي، همس | `sh` / `U+0161` | `&#x0161;` | `\v{s}` / `sh` | شَرْط · *sharṭ* · Prerequisite |
+| **ص** | ص / صـ / ـصـ / ـص | صَاد | `ṣ` | `ṣ` | `ṣ` | `[sˤ]` | طَرَفُ اللِّسَانِ مَعَ الصَّفِيرِ · إطباق، استعلاء | `U+1E63` | `&#x1E63;` | `\d{s}` | صِفَة · *ṣifah* · Attributive quality |
+| **ض** | ض / ضـ / ـضـ / ـض | ضَاد | `ḍ` | `ḍ` | `ḍ` | `[dˤ]` | إِحْدَى حَافَتَيِ اللِّسَانِ مَعَ الأَضْرَاسِ · إطباق، استطالة | `U+1E0D` | `&#x1E0D;` | `\d{d}` | ضَرُورَة · *ḍarūrah* · Necessity |
+| **ط** | ط / طـ / ـطـ / ـط | طَاء | `ṭ` | `ṭ` | `ṭ` | `[tˤ]` | طَرَفُ اللِّسَانِ مَعَ أُصُولِ الثَّنَايَا · إطباق، قلقلة | `U+1E6D` | `&#x1E6D;` | `\d{t}` | طَلَب · *ṭalab* · Requisition |
+| **ظ** | ظ / ظـ / ـظـ / ـظ | ظَاء | `ẓ` | `ẓ` | `ẓ` | `[ðˤ]` | طَرَفُ اللِّسَانِ مَعَ أَطْرَافِ الثَّنَايَا · إطباق، جهر | `U+1E93` | `&#x1E93;` | `\d{z}` | ظَنّ · *ẓann* · Probable thought |
 | **ع** | ع / عـ / ـعـ / ـع | عَيْن | `ʿ` | `ʿ` | `ʿ` | `[ʕ]` | وَسَطُ الحَلْقِ (Middle Pharynx) · جهر، توسط | `U+02BF` | `&#x02BF;` | `\textquoteleft` | عِلْم · *ʿilm* · Demonstrative knowledge |
 | **غ** | غ / غـ / ـغـ / ـغ | غَيْن | `gh` | `gh` | `ġ` | `[ɣ]` | أَدْنَى الحَلْقِ (Upper Pharynx) · جهر، رخاوة، استعلاء | `gh` / `U+0121` | `&#x0121;` | `\.{g}` / `gh` | غَايَة · *ghāyah* · Ultimate teleology |
-| **ف** | ف / فـ / ـفـ / ـف | فَاء | `f` | `f` | `f` | `[f]` | بَطْنُ الشَّفَةِ السُّفْلَى مَعَ الثَّنَايَا العُلْيَا · همس | `U+0066` | `&#x0066;` | `f` | فَرْض · *farḍ* · Inviolable duty |
-| **ق** | ق / قـ / ـقـ / ـق | قَاف | `q` | `q` | `q` | `[q]` | أَقْصَى اللِّسَانِ مَعَ الحَنَكِ اللَّحْمِيِّ · جهر، قلقلة | `U+0071` | `&#x0071;` | `q` | قِيَاس · *qiyās* · Syllogistic deduction |
-| **ك** | ك / كـ / ـكـ / ـك | كَاف | `k` | `k` | `k` | `[k]` | أَقْصَى اللِّسَانِ دُونَ القَافِ مَعَ الحَنَكِ العَظْمِيِّ · همس | `U+006B` | `&#x006B;` | `k` | كَلَام · *kalām* · Articulated discourse |
-| **ل** | ل / لـ / ـلـ / ـل | لَام | `l` | `l` | `l` | `[l]` | حَافَةُ اللِّسَانِ إِلَى مُنْتَهَاهَا مَعَ اللِّثَةِ · انحراف، توسط | `U+006C` | `&#x006C;` | `l` | لَفْظ · *lafẓ* | Uttered phoneme |
-| **م** | م / مـ / ـمـ / ـم | مِيم | `m` | `m` | `m` | `[m]` | الشَّفَتَانِ مَعَ انْطِبَاقٍ وَغُنَّةٍ (Nasal) · توسط | `U+006D` | `&#x006D;` | `m` | مَعْنَى · *maʿnā* · Intended significance |
-| **ن** | ن / نـ / ـنـ / ـن | نُون | `n` | `n` | `n` | `[n]` | طَرَفُ اللِّسَانِ مَعَ لِثَةِ الثَّنَايَا العُلْيَا وَغُنَّةٍ | `U+006E` | `&#x006E;` | `n` | نَصّ · *naṣṣ* · Explicit script |
+| **ف** | ف / فـ / ـفـ / ـف | فَاء | `f` | `f` | `f` | `[f]` | بَطْنُ الشَّفَةِ السُّفْلَى مَعَ الثَّنَايَا العُلْيَا · همس | `U+0066` | `&#x0066;` | `f` | فَرْض · *farḍ* · Inviolable duty |
+| **ق** | ق / قـ / ـقـ / ـق | قَاف | `q` | `q` | `q` | `[q]` | أَقْصَى اللِّسَانِ مَعَ الحَنَكِ اللَّحْمِيِّ · جهر، قلقلة | `U+0071` | `&#x0071;` | `q` | قِيَاس · *qiyās* · Syllogistic deduction |
+| **ك** | ك / كـ / ـكـ / ـك | كَاف | `k` | `k` | `k` | `[k]` | أَقْصَى اللِّسَانِ دُونَ القَافِ مَعَ الحَنَكِ العَظْمِيِّ · همس | `U+006B` | `&#x006B;` | `k` | كَلَام · *kalām* · Articulated discourse |
+| **ل** | ل / لـ / ـلـ / ـل | لَام | `l` | `l` | `l` | `[l]` | حَافَةُ اللِّسَانِ إِلَى مُنْتَهَاهَا مَعَ اللِّثَةِ · انحراف، توسط | `U+006C` | `&#x006C;` | `l` | لَفْظ · *lafẓ* · Uttered phoneme |
+| **م** | م / مـ / ـمـ / ـم | مِيم | `m` | `m` | `m` | `[m]` | الشَّفَتَانِ مَعَ انْطِبَاقٍ وَغُنَّةٍ (Nasal) · توسط | `U+006D` | `&#x006D;` | `m` | مَعْنَى · *maʿnā* · Intended significance |
+| **ن** | ن / نـ / ـنـ / ـن | نُون | `n` | `n` | `n` | `[n]` | طَرَفُ اللِّسَانِ مَعَ لِثَةِ الثَّنَايَا العُلْيَا وَغُنَّةٍ | `U+006E` | `&#x006E;` | `n` | نَصّ · *naṣṣ* · Explicit script |
 | **هـ** | هـ / هـ / ـهـ / ـه | هَاء | `h` | `h` | `h` | `[h]` | أَقْصَى الحَلْقِ (Deep Glottis) · همس، خفاء | `U+0068` | `&#x0068;` | `h` | هَيْئَة · *hayʾah* · Mental structure |
-| **و** | و / ـو | وَاو | `w` | `w` | `w` | `[w]` | الشَّفَتَانِ بِانْضِمَامٍ (Labio-velar) · جهر، لين | `U+0077` | `&#x0077;` | `w` | وَجْه · *wajh* | Dialectical mode |
-| **ي** | ي / يـ / ـيـ / ـي | يَاء | `y` | `y` | `y` | `[j]` | وَسَطُ اللِّسَانِ (Palatal approximant) · جهر، لين | `U+0079` | `&#x0079;` | `y` | يَقِين · *yaqīn* · Indubitable certainty |
+| **و** | و / ـو | وَاو | `w` | `w` | `w` | `[w]` | الشَّفَتَانِ بِانْضِمَامٍ (Labio-velar) · جهر، لين | `U+0077` | `&#x0077;` | `w` | وَجْه · *wajh* · Dialectical mode |
+| **ي** | ي / يـ / ـيـ / ـي | يَاء | `y` | `y` | `y` | `[j]` | وَسَطُ اللِّسَانِ (Palatal approximant) · جهر، لين | `U+0079` | `&#x0079;` | `y` | يَقِين · *yaqīn* · Indubitable certainty |
 
 ---
 
@@ -213,21 +213,21 @@ Every entry specifies the isolated and contextual forms, primary standard, schol
 |:---:|---|:---:|:---:|:---:|---|---|
 | **ـَ** | فَتْحَة (*Fatḥah*) | `a` | `[a]` / `[æ]` | `U+064E` | Short open vowel; signs the accusative (*Naṣb*) | كَتَبَ · *kataba* |
 | **ـِ** | كَسْرَة (*Kasrah*) | `i` | `[i]` / `[ɪ]` | `U+0650` | Short close front vowel; signs the genitive (*Jarr*) | عِلْم · *ʿilm* |
-| **ـُ** | ضَمَّة (*Ḍammah*) | `u` | `[u]` / `[ʊ]` | `U+064F` | Short close back vowel; signs the nominative (*Rafʿ*) | حُكْم · *ḥukm* |
+| **ـُ** | ضَمَّة (*Ḍammah*) | `u` | `[u]` / `[ʊ]` | `U+064F` | Short close back vowel; signs the nominative (*Rafʿ*) | حُكْم · *ḥukm* |
 | **ـَا** | أَلِف مَمْدُودَة (*Alif*) | `ā` | `[aː]` | `U+0101` | Long open vowel (2 morae) | كِتَاب · *kitāb* |
-| **ـِي** | يَاء مَدِّيَّة (*Yāʾ*) | `ī` | `[iː]` | `U+012B` | Long close front vowel (2 morae) | دِين · *dīn* |
-| **ـُو** | وَاو مَدِّيَّة (*Wāw*) | `ū` | `[uː]` | `U+016B` | Long close back rounded vowel (2 morae) | نُور · *nūr* |
+| **ـِي** | يَاء مَدِّيَّة (*Yāʾ*) | `ī` | `[iː]` | `U+012B` | Long close front vowel (2 morae) | دِين · *dīn* |
+| **ـُو** | وَاو مَدِّيَّة (*Wāw*) | `ū` | `[uː]` | `U+016B` | Long close back rounded vowel (2 morae) | نُور · *nūr* |
 | **ـَى** | أَلِف مَقْصُورَة (*Maqṣūrah*) | `ā` | `[aː]` | `U+0101` | Defective terminal Alif written as dotless Yāʾ | هُدَى · *hudā* |
-| **ـٰ** | أَلِف خَنْجَرِيَّة (*Dagger Alif*)| `ā` | `[aː]` | `U+0101` | Superscript defective long vowel | هَٰذَا · *hādhā*, اللَّه · *Allāh* |
-| **ـَوْ** | وَاو لَيِّنَة (*Diphthong AW*) | `aw` | `[aw]` | `aw` | Open vowel glide to high rounded back | قَوْل · *qawl* |
-| **ـَيْ** | يَاء لَيِّنَة (*Diphthong AY*) | `ay` | `[aj]` | `ay` | Open vowel glide to high unrounded front | بَيْت · *bayt* |
-| **ـٌ** | تَنْوِين الضَّمّ (*Tanwīn Ḍamm*)| `-un` | `[un]` | `-un` | Indefinite nominative marker | فَضْلٌ · *faḍlun* |
+| **ـٰ** | أَلِف خَنْجَرِيَّة (*Dagger Alif*)| `ā` | `[aː]` | `U+0101` | Superscript defective long vowel | هَٰذَا · *hādhā*, اللَّه · *Allāh* |
+| **ـَوْ** | وَاو لَيِّنَة (*Diphthong AW*) | `aw` | `[aw]` | `aw` | Open vowel glide to high rounded back | قَوْل · *qawl* |
+| **ـَيْ** | يَاء لَيِّنَة (*Diphthong AY*) | `ay` | `[aj]` | `ay` | Open vowel glide to high unrounded front | بَيْت · *bayt* |
+| **ـٌ** | تَنْوِين الضَّمّ (*Tanwīn Ḍamm*)| `-un` | `[un]` | `-un` | Indefinite nominative marker | فَضْلٌ · *faḍlun* |
 | **ـً** | تَنْوِين الفَتْح (*Tanwīn Fatḥ*)| `-an` | `[an]` | `-an` | Indefinite accusative marker (written over alif) | خَيْرًا · *khayran* |
 | **ـٍ** | تَنْوِين الكَسْر (*Tanwīn Kasr*)| `-in` | `[in]` | `-in` | Indefinite genitive marker | عَدْلٍ · *ʿadlin* |
-| **ـّ** | شَدَّة (*Shaddah / Tashdīd*) | *(doubled)*| `[Cː]` | *(repeat)*| Consonantal gemination | مَحَبَّة · *maḥabbah* |
+| **ـّ** | شَدَّة (*Shaddah / Tashdīd*) | *(doubled)*| `[Cː]` | *(repeat)*| Consonantal gemination | مَحَبَّة · *maḥabbah* |
 | **ـْ** | سُكُون (*Sukūn*) | *(none)* | `[∅]` | *(zero)* | Quiescence / vowel-less consonant | فِكْر · *fikr* |
 | **ة** | تَاء مَرْبُوطَة (Waqf) | `-ah` | `[ah]` / `[a]` | `-ah` | Pausal feminine ending (Repository Standard) | قُدْرَة · *qudrah* |
-| **ة** | تَاء مَرْبُوطَة (Iḍāfah) | `-at` | `[at]` | `-at` | Construct state feminine dental ending | قُدْرَةُ اللَّهِ · *Qudrat Allāh* |
+| **ة** | تَاء مَرْبُوطَة (Iḍāfah) | `-at` | `[at]` | `-at` | Construct state feminine dental ending | قُدْرَةُ اللَّهِ · *Qudrat Allāh* |
 | **آ** | أَلِف مَمْدُودَة مَهْمُوزَة (*Maddah*)| `ʾā` / `Ā` | `[ʔaː]` | `ʾā` | Glottal stop followed by long open vowel | آيَة · *āyah* (init.), قُرْآن · *Qurʾān* (med.)|
 | **ٱ** | هَمْزَة الوَصْل (*Waṣlah*) | *(elided)* | `[∅]` | *(elide)* | Connective hamzah suppressed in liaison | وَٱبْن · *wa-ibn* (ALA-LC) |
 
@@ -288,16 +288,16 @@ Whenever the word stands in isolation, is followed by an adjective, or ends a cl
 - `رِسَالَة` $\rightarrow$ *risālah*
 - `مَدْرَسَة` $\rightarrow$ *madrasah*
 - `صَلَاة` $\rightarrow$ *ṣalāh*
-- `المَدِينَةُ المُنَوَّرَةُ` $\rightarrow$ *al-Madīnah al-Munawwarah* (both words are in pausal attribution).
-- `مُقَدِّمَة` $\rightarrow$ *muqaddimah*
+- `المَدِينَةُ المُنَوَّرَةُ` $\rightarrow$ *al-Madīnah al-Munawwarah* (both words are in pausal attribution).
+- `مُقَدِّمَة` $\rightarrow$ *muqaddimah*
 
 #### Rule B: Construct State (*Iḍāfah*) $\rightarrow$ `-at`
 Whenever the word acts as the first term of annexation (*Muḍāf*), write **`-at`**:
-- `رِسَالَةُ التَّوْحِيدِ` $\rightarrow$ *Risālat al-Tawḥīd*
+- `رِسَالَةُ التَّوْحِيدِ` $\rightarrow$ *Risālat al-Tawḥīd*
 - `صَلَاةُ الجَنَازَةِ` $\rightarrow$ *Ṣalāt al-Janāzah*
-- `مَدِينَةُ النَّبِيِّ` $\rightarrow$ *Madīnat al-Nabī*
-- `مُقَدِّمَةُ ابْنِ خَلْدُونَ` $\rightarrow$ *Muqaddimat Ibn Khaldūn*
-- `قُرَّةُ العَيْنِ` $\rightarrow$ *Qurrat al-ʿAyn*
+- `مَدِينَةُ النَّبِيِّ` $\rightarrow$ *Madīnat al-Nabī*
+- `مُقَدِّمَةُ ابْنِ خَلْدُونَ` $\rightarrow$ *Muqaddimat Ibn Khaldūn*
+- `قُرَّةُ العَيْنِ` $\rightarrow$ *Qurrat al-ʿAyn*
 
 #### Rule C: Pronominal Suffixation
 When attached to personal pronouns, the Tāʾ unfolds graphically into regular *Tāʾ Maftūḥah* (`ت`), transcribed as `-t-`:
@@ -321,8 +321,8 @@ When attached to personal pronouns, the Tāʾ unfolds graphically into regular *
      - `هَٰؤُلَاءِ` $\rightarrow$ *hāʾulāʾ*
      - `ذَٰلِكَ` $\rightarrow$ *dhālika*
      - `إِلَٰه` $\rightarrow$ *ilāh*
-     - `الرَّحْمَٰن` $\rightarrow$ *al-Raḥmān*
-     - `اللَّه` $\rightarrow$ *Allāh*
+     - `الرَّحْمَٰن` $\rightarrow$ *al-Raḥmān*
+     - `اللَّه` $\rightarrow$ *Allāh*
 3. **Maddah (آ):**
    - Word-initially: Transcribe as **`Ā`** (or `ā` inside prose): `آدَاب` $\rightarrow$ *Ādāb*.
    - Word-medially: Transcribe as **`ʾā`**: `قُرْآن` $\rightarrow$ *Qurʾān*, `مِرْآة` $\rightarrow$ *mirʾāh*.
@@ -348,27 +348,27 @@ When attached to personal pronouns, the Tāʾ unfolds graphically into regular *
 
 1. **Consonant Doubling:**
    - Transcribe with two identical Latin consonants:
-     - `مُحَمَّد` $\rightarrow$ *Muḥammad*
-     - `سُنَّة` $\rightarrow$ *sunnah*
+     - `مُحَمَّد` $\rightarrow$ *Muḥammad*
+     - `سُنَّة` $\rightarrow$ *sunnah*
      - `حَقّ` $\rightarrow$ *ḥaqq*
 2. **Digraph Doubling (th, kh, dh, sh, gh):**
    - When a multi-letter digraph carries a shaddah, double only the first consonant to prevent awkward clustering, or separate with a hyphen if ambiguous:
-     - `بَخَّار` $\rightarrow$ *bakhkhār* (or *bakh-khār*)
-     - `بَشَّار` $\rightarrow$ *bashshār* (or *bash-shār*)
-     - `تَشَدُّد` $\rightarrow$ *tashaddud*
-3. **The Nisbah Suffix (ـِيّ / ـِيَّة):**
+     - `بَخَّار` $\rightarrow$ *bakhkhār* (or *bakh-khār*)
+     - `بَشَّار` $\rightarrow$ *bashshār* (or *bash-shār*)
+     - `تَشَدُّد` $\rightarrow$ *tashaddud*
+3. **The Nisbah Suffix (ـِيّ / ـِيَّة):**
    - Masculine isolated: Transcribed as **`-ī`** (pausal) or **`-iyy`** (inflected context):
      - `شَافِعِيّ` $\rightarrow$ *Shāfiʿī* (pausal title) / *al-Shāfiʿiyyu qāla* (contextual).
    - Feminine / Abstract Noun: Transcribed as **`-iyyah`**:
-     - `كُلِّيَّة` $\rightarrow$ *kulliyyah*
-     - `مَاهِيَّة` $\rightarrow$ *māhiyyah*
-     - `عَرَبِيَّة` $\rightarrow$ *ʿarabiyyah*
+     - `كُلِّيَّة` $\rightarrow$ *kulliyyah*
+     - `مَاهِيَّة` $\rightarrow$ *māhiyyah*
+     - `عَرَبِيَّة` $\rightarrow$ *ʿarabiyyah*
 4. **Doubled Semivowels (Wāw and Yāʾ):**
    - Preceded by fatḥah: transcribe as `-aww-` and `-ayy-`:
-     - `قُوَّة` $\rightarrow$ *quwwah*
-     - `أَوَّل` $\rightarrow$ *awwal*
-     - `سَيِّد` $\rightarrow$ *sayyid*
-     - `طَيِّب` $\rightarrow$ *ṭayyib*
+     - `قُوَّة` $\rightarrow$ *quwwah*
+     - `أَوَّل` $\rightarrow$ *awwal*
+     - `سَيِّد` $\rightarrow$ *sayyid*
+     - `طَيِّب` $\rightarrow$ *ṭayyib*
    - Preceded by long vowel:
      - `عَدُوّ` $\rightarrow$ *ʿaduww*
 
@@ -396,11 +396,11 @@ flowchart TD
    - **Incorrect:** `al kitāb`, `al_kitāb`, `alkitāb`.
 2. **Standard Non-Assimilation (The Project Standard):**
    - The article remains invariant as `al-` before all 28 letters:
-     - `الرَّحِيم` $\rightarrow$ *al-raḥīm*
-     - `الشَّرِيعَة` $\rightarrow$ *al-sharīʿah*
-     - `التَّوْحِيد` $\rightarrow$ *al-tawḥīd*
-     - `الصَّلَاة` $\rightarrow$ *al-ṣalāh*
-     - `النُّور` $\rightarrow$ *al-nūr*
+     - `الرَّحِيم` $\rightarrow$ *al-raḥīm*
+     - `الشَّرِيعَة` $\rightarrow$ *al-sharīʿah*
+     - `التَّوْحِيد` $\rightarrow$ *al-tawḥīd*
+     - `الصَّلَاة` $\rightarrow$ *al-ṣalāh*
+     - `النُّور` $\rightarrow$ *al-nūr*
 3. **Casing Rules:**
    - Sentence or entry initial: Capitalize only the `A`: `Al-Ghazālī wrote...`
    - Mid-sentence: Keep lowercase: `According to al-Ghazālī...`
@@ -419,7 +419,7 @@ Single-letter proclitics in Arabic attach directly to the succeeding word in scr
 | **وَ** | Conjunction "and" | `wa-` | وَالكِتَاب | *wa-al-kitāb* |
 | **فَ** | Conjunction "then/so" | `fa-` | فَالحُكْم | *fa-al-ḥukm* |
 | **بِ** | Preposition "by/with" | `bi-` | بِالقَلَم | *bi-al-qalam* |
-| **كَ** | Preposition "like/as" | `ka-` | كَالشَّمْس | *ka-al-shams* |
+| **كَ** | Preposition "like/as" | `ka-` | كَالشَّمْس | *ka-al-shams* |
 | **لِ** | Preposition "for/to" | `li-` | لِلْمُؤْمِنِينَ | *li-al-muʾminīn* (or *li-l-muʾminīn*) |
 
 #### Preposition `li-` Special Orthography:
@@ -427,8 +427,8 @@ In Arabic orthography, prefixing `li-` (لِـ) to a definite noun drops the Ali
 - Both forms are acceptable in academic literature:
   - Strict analytical form: *li-al-kitāb*
   - Classical elided form: *li-l-kitāb*
-- When prefixed to the Divine Name, it contracts into **`lillāh`** (لِلَّهِ):
-  - `الحَمْدُ لِلَّهِ` $\rightarrow$ *al-ḥamdu lillāh*.
+- When prefixed to the Divine Name, it contracts into **`lillāh`** (لِلَّهِ):
+  - `الحَمْدُ لِلَّهِ` $\rightarrow$ *al-ḥamdu lillāh*.
 
 ---
 
@@ -437,14 +437,14 @@ In Arabic orthography, prefixing `li-` (لِـ) to a definite noun drops the Ali
 1. **Case Preservation in Iḍāfah:**
    - The first noun (*Muḍāf*) drops tanwīn and carries `-at` if ending in Tāʾ Marbūṭah.
    - The second noun (*Muḍāf Ilayh*) takes the definite article:
-     - `أَهْلُ السُّنَّةِ وَالجَمَاعَةِ` $\rightarrow$ *Ahl al-Sunnah wa-al-Jamāʿah*
+     - `أَهْلُ السُّنَّةِ وَالجَمَاعَةِ` $\rightarrow$ *Ahl al-Sunnah wa-al-Jamāʿah*
      - `بَيْتُ المَالِ` $\rightarrow$ *Bayt al-Māl*
-     - `دَارُ السَّلَامِ` $\rightarrow$ *Dār al-Salām*
+     - `دَارُ السَّلَامِ` $\rightarrow$ *Dār al-Salām*
 2. **Compound Non-Theophoric Names:**
    - Join with standard casing and hyphenated article:
-     - `نُورُ الدِّينِ` $\rightarrow$ *Nūr al-Dīn*
+     - `نُورُ الدِّينِ` $\rightarrow$ *Nūr al-Dīn*
      - `سَيْفُ الإِسْلَامِ` $\rightarrow$ *Sayf al-Islām*
-     - `تَاجُ الشَّرِيعَةِ` $\rightarrow$ *Tāj al-Sharīʿah*
+     - `تَاجُ الشَّرِيعَةِ` $\rightarrow$ *Tāj al-Sharīʿah*
 
 ---
 
@@ -454,18 +454,18 @@ In Arabic orthography, prefixing `li-` (لِـ) to a definite noun drops the Ali
    - **Sentence/Title Beginning:** Always capitalized **`Ibn`**:
      - *Ibn Taymiyyah*, *Ibn Kathīr*, *Ibn Mālik*.
    - **Between Two Proper Names (Patronymic):** Lowercase **`ibn`** (or abbreviated **`b.`**):
-     - `مُحَمَّدُ بْنُ إِدْرِيسَ الشَّافِعِيُّ` $\rightarrow$ *Muḥammad ibn Idrīs al-Shāfiʿī* (or *Muḥammad b. Idrīs al-Shāfiʿī*).
+     - `مُحَمَّدُ بْنُ إِدْرِيسَ الشَّافِعِيُّ` $\rightarrow$ *Muḥammad ibn Idrīs al-Shāfiʿī* (or *Muḥammad b. Idrīs al-Shāfiʿī*).
      - `أَحْمَدُ بْنُ حَنْبَلٍ` $\rightarrow$ *Aḥmad ibn Ḥanbal* (or *Aḥmad b. Ḥanbal*).
    - **Female Lineage:** Capitalized **`Bint`** initially; lowercase **`bint`** medially:
-     - `فَاطِمَةُ بِنْتُ رَسُولِ اللَّهِ` $\rightarrow$ *Fāṭimah bint Rasūl Allāh*.
+     - `فَاطِمَةُ بِنْتُ رَسُولِ اللَّهِ` $\rightarrow$ *Fāṭimah bint Rasūl Allāh*.
 2. **Kunyah Titles (*Abū*, *Abī*, *Abā*):**
    - Nominative is standard in English discourse: *Abū Bakr*, *Abū Ḥanīfah*, *Abū al-Ḥasan*.
    - Inflected genitive form used when directly transcribing isnāds:
      - `عَنْ أَبِي هُرَيْرَةَ` $\rightarrow$ *ʿan Abī Hurayrah*.
 3. **Theophoric Names (*ʿAbd*):**
    - Transcribe as two capitalized words, with `al-` prefixed to the Divine Epithet:
-     - `عَبْدُ اللَّهِ` $\rightarrow$ *ʿAbd Allāh* (never *Abdullah*)
-     - `عَبْدُ الرَّحْمَنِ` $\rightarrow$ *ʿAbd al-Raḥmān* (never *Abdul Rahman*)
+     - `عَبْدُ اللَّهِ` $\rightarrow$ *ʿAbd Allāh* (never *Abdullah*)
+     - `عَبْدُ الرَّحْمَنِ` $\rightarrow$ *ʿAbd al-Raḥmān* (never *Abdul Rahman*)
      - `عَبْدُ القَادِرِ` $\rightarrow$ *ʿAbd al-Qādir* (never *Abdulqadir*)
      - `عَبْدُ المَلِكِ` $\rightarrow$ *ʿAbd al-Malik*
 
@@ -476,18 +476,18 @@ In Arabic orthography, prefixing `li-` (لِـ) to a definite noun drops the Ali
 ```text
 Classical Formula                    Transliteration                       English Gloss
 ----------------------------------------------------------------------------------------------------------------------
-اللَّه                              Allāh                                 God Almighty (The Sole Deity)
-بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ       Bi-smi Allāhi al-Raḥmāni al-Raḥīm    In the Name of God, Most Merciful
-الحَمْدُ لِلَّهِ                     al-ḥamdu lillāh                       Praise be to God
-سُبْحَانَ اللَّهِ                    subḥāna Allāh                         Glory be to God
-إِنْ شَاءَ اللَّهُ                    in shāʾ Allāh                         If God wills (3 separate words)
-مَا شَاءَ اللَّهُ                    mā shāʾ Allāh                         As God has willed
-جَزَاكَ اللَّهُ خَيْرًا                jazāka Allāhu khayran                 May God reward you with goodness
-ﷺ / صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ      ṣallā Allāhu ʿalayhi wa-sallam        May God bless him and grant him peace
-عَزَّ وَجَلَّ                       ʿazza wa-jall                         Mighty and Majestic is He
+اللَّه                              Allāh                                 God Almighty (The Sole Deity)
+بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ       Bi-smi Allāhi al-Raḥmāni al-Raḥīm    In the Name of God, Most Merciful
+الحَمْدُ لِلَّهِ                     al-ḥamdu lillāh                       Praise be to God
+سُبْحَانَ اللَّهِ                    subḥāna Allāh                         Glory be to God
+إِنْ شَاءَ اللَّهُ                    in shāʾ Allāh                         If God wills (3 separate words)
+مَا شَاءَ اللَّهُ                    mā shāʾ Allāh                         As God has willed
+جَزَاكَ اللَّهُ خَيْرًا                jazāka Allāhu khayran                 May God reward you with goodness
+ﷺ / صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ      ṣallā Allāhu ʿalayhi wa-sallam        May God bless him and grant him peace
+عَزَّ وَجَلَّ                       ʿazza wa-jall                         Mighty and Majestic is He
 سُبْحَانَهُ وَتَعَالَى                subḥānahu wa-taʿālā                   Glorified and Exalted is He
-رَضِيَ اللَّهُ عَنْهُ                 raḍiya Allāhu ʿanh                    May God be pleased with him
-رَحِمَهُ اللَّهُ                     raḥimahu Allāh                        May God have mercy upon him
+رَضِيَ اللَّهُ عَنْهُ                 raḍiya Allāhu ʿanh                    May God be pleased with him
+رَحِمَهُ اللَّهُ                     raḥimahu Allāh                        May God have mercy upon him
 ```
 
 > [!CAUTION]
@@ -518,16 +518,16 @@ Classical Formula                    Transliteration                       Engli
 
 | Discipline | Arabic Title with Complete Tashkīl | Author | Official Transliteration |
 |---|---|---|---|
-| **Fiqh (Jurisprudence)** | فَتْحُ المُعِينِ بِشَرْحِ قُرَّةِ العَيْنِ بِمُهِمَّاتِ الدِّينِ | زَيْنُ الدِّينِ المَلِيبَارِيُّ | *Fatḥ al-Muʿīn bi-Sharḥ Qurrat al-ʿAyn bi-Muhimmāt al-Dīn* |
-| **Fiqh (Jurisprudence)** | مِنْهَاجُ الطَّالِبِينَ وَعُمْدَةُ المُفْتِينَ | الإِمَامُ النَّوَوِيُّ | *Minhāj al-Ṭālibīn wa-ʿUmdat al-Muftīn* |
-| **Hadith Collections** | الجَامِعُ المُسْنَدُ الصَّحِيحُ المُخْتَصَرُ (صَحِيحُ البُخَارِيِّ) | الإِمَامُ البُخَارِيُّ | *Al-Jāmiʿ al-Musnad al-Ṣaḥīḥ al-Mukhtaṣar* (*Ṣaḥīḥ al-Bukhārī*) |
-| **Hadith Sciences** | مُقَدِّمَةُ ابْنِ الصَّلَاحِ فِي عُلُومِ الحَدِيثِ | ابْنُ الصَّلَاحِ الشَّهْرَزُورِيُّ | *Muqaddimat Ibn al-Ṣalāḥ fī ʿUlūm al-Ḥadīth* |
-| **Manṭiq (Formal Logic)**| تَصْرِيحُ المَنْطِقِ | الإِمَامُ التَّفْتَازَانِيُّ | *Taṣrīḥ al-Manṭiq* |
-| **Manṭiq (Formal Logic)**| المِرْقَاةُ فِي المَنْطِقِ | فَضْلُ إِمَامٍ الخَيْرَآبَادِيُّ | *Al-Mirqāt fī al-Manṭiq* |
-| **Naḥw (Grammar)** | مَتْنُ الأَلْفِيَّةِ فِي النَّحْوِ وَالصَّرْفِ | ابْنُ مَالِكٍ الأَنْدَلُسِيُّ | *Matn al-Alfiyyah fī al-Naḥw wa-al-Ṣarf* |
-| **Balāghah (Rhetoric)** | دَلَائِلُ الإِعْجَازِ فِي عِلْمِ المَعَانِي | عَبْدُ القَاهِرِ الجُرْجَانِيُّ | *Dalāʾil al-Iʿjāz fī ʿIlm al-Maʿānī* |
-| **Kalām (Theology)** | جَوْهَرَةُ التَّوْحِيدِ | إِبْرَاهِيمُ اللَّقَانِيُّ | *Jawharat al-Tawḥīd* |
-| **Taṣawwuf (Ethics)** | إِحْيَاءُ عُلُومِ الدِّينِ | حُجَّةُ الإِسْلَامِ الغَزَالِيُّ | *Iḥyāʾ ʿUlūm al-Dīn* |
+| **Fiqh (Jurisprudence)** | فَتْحُ المُعِينِ بِشَرْحِ قُرَّةِ العَيْنِ بِمُهِمَّاتِ الدِّينِ | زَيْنُ الدِّينِ المَلِيبَارِيُّ | *Fatḥ al-Muʿīn bi-Sharḥ Qurrat al-ʿAyn bi-Muhimmāt al-Dīn* |
+| **Fiqh (Jurisprudence)** | مِنْهَاجُ الطَّالِبِينَ وَعُمْدَةُ المُفْتِينَ | الإِمَامُ النَّوَوِيُّ | *Minhāj al-Ṭālibīn wa-ʿUmdat al-Muftīn* |
+| **Hadith Collections** | الجَامِعُ المُسْنَدُ الصَّحِيحُ المُخْتَصَرُ (صَحِيحُ البُخَارِيِّ) | الإِمَامُ البُخَارِيُّ | *Al-Jāmiʿ al-Musnad al-Ṣaḥīḥ al-Mukhtaṣar* (*Ṣaḥīḥ al-Bukhārī*) |
+| **Hadith Sciences** | مُقَدِّمَةُ ابْنِ الصَّلَاحِ فِي عُلُومِ الحَدِيثِ | ابْنُ الصَّلَاحِ الشَّهْرَزُورِيُّ | *Muqaddimat Ibn al-Ṣalāḥ fī ʿUlūm al-Ḥadīth* |
+| **Manṭiq (Formal Logic)**| تَصْرِيحُ المَنْطِقِ | الإِمَامُ التَّفْتَازَانِيُّ | *Taṣrīḥ al-Manṭiq* |
+| **Manṭiq (Formal Logic)**| المِرْقَاةُ فِي المَنْطِقِ | فَضْلُ إِمَامٍ الخَيْرَآبَادِيُّ | *Al-Mirqāt fī al-Manṭiq* |
+| **Naḥw (Grammar)** | مَتْنُ الأَلْفِيَّةِ فِي النَّحْوِ وَالصَّرْفِ | ابْنُ مَالِكٍ الأَنْدَلُسِيُّ | *Matn al-Alfiyyah fī al-Naḥw wa-al-Ṣarf* |
+| **Balāghah (Rhetoric)** | دَلَائِلُ الإِعْجَازِ فِي عِلْمِ المَعَانِي | عَبْدُ القَاهِرِ الجُرْجَانِيُّ | *Dalāʾil al-Iʿjāz fī ʿIlm al-Maʿānī* |
+| **Kalām (Theology)** | جَوْهَرَةُ التَّوْحِيدِ | إِبْرَاهِيمُ اللَّقَانِيُّ | *Jawharat al-Tawḥīd* |
+| **Taṣawwuf (Ethics)** | إِحْيَاءُ عُلُومِ الدِّينِ | حُجَّةُ الإِسْلَامِ الغَزَالِيُّ | *Iḥyāʾ ʿUlūm al-Dīn* |
 
 ---
 
@@ -537,7 +537,7 @@ Classical Formula                    Transliteration                       Engli
 
 <div dir="rtl" lang="ar">
 
-> ﴿اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ﴾
+> ﴿اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ﴾
 
 </div>
 
@@ -552,12 +552,12 @@ Classical Formula                    Transliteration                       Engli
 
 <div dir="rtl" lang="ar">
 
-> عَنْ أَمِيرِ المُؤْمِنِينَ عُمَرَ بْنِ الخَطَّابِ رَضِيَ اللَّهُ عَنْهُ قَالَ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ: «إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوْ إِلَى امْرَأَةٍ يَنْكِحُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ».
+> عَنْ أَمِيرِ المُؤْمِنِينَ عُمَرَ بْنِ الخَطَّابِ رَضِيَ اللَّهُ عَنْهُ قَالَ: سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ: «إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا، أَوْ إِلَى امْرَأَةٍ يَنْكِحُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ».
 
 </div>
 
 ##### Transliteration:
-> *ʿAn Amīr al-Muʾminīn ʿUmar ibn al-Khaṭṭāb (raḍiya Allāhu ʿanh) qāl: samiʿtu Rasūla Allāhi ﷺ yaqūl: «Innamā al-aʿmālu bi-al-niyyāt, wa-innamā li-kulli imriʾin mā nawā. Fa-man kānat hijratuhu ilā dunyā yuṣībuhā, aw ilā imraʾatin yankihuhā, fa-hijratuhu ilā mā hājara ilayh».*
+> *ʿAn Amīr al-Muʾminīn ʿUmar ibn al-Khaṭṭāb (raḍiya Allāhu ʿanh) qāl: samiʿtu Rasūla Allāhi ﷺ yaqūl: «Innamā al-aʿmālu bi-al-niyyāt, wa-innamā li-kulli imriʾin mā nawā. Fa-man kānat hijratuhu ilā dunyā yuṣībuhā, aw ilā imraʾatin yankiḥuhā, fa-hijratuhu ilā mā hājara ilayh».*
 
 ---
 
@@ -568,8 +568,8 @@ Classical Formula                    Transliteration                       Engli
 
 <div dir="rtl" lang="ar">
 
-> قَالَ مُحَمَّدٌ هُوَ ابْنُ مَالِكِ ... أَحْمَدُ رَبِّي اللَّهَ خَيْرَ مَالِكِ  
-> مُصَلِّيًا عَلَى النَّبِيِّ المُصْطَفَى ... وَآلِهِ المُسْتَكْمِلِينَ الشَّرَفَا
+> قَالَ مُحَمَّدٌ هُوَ ابْنُ مَالِكِ ... أَحْمَدُ رَبِّي اللَّهَ خَيْرَ مَالِكِ  
+> مُصَلِّيًا عَلَى النَّبِيِّ المُصْطَفَى ... وَآلِهِ المُسْتَكْمِلِينَ الشَّرَفَا
 
 </div>
 
@@ -577,11 +577,11 @@ Classical Formula                    Transliteration                       Engli
 ```text
 Qāla Muḥammadun huwa bnu Māliki
 [Qā-la Mu-ḥam] [ma-dun hu-wab] [nu Mā-li-kī]
-- - v - / v - v - / - - v -  (Mustafʿilun / Mafāʿilun / Mustafʿilun)
+- v v - / v - v - / v - v -    (Muftaʿilun / Mafāʿilun / Mafāʿilun)
 
 Aḥmadu Rabbī Allāha khayra Māliki
-[Aḥ-ma-du Rab] [bī Al-lā-ha] [khay-ra Mā-li-kī]
-- v v - / - - - / - - v -    (Muftaʿilun / Mustafʿilun / Mustafʿilun)
+[Aḥ-ma-du Rab] [bil-lā-ha khay] [ra Mā-li-kī]
+- v v - / - - v - / v - v -    (Muftaʿilun / Mustafʿilun / Mafāʿilun)
 
 Muṣalliyan ʿalā al-Nabiyyi al-Muṣṭafā
 Wa-ālihi al-mustakmilīna al-sharafā
@@ -593,10 +593,10 @@ Wa-ālihi al-mustakmilīna al-sharafā
 
 | Arabic Headword | Transliteration | IPA | Malayalam | Scholarly Definition & Usage |
 |---|---|---|---|---|
-| **التَّصَوُّر** | *al-taṣawwur* | `/ʔat.tˤa.sˤaw.wur/` | തസ്വവ്വുർ | **Manṭiq:** Conception; simple apprehension of an essence without propositional affirmation or negation. |
-| **التَّصْدِيق** | *al-taṣdīq* | `/ʔat.tˤasˤ.diːq/` | തസ്ദീഖ് | **Manṭiq:** Assent; cognitive judgment affirming or denying a relation between subject and predicate. |
+| **التَّصَوُّر** | *al-taṣawwur* | `/ʔat.tˤa.sˤaw.wur/` | തസ്വവ്വുർ | **Manṭiq:** Conception; simple apprehension of an essence without propositional affirmation or negation. |
+| **التَّصْدِيق** | *al-taṣdīq* | `/ʔat.tˤasˤ.diːq/` | തസ്ദീഖ് | **Manṭiq:** Assent; cognitive judgment affirming or denying a relation between subject and predicate. |
 | **القِيَاس** | *al-qiyās* | `/ʔal.qi.jaːs/` | ഖിയാസ് | **Uṣūl al-Fiqh & Manṭiq:** Syllogistic deduction / Analogical reasoning from a foundational primary source (*aṣl*). |
-| **العِلَّة** | *al-ʿillah* | `/ʔal.ʕil.lah/` | ഇല്ലത്ത് | **Uṣūl al-Fiqh:** Effective cause / Ratio legis which serves as the ontological ground for the divine ruling. |
+| **العِلَّة** | *al-ʿillah* | `/ʔal.ʕil.lah/` | ഇല്ലത്ത് | **Uṣūl al-Fiqh:** Effective cause / Ratio legis which serves as the ontological ground for the divine ruling. |
 | **الجَوْهَر** | *al-jawhar* | `/ʔal.d͡ʒaw.har/` | ജൗഹർ | **Kalām:** Substance; the indivisible primary constituent that subsists independently in space. |
 | **العَرَض** | *al-ʿaraḍ* | `/ʔal.ʕa.radˤ/` | അറദ്വ് | **Kalām:** Accident; transitory property that cannot subsist by itself without inhering in a substance. |
 | **الوُجُوب** | *al-wujūb* | `/ʔal.wu.d͡ʒuːb/` | വുജൂബ് | **Fiqh & Kalām:** Inherent necessity; that whose non-existence is inconceivable to rational intellect. |

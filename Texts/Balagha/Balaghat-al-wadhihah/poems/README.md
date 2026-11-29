@@ -56,7 +56,7 @@
 
 ## 🔗 الروابط المرتبطة بمكتبة البلاغة
 - 📖 [النص الكامل المحقق لكتاب «البلاغة الواضحة»](../balagha-al-wadhihah.md)
-- 📜 [كتاب قواعد البلاغة](../qawaid-al-balagha/qawaid-al-balagha.md)
-- 🌸 [روضة الفرائد وزهرة الفوائد](../../favorite/README.md)
+- 📜 [كتاب قواعد البلاغة](../../qawaid-al-balagha/qawaid-al-balagha.md)
+- 🌸 [روضة الفرائد وزهرة الفوائد](../../../favorite/README.md)
 
 </div>

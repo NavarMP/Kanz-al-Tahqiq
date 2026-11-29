@@ -4,7 +4,7 @@ name_arabic: "المَعَارِج"
 name_transliterated: "Al-Ma‘ārij"
 name_english: "The Ascending Stairways"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 79
 total_verses: 44
 juz: [29]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ المَعَارِج** (Al-Ma‘ārij - The Ascending Stairways)
 
-**رقم السورة**: 70 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 44 | **ترتيب النزول**: 79 | **الجزء**: 29 | **الصفحة**: 568-570
+**رقم السورة**: 70 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 44 | **ترتيب النزول**: 79 | **الجزء**: 29 | **الصفحة**: 568-570
 
-[⬅️ السورة السابقة: الحَاقَّة (Al-Ḥāqqah)](069-al-haqqah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: نُوح (Nūḥ) ➡️](071-nuh.md)
+[⬅️ السورة السابقة: الحَاقَّة (Al-Ḥāqqah)](069-al-haqqah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: نُوح (Nūḥ) ➡️](071-nuh.md)
 
 ---
 
@@ -77,6 +77,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الحَاقَّة](069-al-haqqah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-070) • [السورة التالية: نُوح ➡️](071-nuh.md)
+[⬅️ السورة السابقة: الحَاقَّة](069-al-haqqah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-070) • [السورة التالية: نُوح ➡️](071-nuh.md)
 
 </div>

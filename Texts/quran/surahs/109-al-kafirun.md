@@ -4,7 +4,7 @@ name_arabic: "الكَافِرُون"
 name_transliterated: "Al-Kāfirūn"
 name_english: "The Disbelievers"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 18
 total_verses: 6
 juz: [30]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ الكَافِرُون** (Al-Kāfirūn - The Disbelievers)
 
-**رقم السورة**: 109 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 6 | **ترتيب النزول**: 18 | **الجزء**: 30 | **الصفحة**: 603
+**رقم السورة**: 109 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 6 | **ترتيب النزول**: 18 | **الجزء**: 30 | **الصفحة**: 603
 
-[⬅️ السورة السابقة: الكَوْثَر (Al-Kawthar)](108-al-kawthar.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: النَّصْر (An-Naṣr) ➡️](110-an-nasr.md)
+[⬅️ السورة السابقة: الكَوْثَر (Al-Kawthar)](108-al-kawthar.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: النَّصْر (An-Naṣr) ➡️](110-an-nasr.md)
 
 ---
 
@@ -51,6 +51,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الكَوْثَر](108-al-kawthar.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-109) • [السورة التالية: النَّصْر ➡️](110-an-nasr.md)
+[⬅️ السورة السابقة: الكَوْثَر](108-al-kawthar.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-109) • [السورة التالية: النَّصْر ➡️](110-an-nasr.md)
 
 </div>

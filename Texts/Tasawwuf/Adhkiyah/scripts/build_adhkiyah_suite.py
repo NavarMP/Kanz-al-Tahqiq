@@ -359,8 +359,8 @@ for idx, ch in enumerate(CHAPTERS):
     ch_filename = f"{ch['slug']}.md"
     ch_path = os.path.join(CHAPTERS_DIR, ch_filename)
     
-    prev_link = f"[{CHAPTERS[idx-1]['slug']}.md](0{CHAPTERS[idx-1]['id']}-{CHAPTERS[idx-1]['slug'].split('-',1)[1]}.md)" if idx > 0 else "⬅️ البداية"
-    next_link = f"[{CHAPTERS[idx+1]['slug']}.md](0{CHAPTERS[idx+1]['id']}-{CHAPTERS[idx+1]['slug'].split('-',1)[1]}.md)" if idx < len(CHAPTERS) - 1 else "الخاتمة ➡️"
+    prev_link = f"[{CHAPTERS[idx-1]['slug']}.md]({CHAPTERS[idx-1]['slug']}.md)" if idx > 0 else "⬅️ البداية"
+    next_link = f"[{CHAPTERS[idx+1]['slug']}.md]({CHAPTERS[idx+1]['slug']}.md)" if idx < len(CHAPTERS) - 1 else "الخاتمة ➡️"
     
     ch_lines = [
         "<div dir=\"rtl\" lang=\"ar\" style=\"direction: rtl; text-align: right;\">\n",

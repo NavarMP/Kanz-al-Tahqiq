@@ -6,7 +6,7 @@
 
 ## Overview
 
-This glossary codifies the technical morphological terminology (*Muṣṭalaḥāt ʿIlm al-Ṣarf*) utilized across *Kitāb al-Mīzān* and traditional Dars manuals. In strict adherence to Section 4 of [`SKILL.md`](file:///Users/apple/Desktop/docs/Kanz-al-Tahqiq/Kanz-al-Tahqiq-pub/SKILL.md) and [`TRANSLITERATION_MASTER_SHEET.md`](file:///Users/apple/Desktop/docs/Kanz-al-Tahqiq/Kanz-al-Tahqiq-pub/TRANSLITERATION_MASTER_SHEET.md), all Arabic terms are fully vocalized, transliterated using Unicode 15.0 NFC with non-assimilated `al-`, and paired with both formal English linguistic equivalents and traditional Malayalam Dars scholastic loanwords.
+This glossary codifies the technical morphological terminology (*Muṣṭalaḥāt ʿIlm al-Ṣarf*) utilized across *Kitāb al-Mīzān* and traditional Dars manuals. In strict adherence to Section 4 of [`SKILL.md`](../../../../SKILL.md) and [`TRANSLITERATION_MASTER_SHEET.md`](../../../../TRANSLITERATION_MASTER_SHEET.md), all Arabic terms are fully vocalized, transliterated using Unicode 15.0 NFC with non-assimilated `al-`, and paired with both formal English linguistic equivalents and traditional Malayalam Dars scholastic loanwords.
 
 ---
 

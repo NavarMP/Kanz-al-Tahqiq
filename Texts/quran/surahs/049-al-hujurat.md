@@ -4,7 +4,7 @@ name_arabic: "الحُجُرَات"
 name_transliterated: "Al-Ḥujurāt"
 name_english: "The Rooms"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 106
 total_verses: 18
 juz: [26]
@@ -19,7 +19,7 @@ sajdah_verses: []
 
 **سُورَةُ الحُجُرَات** (Al-Ḥujurāt - The Rooms)
 
-**رقم السورة**: 49 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 18 | **ترتيب النزول**: 106 | **الجزء**: 26 | **الصفحة**: 515-517
+**رقم السورة**: 49 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 18 | **ترتيب النزول**: 106 | **الجزء**: 26 | **الصفحة**: 515-517
 
 [⬅️ السورة السابقة: الفَتْح (Al-Fatḥ)](048-al-fath.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: ق (Qāf) ➡️](050-qaf.md)
 

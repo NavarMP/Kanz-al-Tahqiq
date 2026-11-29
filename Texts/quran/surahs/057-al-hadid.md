@@ -4,7 +4,7 @@ name_arabic: "الحَدِيد"
 name_transliterated: "Al-Ḥadīd"
 name_english: "The Iron"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 94
 total_verses: 29
 juz: [27]
@@ -19,7 +19,7 @@ sajdah_verses: []
 
 **سُورَةُ الحَدِيد** (Al-Ḥadīd - The Iron)
 
-**رقم السورة**: 57 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 29 | **ترتيب النزول**: 94 | **الجزء**: 27 | **الصفحة**: 537-541
+**رقم السورة**: 57 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 29 | **ترتيب النزول**: 94 | **الجزء**: 27 | **الصفحة**: 537-541
 
 [⬅️ السورة السابقة: الوَاقِعَة (Al-Wāqi‘ah)](056-al-waqiah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: المُجَادَلَة (Al-Mujādilah) ➡️](058-al-mujadila.md)
 

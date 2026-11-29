@@ -2,7 +2,7 @@
 ## വ്യവസ്ഥാപിത സംയോജിത അനുമാനം — Syllogisms with Pure & Mixed Conditional Premises
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 19. الأشكال الثلاثة الباقية](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/19-ashkal-al-qiyas-2-3-4.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 21. القياس الاستثنائي ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/21-al-qiyas-al-istithna-i.md)
+[⏮️ മുൻ അധ്യായം: 19. الأشكال الثلاثة الباقية](19-ashkal-al-qiyas-2-3-4.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 21. القياس الاستثنائي ⏭️](21-al-qiyas-al-istithna-i.md)
 
 ---
 
@@ -139,4 +139,4 @@ flowchart LR
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 19. الأشكال الثلاثة الباقية](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/19-ashkal-al-qiyas-2-3-4.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 21. القياس الاستثنائي ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/21-al-qiyas-al-istithna-i.md)
+[⏮️ മുൻ അധ്യായം: 19. الأشكال الثلاثة الباقية](19-ashkal-al-qiyas-2-3-4.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 21. القياس الاستثنائي ⏭️](21-al-qiyas-al-istithna-i.md)

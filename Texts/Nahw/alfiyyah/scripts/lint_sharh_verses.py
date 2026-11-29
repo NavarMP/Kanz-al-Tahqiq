@@ -114,15 +114,36 @@ def lint_sharh(max_expected=None):
         if not matched:
             errors.append(f"Verse {n} mismatch:\n   Sharh : {sharh_line}\n   Canon : {canonical}")
 
-    # 3. Quranic citation URL validity
-    quran_links = re.findall(r'\[([^\]]+)\]\(https://quran\.com/([0-9]+)/([0-9]+)\)', content)
-    for ref, s_id, a_id in quran_links:
+    # 3. Quranic citation URL validity against canonical per-surah ayah bounds
+    quran_ayah_counts = [
+        7, 286, 200, 176, 120, 165, 206, 75, 129, 109,
+        123, 111, 43, 52, 99, 128, 111, 110, 98, 135,
+        112, 78, 118, 64, 77, 227, 93, 88, 69, 60,
+        34, 30, 73, 54, 45, 83, 182, 88, 75, 85,
+        54, 53, 89, 59, 37, 35, 38, 29, 18, 45,
+        60, 49, 62, 55, 78, 96, 29, 22, 24, 13,
+        14, 11, 11, 18, 12, 12, 30, 52, 52, 44,
+        28, 28, 20, 56, 40, 31, 50, 40, 46, 42,
+        29, 19, 36, 25, 22, 17, 19, 26, 30, 20,
+        15, 21, 11, 8, 8, 19, 5, 8, 8, 11,
+        11, 8, 3, 9, 5, 4, 7, 3, 6, 3,
+        5, 4, 5, 6
+    ]
+    quran_links = re.findall(r'\[([^\]]+)\]\(https?://quran\.com/([0-9]+)(?:[:/]([0-9]+)(?:-([0-9]+))?)?\)', content)
+    for ref, s_id, a_start, a_end in quran_links:
         s_num = int(s_id)
-        a_num = int(a_id)
         if not (1 <= s_num <= 114):
             errors.append(f"Invalid Surah number in Quran link: {s_num} in [{ref}]")
-        if a_num <= 0 or a_num > 286:
-            errors.append(f"Invalid Ayah number in Quran link: {s_num}:{a_num}")
+            continue
+        max_a = quran_ayah_counts[s_num - 1]
+        if a_start:
+            a_num = int(a_start)
+            if a_num < 1 or a_num > max_a:
+                errors.append(f"Invalid Ayah number in Quran link: {s_num}:{a_num} (max {max_a})")
+            if a_end:
+                end_num = int(a_end)
+                if end_num < a_num or end_num > max_a:
+                    errors.append(f"Invalid Ayah range in Quran link: {s_num}:{a_num}-{end_num} (max {max_a})")
 
     print("\n--- LINT SUMMARY ---")
     print(f"Total Errors  : {len(errors)}")

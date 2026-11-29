@@ -4,7 +4,7 @@ name_arabic: "المُنَافِقُون"
 name_transliterated: "Al-Munāfiqūn"
 name_english: "The Hypocrites"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 104
 total_verses: 11
 juz: [28]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ المُنَافِقُون** (Al-Munāfiqūn - The Hypocrites)
 
-**رقم السورة**: 63 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 11 | **ترتيب النزول**: 104 | **الجزء**: 28 | **الصفحة**: 554-555
+**رقم السورة**: 63 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 11 | **ترتيب النزول**: 104 | **الجزء**: 28 | **الصفحة**: 554-555
 
-[⬅️ السورة السابقة: الجُمُعَة (Al-Jumu‘ah)](062-al-jumuah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: التَّغَابُن (At-Taghābun) ➡️](064-at-taghabun.md)
+[⬅️ السورة السابقة: الجُمُعَة (Al-Jumu‘ah)](062-al-jumuah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: التَّغَابُن (At-Taghābun) ➡️](064-at-taghabun.md)
 
 ---
 
@@ -64,6 +64,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الجُمُعَة](062-al-jumuah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-063) • [السورة التالية: التَّغَابُن ➡️](064-at-taghabun.md)
+[⬅️ السورة السابقة: الجُمُعَة](062-al-jumuah.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-063) • [السورة التالية: التَّغَابُن ➡️](064-at-taghabun.md)
 
 </div>

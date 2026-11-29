@@ -4,7 +4,7 @@ name_arabic: "الأَنْبِيَاء"
 name_transliterated: "Al-Anbiyā’"
 name_english: "The Prophets"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 73
 total_verses: 112
 juz: [17]
@@ -19,7 +19,7 @@ sajdah_verses: []
 
 **سُورَةُ الأَنْبِيَاء** (Al-Anbiyā’ - The Prophets)
 
-**رقم السورة**: 21 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 112 | **ترتيب النزول**: 73 | **الجزء**: 17 | **الصفحة**: 322-331
+**رقم السورة**: 21 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 112 | **ترتيب النزول**: 73 | **الجزء**: 17 | **الصفحة**: 322-331
 
 [⬅️ السورة السابقة: طه (Ṭā Hā)](020-taha.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الحَجّ (Al-Ḥajj) ➡️](022-al-hajj.md)
 

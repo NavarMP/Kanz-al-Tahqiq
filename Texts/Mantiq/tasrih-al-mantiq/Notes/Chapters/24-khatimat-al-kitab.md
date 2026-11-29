@@ -2,7 +2,7 @@
 ## ഗ്രന്ഥസമാപ്തിയും സംഗ്രഹവും — Epilogue, Author's Colophon & Holistic Curriculum Synthesis
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 23. الصناعات الخمس](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/23-al-sina-at-al-khams.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md)
+[⏮️ മുൻ അധ്യായം: 23. الصناعات الخمس](23-al-sina-at-al-khams.md) | [📑 സൂചിക / Master Index](00-index.md)
 
 ---
 
@@ -87,4 +87,4 @@ flowchart TD
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 23. الصناعات الخمس](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/23-al-sina-at-al-khams.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md)
+[⏮️ മുൻ അധ്യായം: 23. الصناعات الخمس](23-al-sina-at-al-khams.md) | [📑 സൂചിക / Master Index](00-index.md)

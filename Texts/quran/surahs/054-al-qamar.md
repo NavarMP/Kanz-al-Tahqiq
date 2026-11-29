@@ -4,7 +4,7 @@ name_arabic: "القَمَر"
 name_transliterated: "Al-Qamar"
 name_english: "The Moon"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 37
 total_verses: 55
 juz: [27]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ القَمَر** (Al-Qamar - The Moon)
 
-**رقم السورة**: 54 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 55 | **ترتيب النزول**: 37 | **الجزء**: 27 | **الصفحة**: 528-531
+**رقم السورة**: 54 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 55 | **ترتيب النزول**: 37 | **الجزء**: 27 | **الصفحة**: 528-531
 
-[⬅️ السورة السابقة: النَّجْم (An-Najm)](053-an-najm.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الرَّحْمَن (Ar-Raḥmān) ➡️](055-ar-rahman.md)
+[⬅️ السورة السابقة: النَّجْم (An-Najm)](053-an-najm.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الرَّحْمَن (Ar-Raḥmān) ➡️](055-ar-rahman.md)
 
 ---
 
@@ -90,6 +90,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: النَّجْم](053-an-najm.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-054) • [السورة التالية: الرَّحْمَن ➡️](055-ar-rahman.md)
+[⬅️ السورة السابقة: النَّجْم](053-an-najm.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-054) • [السورة التالية: الرَّحْمَن ➡️](055-ar-rahman.md)
 
 </div>

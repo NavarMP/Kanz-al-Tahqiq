@@ -1,10 +1,10 @@
 ---
 surah_number: 44
-name_arabic: "الدُّخَان"
+name_arabic: "الدُّخَان"
 name_transliterated: "Ad-Dukhān"
 name_english: "The Smoke"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 64
 total_verses: 59
 juz: [25]
@@ -12,16 +12,16 @@ pages: [496, 498]
 sajdah_verses: []
 ---
 
-# سُورَةُ الدُّخَان
+# سُورَةُ الدُّخَان
 ### Ad-Dukhān — The Smoke
 
 <div align="center">
 
-**سُورَةُ الدُّخَان** (Ad-Dukhān - The Smoke)
+**سُورَةُ الدُّخَان** (Ad-Dukhān - The Smoke)
 
-**رقم السورة**: 44 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 59 | **ترتيب النزول**: 64 | **الجزء**: 25 | **الصفحة**: 496-498
+**رقم السورة**: 44 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 59 | **ترتيب النزول**: 64 | **الجزء**: 25 | **الصفحة**: 496-498
 
-[⬅️ السورة السابقة: الزُّخْرُف (Az-Zukhruf)](043-az-zukhruf.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الجَاثِيَة (Al-Jāthiyah) ➡️](045-al-jathiyah.md)
+[⬅️ السورة السابقة: الزُّخْرُف (Az-Zukhruf)](043-az-zukhruf.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الجَاثِيَة (Al-Jāthiyah) ➡️](045-al-jathiyah.md)
 
 ---
 
@@ -77,6 +77,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: الزُّخْرُف](043-az-zukhruf.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-044) • [السورة التالية: الجَاثِيَة ➡️](045-al-jathiyah.md)
+[⬅️ السورة السابقة: الزُّخْرُف](043-az-zukhruf.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-044) • [السورة التالية: الجَاثِيَة ➡️](045-al-jathiyah.md)
 
 </div>

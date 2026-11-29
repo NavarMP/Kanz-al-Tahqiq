@@ -27,6 +27,12 @@ QURAN_AYAH_COUNTS = [
     5, 4, 5, 6
 ]
 
+DISALLOWED_SHAMELA_IDS = {
+    "21715", "21643", "21644", "6531", "1726", "8352", "11822", "8334",
+    "21745", "11846", "11548", "11019", "14013", "14022", "8381", "11812",
+    "23833", "21575",
+}
+
 LINK_PATTERN = re.compile(r'\[([^\]]+)\]\((https?://[^\)\s]+)\)')
 
 def audit_file(filepath):
@@ -41,32 +47,39 @@ def audit_file(filepath):
             label = m.group(1).strip()
             url = m.group(2).strip()
             
-            # Check Quran
+            # Check Quran (handles /surah/ayah, /surah:ayah, and /surah/a1-a2)
             if 'quran.com/' in url:
-                qm = re.search(r'quran\.com/(\d+)(?:/(\d+))?', url)
+                qm = re.search(r'quran\.com/(\d+)(?:[:/](\d+)(?:-(\d+))?)?', url)
                 if qm:
                     surah = int(qm.group(1))
                     ayah = int(qm.group(2)) if qm.group(2) else None
+                    ayah_end = int(qm.group(3)) if qm.group(3) else None
                     if surah < 1 or surah > 114:
                         errors.append(f"L{idx}: Invalid Surah {surah} in {url}")
                     elif ayah is not None:
                         max_a = QURAN_AYAH_COUNTS[surah - 1]
                         if ayah < 1 or ayah > max_a:
                             errors.append(f"L{idx}: Invalid Ayah {ayah} for Surah {surah} (max {max_a}) in {url}")
+                        if ayah_end is not None and (ayah_end < ayah or ayah_end > max_a):
+                            errors.append(f"L{idx}: Invalid Ayah range {ayah}-{ayah_end} for Surah {surah} (max {max_a}) in {url}")
                             
             # Check Sunnah
             if 'sunnah.com/' in url:
-                if 'muslim:introduction' in url:
-                    errors.append(f"L{idx}: Invalid Sunnah route 'muslim:introduction'")
+                if 'muslim:introduction' in url or 'malik/36/31' in url:
+                    errors.append(f"L{idx}: Invalid Sunnah route in {url}")
                 if '<' in url or '>' in url:
                     errors.append(f"L{idx}: Placeholder in Sunnah URL: {url}")
+
+            # Check Al-Diwan
+            if 'aldiwan.net/cat-poet-' in url:
+                errors.append(f"L{idx}: Confabulated aldiwan URL: {url}")
                     
             # Check Shamela
             if 'shamela.ws/book/' in url:
                 sm = re.search(r'shamela\.ws/book/(\d+)', url)
                 if sm:
                     bid = sm.group(1)
-                    if bid in ["21715", "21643", "21644", "6531", "1726", "8352", "11822"]:
+                    if bid in DISALLOWED_SHAMELA_IDS:
                         errors.append(f"L{idx}: Disallowed Shamela ID: {bid}")
 
     return errors, warnings

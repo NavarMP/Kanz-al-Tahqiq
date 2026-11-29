@@ -2,7 +2,7 @@
 ## മുജർറദായ മൂന്നക്ഷര ക്രിയകളുടെ 6 ബാബുകൾ — The 6 Canonical Doors of the Bare Triliteral Verb
 
 <!-- Top Navigation Bar -->
-[⬅️ മുൻ അധ്യായം: 02. خطبة المتن وحقيقة التصريف](file:///Users/apple/Desktop/docs/Kanz-al-Tahqiq/Kanz-al-Tahqiq-pub/Texts/Sarf/zanjan/Notes/Chapters/02-khutbah-wa-haqiqat-tasrif.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs/Kanz-al-Tahqiq/Kanz-al-Tahqiq-pub/Texts/Sarf/zanjan/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 04. الثلاثي المزيد فيه ⏭️](file:///Users/apple/Desktop/docs/Kanz-al-Tahqiq/Kanz-al-Tahqiq-pub/Texts/Sarf/zanjan/Notes/Chapters/04-al-thulathi-al-mazid-fih.md)
+[⬅️ മുൻ അധ്യായം: 02. خطبة المتن وحقيقة التصريف](02-khutbah-wa-haqiqat-tasrif.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 04. الثلاثي المزيد فيه ⏭️](04-al-thulathi-al-mazid-fih.md)
 
 ---
 

@@ -4,7 +4,7 @@
 ### Night Vigil & Pre-Dawn Litanies | രാത്രി നമസ്കാരവും സുബ്ഹിയുടെ വിർദുകളും
 
 > **بيانات الباب:** النطاق: **[125 – 144]** | عدد الأبيات: **20**  
-> **التنقل السريع:** [10-kasr-al-shahawat-wa-al-sawm.md](010-kasr-al-shahawat-wa-al-sawm.md) | [📚 الفهرس العام](../README.md) | [12-mulazamat-al-dhikr.md](012-mulazamat-al-dhikr.md)
+> **التنقل السريع:** [10-kasr-al-shahawat-wa-al-sawm.md](10-kasr-al-shahawat-wa-al-sawm.md) | [📚 الفهرس العام](../README.md) | [12-mulazamat-al-dhikr.md](12-mulazamat-al-dhikr.md)
 
 ---
 

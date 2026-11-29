@@ -1,10 +1,10 @@
 ---
 surah_number: 16
-name_arabic: "النَّحْل"
+name_arabic: "النَّحْل"
 name_transliterated: "An-Naḥl"
 name_english: "The Bee"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 70
 total_verses: 128
 juz: [14]
@@ -12,14 +12,14 @@ pages: [267, 281]
 sajdah_verses: [50]
 ---
 
-# سُورَةُ النَّحْل
+# سُورَةُ النَّحْل
 ### An-Naḥl — The Bee
 
 <div align="center">
 
-**سُورَةُ النَّحْل** (An-Naḥl - The Bee)
+**سُورَةُ النَّحْل** (An-Naḥl - The Bee)
 
-**رقم السورة**: 16 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 128 | **ترتيب النزول**: 70 | **الجزء**: 14 | **الصفحة**: 267-281
+**رقم السورة**: 16 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 128 | **ترتيب النزول**: 70 | **الجزء**: 14 | **الصفحة**: 267-281
 
 [⬅️ السورة السابقة: الحِجْر (Al-Ḥijr)](015-al-hijr.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الإِسْرَاء (Al-Isrā’) ➡️](017-al-isra.md)
 

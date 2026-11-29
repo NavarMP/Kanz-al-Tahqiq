@@ -1,10 +1,10 @@
 ---
 surah_number: 64
-name_arabic: "التَّغَابُن"
+name_arabic: "التَّغَابُن"
 name_transliterated: "At-Taghābun"
 name_english: "Mutual Disillusion"
 classification: "Medinan"
-classification_arabic: "مَدَنِيَّة"
+classification_arabic: "مَدَنِيَّة"
 revelation_order: 108
 total_verses: 18
 juz: [28]
@@ -12,16 +12,16 @@ pages: [556, 557]
 sajdah_verses: []
 ---
 
-# سُورَةُ التَّغَابُن
+# سُورَةُ التَّغَابُن
 ### At-Taghābun — Mutual Disillusion
 
 <div align="center">
 
-**سُورَةُ التَّغَابُن** (At-Taghābun - Mutual Disillusion)
+**سُورَةُ التَّغَابُن** (At-Taghābun - Mutual Disillusion)
 
-**رقم السورة**: 64 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 18 | **ترتيب النزول**: 108 | **الجزء**: 28 | **الصفحة**: 556-557
+**رقم السورة**: 64 | **النوع**: مَدَنِيَّة (Medinan) | **عدد الآيات**: 18 | **ترتيب النزول**: 108 | **الجزء**: 28 | **الصفحة**: 556-557
 
-[⬅️ السورة السابقة: المُنَافِقُون (Al-Munāfiqūn)](063-al-munafiqun.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الطَّلَاق (Aṭ-Ṭalāq) ➡️](065-at-talaq.md)
+[⬅️ السورة السابقة: المُنَافِقُون (Al-Munāfiqūn)](063-al-munafiqun.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الطَّلَاق (Aṭ-Ṭalāq) ➡️](065-at-talaq.md)
 
 ---
 
@@ -64,6 +64,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: المُنَافِقُون](063-al-munafiqun.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-064) • [السورة التالية: الطَّلَاق ➡️](065-at-talaq.md)
+[⬅️ السورة السابقة: المُنَافِقُون](063-al-munafiqun.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-064) • [السورة التالية: الطَّلَاق ➡️](065-at-talaq.md)
 
 </div>

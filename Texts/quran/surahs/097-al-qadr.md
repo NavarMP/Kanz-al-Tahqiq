@@ -4,7 +4,7 @@ name_arabic: "القَدْر"
 name_transliterated: "Al-Qadr"
 name_english: "The Decree"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 25
 total_verses: 5
 juz: [30]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ القَدْر** (Al-Qadr - The Decree)
 
-**رقم السورة**: 97 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 5 | **ترتيب النزول**: 25 | **الجزء**: 30 | **الصفحة**: 598
+**رقم السورة**: 97 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 5 | **ترتيب النزول**: 25 | **الجزء**: 30 | **الصفحة**: 598
 
-[⬅️ السورة السابقة: العَلَق (Al-‘Alaq)](096-al-alaq.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: البَيِّنَة (Al-Bayyinah) ➡️](098-al-bayyinah.md)
+[⬅️ السورة السابقة: العَلَق (Al-‘Alaq)](096-al-alaq.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: البَيِّنَة (Al-Bayyinah) ➡️](098-al-bayyinah.md)
 
 ---
 
@@ -51,6 +51,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: العَلَق](096-al-alaq.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-097) • [السورة التالية: البَيِّنَة ➡️](098-al-bayyinah.md)
+[⬅️ السورة السابقة: العَلَق](096-al-alaq.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-097) • [السورة التالية: البَيِّنَة ➡️](098-al-bayyinah.md)
 
 </div>

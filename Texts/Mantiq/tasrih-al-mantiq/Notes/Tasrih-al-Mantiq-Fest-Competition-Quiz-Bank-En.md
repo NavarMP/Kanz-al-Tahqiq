@@ -351,6 +351,7 @@ flowchart TD
 
 ---
 
+<a id="round-4-progressive-deduction-clues"></a>
 ## Round 4: Progressive Deduction Clues — "Who Am I?"
 ### (التخمين التراكمي: من أنا؟)
 
@@ -784,13 +785,13 @@ Time Allowed: 25 Minutes                  Total Marks: 100
 ## Project Cross-References & Linked Resources
 ### (المراجع والروابط)
 
-- The Original Classical Arabic Text: [Tasrih-al-mantiq.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Tasrih-al-mantiq.md)
-- Complete English Translation of the Manual: [Tasrih-al-Mantiq-En.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Tasrih-al-Mantiq-En.md)
-- Master English Commentary & Structural Guide: [Tasrih-al-Mantiq-note-En.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-note-En.md)
-- Trilingual Comprehensive Glossary (Arabic - Malayalam - English): [Tasrih-al-Mantiq-Complete-Glossary.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-Complete-Glossary.md)
-- Quadruple Examples Encyclopedia (Classical & Contemporary): [Tasrih-al-Mantiq-Examples.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-Examples.md)
-- Structural Tables & Classifications of Figures and Propositions: [Tasrih-al-Mantiq-Tables.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-Tables.md)
-- Visual Mind Maps & Decision Trees: [Tasrih-al-Mantiq-Trees.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-Trees.md)
-- Arabic Edition of the Fest & Competition Question Bank: [Tasrih-al-Mantiq-Fest-Competition-Quiz-Bank.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-Fest-Competition-Quiz-Bank.md)
-- Malayalam Edition of the Fest & Competition Question Bank: [Tasrih-al-Mantiq-Fest-Competition-Quiz-Bank-ml.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-Fest-Competition-Quiz-Bank-ml.md)
-- Official Mehrajan Fest Manual & Administrative Regulations: [manual.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Fest/velichathirutt/manual.md)
+- The Original Classical Arabic Text: [Tasrih-al-mantiq.md](../Tasrih-al-mantiq.md)
+- Complete English Translation of the Manual: [Tasrih-al-Mantiq-En.md](../Tasrih-al-Mantiq-En.md)
+- Master English Commentary & Structural Guide: [Tasrih-al-Mantiq-note-En.md](Tasrih-al-Mantiq-note-En.md)
+- Trilingual Comprehensive Glossary (Arabic - Malayalam - English): [Tasrih-al-Mantiq-Complete-Glossary.md](Tasrih-al-Mantiq-Complete-Glossary.md)
+- Quadruple Examples Encyclopedia (Classical & Contemporary): [Tasrih-al-Mantiq-Examples.md](Tasrih-al-Mantiq-Examples.md)
+- Structural Tables & Classifications of Figures and Propositions: [Tasrih-al-Mantiq-Tables.md](Tasrih-al-Mantiq-Tables.md)
+- Visual Mind Maps & Decision Trees: [Tasrih-al-Mantiq-Trees.md](Tasrih-al-Mantiq-Trees.md)
+- Arabic Edition of the Fest & Competition Question Bank: [Tasrih-al-Mantiq-Fest-Competition-Quiz-Bank.md](Tasrih-al-Mantiq-Fest-Competition-Quiz-Bank.md)
+- Malayalam Edition of the Fest & Competition Question Bank: [Tasrih-al-Mantiq-Fest-Competition-Quiz-Bank-ml.md](Tasrih-al-Mantiq-Fest-Competition-Quiz-Bank-ml.md)
+- Official Mehrajan Fest Manual & Administrative Regulations: *manual.md* *(ملف داخلي غير مرفق بالمستودع العام)*

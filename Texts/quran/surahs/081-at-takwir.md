@@ -1,10 +1,10 @@
 ---
 surah_number: 81
-name_arabic: "التَّكْوِير"
+name_arabic: "التَّكْوِير"
 name_transliterated: "At-Takwīr"
 name_english: "The Overthrowing"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 7
 total_verses: 29
 juz: [30]
@@ -12,14 +12,14 @@ pages: [586, 586]
 sajdah_verses: []
 ---
 
-# سُورَةُ التَّكْوِير
+# سُورَةُ التَّكْوِير
 ### At-Takwīr — The Overthrowing
 
 <div align="center">
 
-**سُورَةُ التَّكْوِير** (At-Takwīr - The Overthrowing)
+**سُورَةُ التَّكْوِير** (At-Takwīr - The Overthrowing)
 
-**رقم السورة**: 81 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 29 | **ترتيب النزول**: 7 | **الجزء**: 30 | **الصفحة**: 586
+**رقم السورة**: 81 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 29 | **ترتيب النزول**: 7 | **الجزء**: 30 | **الصفحة**: 586
 
 [⬅️ السورة السابقة: عَبَسَ (‘Abasa)](080-abasa.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: الإِنْفِطَار (Al-Infiṭār) ➡️](082-al-infitar.md)
 

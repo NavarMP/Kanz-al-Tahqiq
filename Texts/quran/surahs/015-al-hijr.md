@@ -4,7 +4,7 @@ name_arabic: "الحِجْر"
 name_transliterated: "Al-Ḥijr"
 name_english: "The Rocky Tract"
 classification: "Meccan"
-classification_arabic: "مَكِّيَّة"
+classification_arabic: "مَكِّيَّة"
 revelation_order: 54
 total_verses: 99
 juz: [14]
@@ -19,9 +19,9 @@ sajdah_verses: []
 
 **سُورَةُ الحِجْر** (Al-Ḥijr - The Rocky Tract)
 
-**رقم السورة**: 15 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 99 | **ترتيب النزول**: 54 | **الجزء**: 14 | **الصفحة**: 262-267
+**رقم السورة**: 15 | **النوع**: مَكِّيَّة (Meccan) | **عدد الآيات**: 99 | **ترتيب النزول**: 54 | **الجزء**: 14 | **الصفحة**: 262-267
 
-[⬅️ السورة السابقة: إِبْرَاهِيم (Ibrāhīm)](014-ibrahim.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: النَّحْل (An-Naḥl) ➡️](016-an-nahl.md)
+[⬅️ السورة السابقة: إِبْرَاهِيم (Ibrāhīm)](014-ibrahim.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات](../PAGES.md) • [السورة التالية: النَّحْل (An-Naḥl) ➡️](016-an-nahl.md)
 
 ---
 
@@ -116,6 +116,6 @@ sajdah_verses: []
 
 ---
 
-[⬅️ السورة السابقة: إِبْرَاهِيم](014-ibrahim.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-015) • [السورة التالية: النَّحْل ➡️](016-an-nahl.md)
+[⬅️ السورة السابقة: إِبْرَاهِيم](014-ibrahim.md) • [📜 فهرس السور](../INDEX.md) • [📖 فهرس الصفحات (604)](../PAGES.md) • [المصحف الكامل](../Quran-Complete.md#surah-015) • [السورة التالية: النَّحْل ➡️](016-an-nahl.md)
 
 </div>

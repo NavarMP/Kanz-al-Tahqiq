@@ -2,7 +2,7 @@
 ## നിർവചനം: ഹദ്ദും റസ്മും — The Theory of Definition: Essential Limits & Descriptive Types
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 07. النسب الأربع بين الكليات](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/07-al-nisab-al-arba.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 09. القضية الحملية والمحصورات ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/09-al-qadiyyah-al-hamliyyah.md)
+[⏮️ മുൻ അധ്യായം: 07. النسب الأربع بين الكليات](07-al-nisab-al-arba.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 09. القضية الحملية والمحصورات ⏭️](09-al-qadiyyah-al-hamliyyah.md)
 
 ---
 
@@ -135,4 +135,4 @@ flowchart TD
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 07. النسب الأربع بين الكليات](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/07-al-nisab-al-arba.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 09. القضية الحملية والمحصورات ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/09-al-qadiyyah-al-hamliyyah.md)
+[⏮️ മുൻ അധ്യായം: 07. النسب الأربع بين الكليات](07-al-nisab-al-arba.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 09. القضية الحملية والمحصورات ⏭️](09-al-qadiyyah-al-hamliyyah.md)

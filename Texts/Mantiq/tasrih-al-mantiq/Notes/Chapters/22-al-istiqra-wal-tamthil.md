@@ -2,7 +2,7 @@
 ## അപഗ്രഥനാനുമാനവും സാദൃശ്യാനുമാനവും — Non-Syllogistic Inference: Induction & Legal Analogy
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 21. القياس الاستثنائي](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/21-al-qiyas-al-istithna-i.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 23. الصناعات الخمس ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/23-al-sina-at-al-khams.md)
+[⏮️ മുൻ അധ്യായം: 21. القياس الاستثنائي](21-al-qiyas-al-istithna-i.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 23. الصناعات الخمس ⏭️](23-al-sina-at-al-khams.md)
 
 ---
 
@@ -127,4 +127,4 @@ flowchart TD
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 21. القياس الاستثنائي](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/21-al-qiyas-al-istithna-i.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 23. الصناعات الخمس ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/23-al-sina-at-al-khams.md)
+[⏮️ മുൻ അധ്യായം: 21. القياس الاستثنائي](21-al-qiyas-al-istithna-i.md) | [📑 സൂചിക / Master Index](00-index.md) | [അടുത്ത അധ്യായം: 23. الصناعات الخمس ⏭️](23-al-sina-at-al-khams.md)

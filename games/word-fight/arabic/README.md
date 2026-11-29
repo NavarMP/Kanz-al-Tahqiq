@@ -25,7 +25,7 @@
 ## 📂 പ്രധാന മാസ്റ്റർ ഫയൽ (Main Documentation)
 
 * **സമ്പൂർണ്ണ ചാമ്പ്യൻഷിപ്പ് മാസ്റ്റർ ഗൈഡ്:**  
-  👉 **[word-fight-arabic-master-sheet.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/games/word-fight/arabic/word-fight-arabic-master-sheet.md)**  
+  👉 **[word-fight-arabic-master-sheet.md](word-fight-arabic-master-sheet.md)**  
   *(28 അക്ഷരങ്ങളുടെ 280+ സമഗ്ര പദശേഖരം, സർഫിലെ 6 ബാബുകൾ, അൽ-അഖ്സാമുസ്സബ്അ, ട്രാപ്പ് ലെറ്ററുകൾ, കിൽ-ചെയിനുകൾ, ജൂറി സ്കോർകാർഡ്, സ്പാറിംഗ് മൊഡ്യൂളുകൾ എന്നിവ അടങ്ങിയ സമ്പൂർണ്ണ വർക്ക്ബുക്ക്).*
 
 ---
@@ -55,4 +55,4 @@
 
 ---
 
-> **കൂടുതൽ വിശദമായ പദാവലിക്കും തന്ത്രങ്ങൾക്കും [word-fight-arabic-master-sheet.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/games/word-fight/arabic/word-fight-arabic-master-sheet.md) വായിക്കുക.**
+> **കൂടുതൽ വിശദമായ പദാവലിക്കും തന്ത്രങ്ങൾക്കും [word-fight-arabic-master-sheet.md](word-fight-arabic-master-sheet.md) വായിക്കുക.**

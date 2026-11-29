@@ -12,15 +12,15 @@
 ```mermaid
 flowchart TD
   subgraph Academic[പരമ്പരാഗത അക്കാദമിക് പരീക്ഷകൾ]
-    A1[മനഃപാഠമാക്കിയ നിർവചനങ്ങൾ കാണാതെ എഴുതൽ] --> A2[നിയമങ്ങളും ശർത്തുകളും ആവർത്തിച്ചു കുറിക്കൽ]
-    A2 --> A3[സമയസമ്മർദ്ദമില്ലാതെ ഉത്തരമെഴുതൽ 2-3 മണിക്കൂർ]
-    A3 --> A4[പാഠപുസ്തകത്തിലെ ഉദാഹരണങ്ങൾ അതേപടി പകർത്തൽ]
+    A1["മനഃപാഠമാക്കിയ നിർവചനങ്ങൾ കാണാതെ എഴുതൽ"] --> A2["നിയമങ്ങളും ശർത്തുകളും ആവർത്തിച്ചു കുറിക്കൽ"]
+    A2 --> A3["സമയസമ്മർദ്ദമില്ലാതെ ഉത്തരമെഴുതൽ 2-3 മണിക്കൂർ"]
+    A3 --> A4["പാഠപുസ്തകത്തിലെ ഉദാഹരണങ്ങൾ അതേപടി പകർത്തൽ"]
   end
 
   subgraph Competitive[മത്സരങ്ങൾ, ഫെസ്റ്റുകൾ, ഇന്റർവ്യൂകൾ]
-    C1[അതിവേഗ ബുദ്ധിശക്തി: 10 സെക്കൻഡ് ബസ്സർ റൗണ്ടുകൾ] --> C2[തർക്കങ്ങളിലെ ഒളിഞ്ഞിരിക്കുന്ന കപടന്യായങ്ങൾ കണ്ടുപിടിക്കൽ]
-    C2 --> C3[വിചിത്രമായ യുക്തിചിന്താ പസിലുകളും വിരോധാഭാസങ്ങളും]
-    C3 --> C4[മുനാളറ വാഗ്വാദങ്ങൾ, തെളിവു തിരിച്ചടിക്കൽ, വിമർശനാത്മക ചിന്ത]
+    C1["അതിവേഗ ബുദ്ധിശക്തി: 10 സെക്കൻഡ് ബസ്സർ റൗണ്ടുകൾ"] --> C2["തർക്കങ്ങളിലെ ഒളിഞ്ഞിരിക്കുന്ന കപടന്യായങ്ങൾ കണ്ടുപിടിക്കൽ"]
+    C2 --> C3["വിചിത്രമായ യുക്തിചിന്താ പസിലുകളും വിരോധാഭാസങ്ങളും"]
+    C3 --> C4["മുനാളറ വാഗ്വാദങ്ങൾ, തെളിവു തിരിച്ചടിക്കൽ, വിമർശനാത്മക ചിന്ത"]
   end
 ```
 
@@ -56,10 +56,10 @@ flowchart TD
 
 ```mermaid
 flowchart LR
-  Start[ചോദ്യം ചോദിക്കുന്നു] --> Buzzer[10 സെക്കൻഡിനകം ബസ്സർ അടിക്കുന്നു]
-  Buzzer --> Check{ഉത്തരം ശരിയാണോ?}
-  Check -- അതെ --> ScorePlus[ടീമിന് +5 പോയിന്റ്]
-  Check -- അല്ല --> ScoreMinus[-3 നെഗറ്റീവ് മാർക്ക് & ചോദ്യം അടുത്ത ടീമിലേക്ക്]
+  Start["ചോദ്യം ചോദിക്കുന്നു"] --> Buzzer["10 സെക്കൻഡിനകം ബസ്സർ അടിക്കുന്നു"]
+  Buzzer --> Check{"ഉത്തരം ശരിയാണോ?"}
+  Check -- അതെ --> ScorePlus["ടീമിന് +5 പോയിന്റ്"]
+  Check -- അല്ല --> ScoreMinus["-3 നെഗറ്റീവ് മാർക്ക് & ചോദ്യം അടുത്ത ടീമിലേക്ക്"]
 ```
 
 ---
@@ -131,10 +131,10 @@ flowchart LR
 
 ```mermaid
 flowchart TD
-  DebateText[തെറ്റായ വാദം സ്ക്രീനിൽ കാണിക്കുന്നു] --> Analyze[30 സെക്കൻഡ് ചിന്താ സമയം]
-  Analyze --> Point1[1. മുഗാലത്വയുടെ സാങ്കേതിക നാമം]
-  Analyze --> Point2[2. പിഴവ് സംഭവിച്ച ഇടം ചൂണ്ടിക്കാണിക്കൽ]
-  Analyze --> Point3[3. നൈമിഷികമായ ഖണ്ഡനം / മറുവാദം]
+  DebateText["തെറ്റായ വാദം സ്ക്രീനിൽ കാണിക്കുന്നു"] --> Analyze["30 സെക്കൻഡ് ചിന്താ സമയം"]
+  Analyze --> Point1["1. മുഗാലത്വയുടെ സാങ്കേതിക നാമം"]
+  Analyze --> Point2["2. പിഴവ് സംഭവിച്ച ഇടം ചൂണ്ടിക്കാണിക്കൽ"]
+  Analyze --> Point3["3. നൈമിഷികമായ ഖണ്ഡനം / മറുവാദം"]
 ```
 
 ---
@@ -211,8 +211,8 @@ flowchart TD
 
 ```mermaid
 flowchart LR
-  Riddle[സങ്കീർണ്ണമായ താർക്കിക കടങ്കഥ] --> Think[വിശകലനം]
-  Think --> Solve[കൃത്യമായ താർക്കിക പരിഹാരം സമർപ്പിക്കുന്നു]
+  Riddle["സങ്കീർണ്ണമായ താർക്കിക കടങ്കഥ"] --> Think["വിശകലനം"]
+  Think --> Solve["കൃത്യമായ താർക്കിക പരിഹാരം സമർപ്പിക്കുന്നു"]
 ```
 
 ---
@@ -340,8 +340,8 @@ flowchart TD
 
 ```mermaid
 flowchart LR
-  Given[നൽകപ്പെട്ടത്: നതീജ + ഒരു മുഖദ്ദിമ] --> Reverse[റിവേഴ്സ് എൻജിനീയറിംഗ്]
-  Reverse --> Result[കാണാതായ മുഖദ്ദിമ + ശക്ലിന്റെ പേര്]
+  Given["നൽകപ്പെട്ടത്: നതീജ + ഒരു മുഖദ്ദിമ"] --> Reverse["റിവേഴ്സ് എൻജിനീയറിംഗ്"]
+  Reverse --> Result["കാണാതായ മുഖദ്ദിമ + ശക്ലിന്റെ പേര്"]
 ```
 
 ---
@@ -377,10 +377,10 @@ flowchart LR
 
 ```mermaid
 flowchart TD
-  Claim[മുഅല്ലിലിന്റെ വാദവും ഖിയാസും] --> Weapons{സാഇലിന്റെ 3 ആയുധങ്ങൾ}
-  Weapons -->|1. മൻഅ്| Man[മുഖദ്ദിമയെ തടഞ്ഞ് തെളിവ് ചോദിക്കൽ]
-  Weapons -->|2. നഖ്ദ്| Naqd[നിയമം പൊളിക്കുന്ന മറു ഉദാഹരണം]
-  Weapons -->|3. ഖൽബ്| Qalb[എതിരാളിയുടെ തെളിവ് അയാൾക്കെതിരെ തിരിക്കൽ]
+  Claim["മുഅല്ലിലിന്റെ വാദവും ഖിയാസും"] --> Weapons{"സാഇലിന്റെ 3 ആയുധങ്ങൾ"}
+  Weapons -->|1. മൻഅ്| Man["മുഖദ്ദിമയെ തടഞ്ഞ് തെളിവ് ചോദിക്കൽ"]
+  Weapons -->|2. നഖ്ദ്| Naqd["നിയമം പൊളിക്കുന്ന മറു ഉദാഹരണം"]
+  Weapons -->|3. ഖൽബ്| Qalb["എതിരാളിയുടെ തെളിവ് അയാൾക്കെതിരെ തിരിക്കൽ"]
 ```
 
 ---
@@ -439,14 +439,14 @@ flowchart TD
 ```mermaid
 flowchart TD
   subgraph StageSetup[വേദി ക്രമീകരണം]
-    T1[ടീം എ: 3 അംഗങ്ങൾ] --- Screen[പ്രൊജക്ടർ സ്ക്രീൻ & ജഡ്ജിംഗ് പാനൽ] --- T2[ടീം ബി: 3 അംഗങ്ങൾ]
+    T1["ടീം എ: 3 അംഗങ്ങൾ"] --- Screen["പ്രൊജക്ടർ സ്ക്രീൻ & ജഡ്ജിംഗ് പാനൽ"] --- T2["ടീം ബി: 3 അംഗങ്ങൾ"]
   end
 
   subgraph Timeline[45 മിനിറ്റ് മത്സര ഘടന]
-    M1[1. ബസ്സർ റൗണ്ട് - 10 ചോദ്യങ്ങൾ] --> M2[2. മുഗാലത്വ വേട്ട - 2 കേസുകൾ]
-    M2 --> M3[3. അൽഗാസ് കടങ്കഥകൾ - 2 പസിലുകൾ]
-    M3 --> M4[4. ഞാൻ ആര്? - 3 കാർഡുകൾ]
-    M4 --> M5[5. ലൈവ് മുനാളറ - 6 മിനിറ്റ്]
+    M1["1. ബസ്സർ റൗണ്ട് - 10 ചോദ്യങ്ങൾ"] --> M2["2. മുഗാലത്വ വേട്ട - 2 കേസുകൾ"]
+    M2 --> M3["3. അൽഗാസ് കടങ്കഥകൾ - 2 പസിലുകൾ"]
+    M3 --> M4["4. ഞാൻ ആര്? - 3 കാർഡുകൾ"]
+    M4 --> M5["5. ലൈവ് മുനാളറ - 6 മിനിറ്റ്"]
   end
 ```
 
@@ -470,8 +470,8 @@ flowchart TD
 
 ## ഫയൽ ലിങ്കുകൾ (Related Project Files)
 
-- അറബിക്-ഇംഗ്ലീഷ് മാസ്റ്റർ ഫയൽ: [Mantiq-Fest-Competition-Quiz-Bank.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/Mantiq-Fest-Competition-Quiz-Bank.md)
-- തസ്‌രീഹുൽ മന്തിഖ് സമ്പൂർണ്ണ മലയാളം പഠനസഹായി: [Tasrih-al-Mantiq-note-Ml.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-note-Ml.md)
-- മൂന്ന് ഭാഷകളിലുള്ള സമഗ്ര പദാവലി (Arabic-English-Malayalam): [Tasrih-al-Mantiq-Complete-Glossary.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-Complete-Glossary.md)
-- നാല് തലങ്ങളിലുള്ള പ്രായോഗിക ഉദാഹരണങ്ങൾ: [Tasrih-al-Mantiq-Examples.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-Examples.md)
-- ഫെസ്റ്റ് ജനറൽ മാനുവൽ: [manual.md](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Fest/velichathirutt/manual.md)
+- അറബിക്-ഇംഗ്ലീഷ് മാസ്റ്റർ ഫയൽ: [Tasrih-al-Mantiq-Fest-Competition-Quiz-Bank.md](Tasrih-al-Mantiq-Fest-Competition-Quiz-Bank.md)
+- തസ്‌രീഹുൽ മന്തിഖ് സമ്പൂർണ്ണ മലയാളം പഠനസഹായി: [Tasrih-al-Mantiq-note-Ml.md](Tasrih-al-Mantiq-note-Ml.md)
+- മൂന്ന് ഭാഷകളിലുള്ള സമഗ്ര പദാവലി (Arabic-English-Malayalam): [Tasrih-al-Mantiq-Complete-Glossary.md](Tasrih-al-Mantiq-Complete-Glossary.md)
+- നാല് തലങ്ങളിലുള്ള പ്രായോഗിക ഉദാഹരണങ്ങൾ: [Tasrih-al-Mantiq-Examples.md](Tasrih-al-Mantiq-Examples.md)
+- ഫെസ്റ്റ് ജനറൽ മാനുവൽ: *manual.md* *(ملف داخلي غير مرفق بالمستودع العام)*
