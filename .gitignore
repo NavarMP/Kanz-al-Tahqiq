@@ -1,0 +1,24 @@
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Temporary / local working files
+tmp/
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# IDE / editor local state
+.vscode/
+.idea/

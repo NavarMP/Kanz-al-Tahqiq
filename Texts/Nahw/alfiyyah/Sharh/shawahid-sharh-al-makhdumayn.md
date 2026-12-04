@@ -104,12 +104,12 @@
 </table>
 
 <section id="bab-01" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
-<h2>الباب ١ — مُقَدِّمَةُ النَّاظِمِ</h2>
+<h2>الْبَابُ ١ — مُقَدِّمَةُ النَّاظِمِ</h2>
 <p>لم يرد شاهد لهذا الباب في الملحق المرفق.</p>
 </section>
 
 <section id="bab-02" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
-<h2>الباب ٢ — الكلام وما يتألف منه</h2>
+<h2>الْبَابُ ٢ — الْكَلَامُ وَمَا يَتَأَلَّفُ مِنْهُ</h2>
 <article id="shahid-001" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
 <h3>الشاهد ١</h3>
 <p><strong>النص:</strong> أَقِلِّي اللَّوْمَ عَاذِلَ وَالْعِتَابَنْ * وَقُولِي إِن أَصَبْتُ لَقَدْ أَصَابَنْ</p>
@@ -128,7 +128,7 @@
 </section>
 
 <section id="bab-03" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
-<h2>الباب ٣ — المُعْرَبُ وَالْمَبْنِيُّ</h2>
+<h2>الْبَابُ ٣ — الْمُعْرَبُ وَالْمَبْنِيُّ</h2>
 <article id="shahid-004" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
 <h3>الشاهد ٤</h3>
 <p><strong>النص:</strong> وَاللهُ أَسْمَاكَ سُمًا مُبَارَكًا * آثَرَكَ اللهُ بِهِ إِيثَارَكَ</p>
@@ -197,7 +197,7 @@
 </section>
 
 <section id="bab-04" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
-<h2>الباب ٤ — النكرة والمعرفة</h2>
+<h2>الْبَابُ ٤ — النَّكِرَةُ وَالْمَعْرِفَةُ</h2>
 <article id="shahid-017" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
 <h3>الشاهد ١٧</h3>
 <p><strong>النص:</strong> وَمَا نُبَالِي إِذَا مَا كُنْتِ جَارَتَنَا ٤ * أَن لَا يُجَاوِرَنَا إِلَّكِ دَيَارُ</p>
@@ -275,7 +275,7 @@
 </section>
 
 <section id="bab-06" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
-<h2>الباب ٦ — اسم الإشارة</h2>
+<h2>الْبَابُ ٦ — اسْمُ الْإِشَارَةِ</h2>
 <article id="shahid-031" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
 <h3>الشاهد ٣١</h3>
 <p><strong>النص:</strong> ذُمَّ المُنَازِلَ بَعْدَ مَنْزِلَةِ اللَّوَى * وَالْعَيْشَ بَعْدَ أُولَئِكَ الْأَيَّامِ</p>
@@ -535,7 +535,7 @@
 </section>
 
 <section id="bab-11" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
-<h2>الباب ١١ — «ما، ولا، ولات، وإن المشبهات بليس»</h2>
+<h2>الْبَابُ ١١ — «مَا، وَلَا، وَلَاتَ، وَإِنْ الْمُشَبَّهَاتُ بِلَيْسَ»</h2>
 <article id="shahid-079" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
 <h3>الشاهد ٧٩</h3>
 <p><strong>النص:</strong> بَنِي غُدَانَةَ مَا إِنْ أَنْتُمُ ذَهَبٌ * وَلَا صَرِيفٌ وَلَكِن أَنتُمُ خَزَفٌ</p>
@@ -1011,7 +1011,7 @@
 </section>
 
 <section id="bab-21" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
-<h2>الباب ٢١ — التنازع في العمل</h2>
+<h2>الْبَابُ ٢١ — التَّنَازُعُ فِي الْعَمَلِ</h2>
 <article id="shahid-166" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
 <h3>الشاهد ١٦٦</h3>
 <p><strong>النص:</strong> عُهِدتَ مُغِيثًا مُغْنِيًا مَنْ أَجَرْتَهُ * فَلَمْ ٱَتَّخِذْ إِلَّا فِنَائَكَ مَوْثِلًا</p>
@@ -1049,7 +1049,7 @@
 </section>
 
 <section id="bab-23" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
-<h2>الباب ٢٣ — المفعول له</h2>
+<h2>الْبَابُ ٢٣ — الْمَفْعُولُ لَهُ</h2>
 <article id="shahid-172" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
 <h3>الشاهد ١٧٢</h3>
 <p><strong>النص:</strong> مَنْ أَمَّكُمْ لِرَغْبَةٍ فِيكُمْ ظَفِرْ * وَمَنْ تَكُونُوا نَاصِرِيهِ يَنْتَصِرْ</p>
@@ -1265,7 +1265,7 @@
 </section>
 
 <section id="bab-28" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
-<h2>الباب ٢٨ — التمييز</h2>
+<h2>الْبَابُ ٢٨ — التَّمْيِيزُ</h2>
 <article id="shahid-211" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
 <h3>الشاهد ٢١١</h3>
 <p><strong>النص:</strong> أَسْتَغْفِرُ اللهَ ذَنْبًا لَسْتُ مُحْصِيَهُ * رَبَّ الْعِبَادِ إِلَيْهِ الْوَجْهُ وَالْعَمَلُ</p>
@@ -1393,7 +1393,7 @@
 </section>
 
 <section id="bab-30" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
-<h2>الباب ٣٠ — الإضافة</h2>
+<h2>الْبَابُ ٣٠ — الْإِضَافَةُ</h2>
 <article id="shahid-235" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
 <h3>الشاهد ٢٣٥</h3>
 <p><strong>النص:</strong> أَنْيُ الْفَوَاحِشِ عِنْدَهُمْ مَعْرُوفَةٌ * وَلَدَيْهِمْ تَرْكُ الْجَمِيلِ جَمَالُ</p>
@@ -1516,7 +1516,7 @@
 </section>
 
 <section id="bab-32" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
-<h2>الباب ٣٢ — إعمال المصدر</h2>
+<h2>الْبَابُ ٣٢ — إِعْمَالُ الْمَصْدَرِ</h2>
 <article id="shahid-253" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
 <h3>الشاهد ٢٥٣</h3>
 <p><strong>النص:</strong> قَدْ كُنتُ دَايَنْتُ بِهَا حَسَّانًا * مَخَافَةَ الْإِفْلَاسِ وْالَّليَّانَا</p>
@@ -1904,7 +1904,7 @@
 </section>
 
 <section id="bab-52" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
-<h2>الباب ٥٢ — الاختصاص</h2>
+<h2>الْبَابُ ٥٢ — الِاخْتِصَاصُ</h2>
 <p>لم يرد شاهد لهذا الباب في الملحق المرفق.</p>
 </section>
 
@@ -2225,7 +2225,7 @@
 </section>
 
 <section id="bab-63" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
-<h2>الباب ٦٣ — «كَمْ، وكَأَيِّنْ، وكَذَا»</h2>
+<h2>الْبَابُ ٦٣ — «كَمْ، وَكَأَيِّنْ، وَكَذَا»</h2>
 <p>لم يرد شاهد لهذا الباب في الملحق المرفق.</p>
 </section>
 
@@ -2244,7 +2244,7 @@
 </section>
 
 <section id="bab-66" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
-<h2>الباب ٦٦ — المقصور والممدود</h2>
+<h2>الْبَابُ ٦٦ — الْمَقْصُورُ وَالْمَمْدُودُ</h2>
 <article id="shahid-375" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
 <h3>الشاهد ٣٧٥</h3>
 <p><strong>النص:</strong> لَا بُدَّ مِنْ صَنْعَا وَإِنْ طَالَ السَّفَرْ * وَلَوْ تَحَنَّى كُلُّ عَوْدٍ وَدَبِرْ</p>
@@ -2273,7 +2273,7 @@
 </section>
 
 <section id="bab-67" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
-<h2>الباب ٦٧ — كيفية تثنية المقصور والممدود وجمعهما تصحيحًا</h2>
+<h2>الْبَابُ ٦٧ — كَيْفِيَّةُ تَثْنِيَةِ الْمَقْصُورِ وَالْمَمْدُودِ وَجَمْعِهِمَا تَصْحِيحًا</h2>
 <p>لم يرد شاهد لهذا الباب في الملحق المرفق.</p>
 </section>
 
@@ -2341,12 +2341,12 @@
 </section>
 
 <section id="bab-73" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
-<h2>الباب ٧٣ — التَّصْرِيفُ</h2>
+<h2>الْبَابُ ٧٣ — التَّصْرِيفُ</h2>
 <p>لم يرد شاهد لهذا الباب في الملحق المرفق.</p>
 </section>
 
 <section id="bab-74" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
-<h2>الباب ٧٤ — فَصْلٌ فِي زِيَادَةِ هَمْزَةِ الْوَصْلِ</h2>
+<h2>الْبَابُ ٧٤ — فَصْلٌ فِي زِيَادَةِ هَمْزَةِ الْوَصْلِ</h2>
 <article id="shahid-388" dir="rtl" lang="ar" style="direction: rtl; text-align: right;">
 <h3>الشاهد ٣٨٨</h3>
 <p><strong>النص:</strong> لَقَدْ خَشِيتُ أَنْ أَرَى جَدَبًّا * مِثْلَ الْحِرِيقِ وَافَقَ الْقَصَبَّا</p>

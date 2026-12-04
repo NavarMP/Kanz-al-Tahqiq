@@ -1,0 +1,19 @@
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+Everyone is permitted to copy and distribute verbatim copies
+of this license document, but changing it is not allowed.
+
+This license (GNU GPL v3.0) applies to all original source code, Python
+validation/conversion scripts (`scripts/`, `test_verses.py`, and
+`.agents/**/scripts/`), and automation workflows in this repository.
+
+Full official license text: https://www.gnu.org/licenses/gpl-3.0.txt
+
+Summary of key terms:
+- Freedom to run, study, share, and modify the scripts.
+- Copyleft: if you distribute modified versions of these scripts, you must
+  release your modifications under GPL-3.0 with source code included.
+- Provided WITHOUT ANY WARRANTY, without even the implied warranty of
+  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.

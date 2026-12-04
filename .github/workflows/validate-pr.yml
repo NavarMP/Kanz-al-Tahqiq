@@ -1,0 +1,77 @@
+name: Validate Pull Request & Repository Integrity
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Repository & Editorial Checks
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Check core governance & disclaimer files exist
+        run: python3 scripts/audit_repo_health.py --check-governance
+
+      - name: Run verse corpus fixture
+        run: python3 test_verses.py
+
+      - name: Audit poetic shawahid meter corpus
+        run: python3 .agents/skills/kanz-al-tahqiq/scripts/check_verse_meter.py --check-all
+
+      - name: Validate citations across repository
+        run: python3 .agents/skills/kanz-al-tahqiq/scripts/validate_citations.py
+
+      - name: Validate changed Markdown files (RTL & transliteration)
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            BASE_REF="${{ github.event.pull_request.base.sha }}"
+          else
+            BASE_REF=$(git rev-parse HEAD~1 2>/dev/null || echo "")
+          fi
+
+          if [ -z "$BASE_REF" ]; then
+            echo "Initial commit or single-commit push; skipping diff-scoped check."
+            exit 0
+          fi
+
+          mapfile -t CHANGED_MD < <(git diff --name-only --diff-filter=AM "$BASE_REF" HEAD -- '*.md')
+          if [ "${#CHANGED_MD[@]}" -eq 0 ]; then
+            echo "No Markdown files added or modified."
+            exit 0
+          fi
+
+          STAGE_DIR=$(mktemp -d)
+          for f in "${CHANGED_MD[@]}"; do
+            if [ -f "$f" ]; then
+              mkdir -p "$STAGE_DIR/$(dirname "$f")"
+              cp "$f" "$STAGE_DIR/$f"
+            fi
+          done
+
+          echo "Checking RTL formatting on changed Markdown files:"
+          python3 .agents/skills/kanz-al-tahqiq/scripts/validate_markdown_rtl.py --dir "$STAGE_DIR"
+
+          echo "Checking transliteration on changed Markdown files:"
+          python3 scripts/lint_transliteration.py "${CHANGED_MD[@]}"
+
+      - name: Advisory full-repo RTL & health report (non-blocking)
+        continue-on-error: true
+        run: |
+          python3 .agents/skills/kanz-al-tahqiq/scripts/validate_markdown_rtl.py
+          python3 scripts/audit_repo_health.py --summary

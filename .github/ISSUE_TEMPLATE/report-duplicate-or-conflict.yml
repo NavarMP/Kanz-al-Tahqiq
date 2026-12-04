@@ -1,0 +1,26 @@
+name: Report Duplicate, Conflict, or Redundancy
+description: Flag overlapping drafts, duplicate files, contradictory content, or messy folder paths.
+title: "[Duplicate/Conflict]: "
+labels: ["duplicate-cleanup"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository grew quickly with AI assistance and contains known duplicates and conflicting drafts. Thank you for helping clean it up!
+  - type: textarea
+    id: files_involved
+    attributes:
+      label: Files Involved
+      description: List the paths or URLs of the duplicate or conflicting files.
+      placeholder: |
+        - path/to/file-a.md
+        - path/to/file-b.md
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What Is Conflicting or Redundant?
+      description: Explain how they overlap or contradict each other, and suggest which file should be kept or merged if you know.
+    validations:
+      required: true

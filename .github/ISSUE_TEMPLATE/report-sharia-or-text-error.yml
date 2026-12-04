@@ -1,0 +1,44 @@
+name: Report a Sharīʿah, Textual, or AI Error
+description: Flag an inaccurate Islamic ruling, AI hallucination, wrong Qur'an/ḥadīth citation, tashkīl mistake, or translation error.
+title: "[Error]: "
+labels: ["sharia-review-needed", "ai-error"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping catch mistakes! Please read [DISCLAIMER.md](https://github.com/NavarMP/Kanz-al-Tahqiq/blob/main/DISCLAIMER.md) if you haven't yet. You do **not** need Git experience—just describe the mistake below.
+  - type: input
+    id: file_path
+    attributes:
+      label: File Path or URL
+      description: Which file contains the error? (Paste the GitHub URL or file path, e.g., Texts/Fiqh/fath-al-muin/fath-al-muin-ml.md)
+      placeholder: "e.g. Texts/Fiqh/fath-al-muin/fath-al-muin-ml.md"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Error Category
+      options:
+        - Sharīʿah / Fiqh / Theological inaccuracy
+        - AI hallucination or fabricated citation
+        - Qur'an or Ḥadīth text / reference mistake
+        - Arabic spelling or Tashkīl (ḥarakāt) error
+        - Malayalam or English translation mistake
+        - Broken link or RTL formatting issue
+    validations:
+      required: true
+  - type: textarea
+    id: excerpt
+    attributes:
+      label: Mistaken Passage
+      description: Copy and paste the exact line or paragraph that is wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Proposed Correction & Evidence
+      description: What should it say instead? Please cite a printed book, edition, page, Quran.com, Sunnah.com, or Shamela link if known.
+    validations:
+      required: true

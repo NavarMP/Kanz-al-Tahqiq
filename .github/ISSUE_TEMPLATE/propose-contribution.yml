@@ -1,0 +1,19 @@
+name: Propose a New Text, Translation, or Improvement
+description: Suggest adding a classical text, improving a translation, or upgrading documentation/scripts.
+title: "[Proposal]: "
+labels: ["enhancement", "help wanted"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What Would You Like to Add or Improve?
+      description: Describe the text, language (Arabic / English / Malayalam), or tooling improvement.
+    validations:
+      required: true
+  - type: textarea
+    id: rights_check
+    attributes:
+      label: Source & Copyright / License Status
+      description: Confirm whether this is your original writing (for CC BY-NC-SA 4.0), your original code (for GPL-3.0), or a public-domain classical work. Do NOT propose uploading copyrighted modern books.
+    validations:
+      required: true

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Read the Editorial & Sharīʿah Disclaimer first
+    url: https://github.com/NavarMP/Kanz-al-Tahqiq/blob/main/DISCLAIMER.md
+    about: Please review our AI disclosure, Sharīʿah caution, and known repository limitations before relying on any text.
+  - name: Contributing & Licensing Guide
+    url: https://github.com/NavarMP/Kanz-al-Tahqiq/blob/main/CONTRIBUTING.md
+    about: Learn how anyone (with or without coding skills) can help fix errors or verify sources.

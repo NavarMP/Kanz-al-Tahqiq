@@ -1,0 +1,13 @@
+# Default maintainer owns and must review all Pull Requests before merge.
+* @NavarMP
+
+# Sensitive classical / Sharīʿah content and governance files
+/Texts/ @NavarMP
+/LICENSE @NavarMP
+/LICENSE-CODE @NavarMP
+/LICENSING.md @NavarMP
+/DISCLAIMER.md @NavarMP
+/CONTRIBUTING.md @NavarMP
+/CODE_OF_CONDUCT.md @NavarMP
+/.github/ @NavarMP
+/scripts/ @NavarMP

@@ -1,0 +1,26 @@
+name: Submit Source Provenance or Scholarly Review
+description: Share printed edition details, page numbers, or confirm human verification of an unreviewed text.
+title: "[Source/Review]: "
+labels: ["help wanted", "source-needed"]
+body:
+  - type: input
+    id: file_path
+    attributes:
+      label: File Path or URL
+      placeholder: "e.g. Texts/Nahw/alfiyyah/alfiyyah-ibn-malik.md"
+    validations:
+      required: true
+  - type: textarea
+    id: bibliographic_details
+    attributes:
+      label: Edition & Provenance Details
+      description: Author, work title, editor/muḥaqqiq, publisher, publication year, page/section range, and stable URL (if public domain/open).
+    validations:
+      required: true
+  - type: textarea
+    id: review_notes
+    attributes:
+      label: Review Scope & Findings
+      description: Which sections did you check? Did the text match the edition, or did you notice differences?
+    validations:
+      required: false

@@ -17,15 +17,30 @@
     <a href="https://github.com/NavarMP/Kanz-al-Tahqiq/watchers"><img alt="GitHub watchers" src="https://img.shields.io/github/watchers/NavarMP/Kanz-al-Tahqiq?style=flat-square&amp;label=watchers"></a>
     <a href="https://github.com/NavarMP/Kanz-al-Tahqiq/commits/main"><img alt="Latest commit" src="https://img.shields.io/github/last-commit/NavarMP/Kanz-al-Tahqiq?style=flat-square&amp;label=updated"></a>
     <a href="https://github.com/NavarMP/Kanz-al-Tahqiq/issues"><img alt="Open issues" src="https://img.shields.io/github/issues/NavarMP/Kanz-al-Tahqiq?style=flat-square&amp;label=issues"></a>
+    <a href="LICENSE"><img alt="Content License: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/content-CC%20BY--NC--SA%204.0-lightgrey?style=flat-square"></a>
+    <a href="LICENSE-CODE"><img alt="Code License: GPL-3.0" src="https://img.shields.io/badge/scripts-GPL--3.0-blue?style=flat-square"></a>
   </p>
 </div>
 
-> **In brief:** Kanz al-Taḥqīq is a public, growing collection of classical Islamic study texts and related learning materials. It brings together Arabic originals, translations, structured study notes, and speeches in lightweight files that readers can search, copy, compare, and improve.
+> [!CAUTION]
+> **Important AI, Sharīʿah & Accuracy Disclaimer — Please Read First**
+>
+> - **Built with AI Assistance:** Much of the text preparation, translation, vocalization (*tashkīl*), transliteration, and study-note drafting in this repository has been generated or assisted by AI tools.
+> - **Islamic & Sharīʿah Sensitivity:** This project deals with Islamic sciences and Sharīʿah texts (*fiqh*, Qur'an, *ḥadīth*, *taṣawwuf*, logic, Arabic grammar). It is **NOT** a *fatwā* authority, **NOT** a substitute for qualified scholars (*ʿulamāʾ*) or traditional *dars* teachers, and **must not** be used alone for religious rulings (*aḥkām*).
+> - **Beginner-Level & Known Defects:** This is a self-controlled, learner-level repository that currently contains **mistakes, AI errors/hallucinations, OCR typos, conflicting drafts, duplicate files, and structural redundancies**. Always verify against authentic printed editions and read [DISCLAIMER.md](DISCLAIMER.md) before relying on any file.
 
-<p align="center"><em>Preserve the text. Make the path through it clearer. Keep the sources close.</em></p>
+> [!NOTE]
+> **Open Source — Your Support & Contributions Are Needed!**
+>
+> Anyone—scholars, students of knowledge (*ṭullāb al-ʿilm*), translators, proofreaders, and developers—can help fix mistakes, verify sources, and remove duplicates. **No coding or Git experience is required.** Start with [CONTRIBUTING.md](CONTRIBUTING.md), [SUPPORT.md](SUPPORT.md), or [open an error report](https://github.com/NavarMP/Kanz-al-Tahqiq/issues/new/choose).
+
+> **In brief:** Kanz al-Taḥqīq is a public, growing, experimental collection of Islamic study texts and related learning materials. It brings together Arabic originals, working translations, structured study notes, and speeches in lightweight Markdown files that readers can search, inspect, verify, and help improve.
+
+<p align="center"><em>Preserve the text. Verify the source. Correct mistakes openly.</em></p>
 
 ## Contents
 
+- [Important disclaimers & verification tiers](DISCLAIMER.md)
 - [The project](#the-project)
 - [Vision and mission](#vision-and-mission)
 - [The collection](#the-collection)
@@ -73,18 +88,19 @@ These are directions for the project, not dated promises:
 
 ## The collection
 
-The repository currently contains **24 Markdown documents** across **three study areas** and **three languages**. The collection is small enough to browse directly and organized so related files stay together.
+The repository currently holds **523 Markdown files** (including study texts, chapter breakdowns, notes, articles, speeches, debates, supplementary files, and editorial specs) across **Arabic, English, and Malayalam**. Because the collection grew rapidly with AI assistance, some folders contain overlapping drafts and redundancies—highlighted in [DISCLAIMER.md](DISCLAIMER.md).
 
 | Area | Work and materials | Languages and notes |
 |---|---|---|
 | **Fiqh** | [Fatḥ al-Muʿīn — Arabic text](Texts/Fiqh/fath-al-muin/fath-al-muin.md), [Malayalam translation](Texts/Fiqh/fath-al-muin/fath-al-muin-ml.md), and [Arabic–Malayalam study notes](Texts/Fiqh/fath-al-muin/Notes/Fath-al-Muin-Study-Note-Ar-Ml.md) | The available text covers the introduction and prayer material through the funeral prayer. The Arabic vocalization is automatically generated; the Malayalam translation is marked as a preliminary machine translation. |
 | **Logic** | [Taṣrīḥ al-Manṭiq — Arabic](Texts/Mantiq/tasrih-al-mantiq/Tasrih-al-mantiq.md), [English](Texts/Mantiq/tasrih-al-mantiq/Tasrih-al-Mantiq-En.md), and [Malayalam](Texts/Mantiq/tasrih-al-mantiq/Tasrih-al-Mantiq-ml.md), with [Arabic](Texts/Mantiq/tasrih-al-mantiq/Notes/tasrih-al-mantiq-note.md), [English](Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-note-En.md), and [Malayalam](Texts/Mantiq/tasrih-al-mantiq/Notes/Tasrih-al-Mantiq-note-Ml.md) study guides | The guides map the text, explain its topics, and include tables, diagrams, and examples. The English guide describes how it compares the supplied text with a 2019 fourth edition from Jamia Islamia Hind. |
-| **Arabic grammar** | [Alfiyyah Ibn Mālik](Texts/Nahw/alfiyyah/alfiyyah-ibn-malik.md) and a [study sheet and thematic index for *Sharḥ al-Khulāṣah al-Alfiyyah*](Texts/Nahw/alfiyyah/Sharh/Sharh-alfiyyah-by-makhdumayn.md) | The poem file has an Arabic chapter index. The study sheet summarizes a named printed edition; it is not a full transcription of the commentary. |
+| **Arabic grammar & rhetoric** | [Alfiyyah Ibn Mālik](Texts/Nahw/alfiyyah/alfiyyah-ibn-malik.md), [Sharḥ al-Khulāṣah al-Alfiyyah study sheet](Texts/Nahw/alfiyyah/Sharh/Sharh-alfiyyah-by-makhdumayn.md), plus `Texts/Balagha/` and `Texts/Sarf/` | Includes chapter files, *Balāghat al-Wāḍiḥah* / *Qawāʿid al-Balāghah* materials, and *Ṣarf* conjugation notes (many in draft/unverified state). |
+| **Qur'an, Adhkār, Taṣawwuf & Khutbah** | Directories under `Texts/quran/`, `Texts/Adhkar-wa-Awrad/`, `Texts/Tasawwuf/`, and `Texts/khutuba/` | Expanding study collections requiring source verification and *tashkīl* checks. |
 | **Articles — English** | [Lessons from Hijrah: Embracing Change for a Better Future](Articles/English/lessons-from-hijrah.md) | Essay published in *Insight Magazine* (Alathurpadi Dars Students Association). |
 | **Articles — Malayalam** | [ഹദീസിലെ ശൈഖാനി](Articles/Malayalam/hadithile-sheikhani.md), [അല്ലാഹു മൊറാലിറ്റിക്കെതിരോ?](Articles/Malayalam/allahu-moralitykkethiro.md), [റിവേഴ്സ് ഗിയറിൽ ഓടുന്ന so-called ‘പുരോഗമനം’](Articles/Malayalam/reverse-gear-progress.md), [ലോകകപ്പ്: ബഹിഷ്കരിക്കേണ്ടവർ തോളിലേറ്റുന്നു](Articles/Malayalam/world-cup-boycott.md), and [ഖദീജ ബീവി (റ): ലോക കാരുണ്യരുടെ പാതി](Articles/Malayalam/khadija-beevi.md) | Essays published in *Darshanam Magazine* and *Al-Asr* (Alathurpadi Dars Students Association). |
-| **Speeches and essays** | [Spirituality Is Far from Wahhabism — English](speeches/English/spirituality-wahhabism.md), [group version](speeches/English/spirituality-wahabism-group.md), [AI-assisted draft](speeches/English/spirituality-wahhabism-chatgpt.md), [Sufism Is Love — Malayalam](speeches/Malayalam/sufism-is-love.md), [opening address](speeches/Malayalam/opening-speech-soul-pain-and-light.md), [Man is Not a Political Animal but a Spiritual One](speeches/Malayalam/manushyan-rashtreeya-jeeviyalla-aathmeeya-jeeviyanu.md), [Da'wah: Medium and Message](speeches/Malayalam/dawah-medium-and-message.md), [Nature and Spiritual Responsibility](speeches/Malayalam/prakrithi-duranthangalum-aatmeeya-bodhyavum.md), and [Tawbah Naṣūḥah — Arabic speech with Malayalam meanings](speeches/Arabic/tawbah-nasuhah.md) | Public-speaking and reflective material on spirituality, *taṣawwuf*, da'wah, and religious life. Citations appear in the individual pieces. |
-| **Debate (*Munāḍharah*)** | [Arabic — AI: Blessing or Threat? (FOR Team)](debate/arabic/MASTER-PACK.md) and [Malayalam — AI: Existential Threat (AGAINST Team)](debate/malayalam/MASTER-PACK.md) | Scholastic Munāḍharah packs: timed stage scripts, logical syllogisms, cross-examination question banks, rebuttal matrices, and verified evidence. |
-| **Editorial & AI Standards** | [Master Prompt Engineering Playbook](PROMPT_MASTER_SHEET.md), [Transliteration Master Sheet](TRANSLITERATION_MASTER_SHEET.md), and [DOCX Multilingual Compiler](scripts/markdown_to_docx.py) | 15 production-grade prompt templates and the Arabic-English transliteration matrix (ALA-LC compatible, Latin Unicode 15.0 NFC, with Arabic mark order preserved) for digital humanities publishing. |
+| **Speeches and essays** | [Spirituality Is Far from Wahhabism — English](speech/English/spirituality-wahhabism.md), [group version](speech/English/spirituality-wahabism-group.md), [AI-assisted draft](speech/English/spirituality-wahhabism-chatgpt.md), [Sufism Is Love — Malayalam](speech/Malayalam/sufism-is-love.md), [opening address](speech/Malayalam/opening-speech-soul-pain-and-light.md), [Man is Not a Political Animal but a Spiritual One](speech/Malayalam/manushyan-rashtreeya-jeeviyalla-aathmeeya-jeeviyanu.md), [Da'wah: Medium and Message](speech/Malayalam/dawah-medium-and-message.md), [Nature and Spiritual Responsibility](speech/Malayalam/prakrithi-duranthangalum-aatmeeya-bodhyavum.md), and [Tawbah Naṣūḥah — Arabic speech with Malayalam meanings](speech/Arabic/tawbah-nasuhah.md) | Public-speaking and reflective material on spirituality, *taṣawwuf*, da'wah, and religious life. Citations appear in the individual pieces. |
+| **Debate (*Munāḍharah*)** | [Arabic — AI: Blessing or Threat? (FOR Team)](debate/arabic/ai-blessing-or-threat/MASTER-PACK.md) and [Malayalam — AI: Existential Threat (AGAINST Team)](debate/malayalam/AI-blessing-or-threat/MASTER-PACK.md) | Scholastic Munāḍharah packs: timed stage scripts, logical syllogisms, cross-examination question banks, rebuttal matrices, and evidence references. |
+| **Editorial & AI Standards** | [Master Prompt Engineering Playbook](PROMPT_MASTER_SHEET.md), [Transliteration Master Sheet](TRANSLITERATION_MASTER_SHEET.md), and [DOCX Multilingual Compiler](scripts/markdown_to_docx.py) | Prompt templates, Arabic-English transliteration standard, and Python verification/conversion utilities. |
 
 ### A study path
 
@@ -156,26 +172,31 @@ debate/
 ├── arabic/                              # Arabic Munadhara packs (FOR Team: AI Blessing or Threat)
 └── malayalam/                           # Malayalam Munadhara packs (AGAINST Team: AI Existential Threat)
 
-speeches/
+speech/
 ├── Arabic/                              # Arabic speech scripts with Malayalam meanings
 ├── English/                             # Speech versions
 └── Malayalam/                           # Malayalam speeches and scripts
+
+Conversation/ Poem/ Song/ games/         # Supplementary multilingual materials
+scripts/                                 # Python validation, linting, and DOCX tooling
 ```
 
 </details>
 
 ## Contribute
 
-Contributions can improve transcription, translation, references, formatting, navigation, and study notes. A careful correction with a clear source is more useful than a large untraceable rewrite.
+See **[CONTRIBUTING.md](CONTRIBUTING.md)** for full instructions (including a **no-coding, no-Git path** using GitHub Issues or browser editing) and **[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)** for community standards.
+
+Contributions can improve transcription, translation, Sharīʿah accuracy, references, duplicate cleanup, formatting, navigation, and study notes. A careful correction with a clear source is more useful than a large untraceable rewrite.
 
 1. **Look at the surrounding files.** Follow their folder structure, language labels, and source-note style.
-2. **Open an issue for substantial work.** Describe the work, language, source or edition, and kind of review it needs. This helps avoid duplicated effort.
+2. **Open an issue for substantial work or errors.** Use our [structured Issue forms](https://github.com/NavarMP/Kanz-al-Tahqiq/issues/new/choose) to report Sharīʿah/AI mistakes, duplicate files, or missing sources.
 3. **Make a focused change.** Keep the original text, translation, and commentary distinguishable. Preserve Arabic spelling and right-to-left handling unless the change is specifically correcting them.
-4. **Document provenance.** Include author, title, edition, publisher, page or section, and a stable URL where available. Say when a translation or vocalization is machine-assisted or still awaiting review.
+4. **Document provenance & AI usage.** Include author, title, edition, publisher, page or section, and a stable URL where available. Always disclose if a translation or draft was AI-assisted.
 5. **Check rights before submitting.** Do not add a modern edition, translation, scan, or other protected material unless you have permission or a clear legal basis to share it.
-6. **Open a pull request.** Summarize what changed, cite the evidence, identify any uncertain readings, and note whether specialist review is still needed.
+6. **Open a pull request.** All changes to `main` go through maintainer review and automated checks before merging.
 
-Small fixes—typos, broken links, missing metadata, and clear source corrections—can go straight to a pull request. Start with [GitHub Issues](https://github.com/NavarMP/Kanz-al-Tahqiq/issues/new).
+Small fixes—typos, broken links, missing metadata, and clear source corrections—can go straight to a pull request. Start with [GitHub Issues](https://github.com/NavarMP/Kanz-al-Tahqiq/issues/new/choose).
 
 ### Useful contribution types
 
@@ -191,11 +212,11 @@ Contributors and agentic AI tools working in this repository should consult [SKI
 
 ## Open collaboration and licensing
 
-The repository is **public and open to contributions**. However, there is currently no `LICENSE` file. Public visibility on GitHub does not by itself grant permission to reuse or redistribute the repository's original material.
+This repository is **open source and welcomes community review and contributions** under a layered licensing model (see **[LICENSING.md](LICENSING.md)** for complete terms):
 
-This collection includes historical works, edition-specific text, translations, notes, and speech drafts, and the rights can differ from one layer to another. Please check the source notes and do not assume a blanket reuse license. A formal open-source or open-content license should be added only after the maintainer has reviewed the rights for the material it would cover.
-
-Until then, treat the repository as publicly viewable with reuse rights **not yet specified**. Contributors should include only material they have the right to share. If you can help document editions or rights, please open an issue.
+- **Original texts, translations, study notes, articles, speeches, and docs:** licensed under **[CC BY-NC-SA 4.0](LICENSE)** (*Attribution-NonCommercial-ShareAlike 4.0 International*). Anyone may share and adapt the work with credit to *Muḥammed Navār / Kanz al-Taḥqīq*, for non-commercial purposes, and must release derivatives under the same license.
+- **Scripts and automation tooling (`scripts/`, `test_verses.py`, `.agents/**/scripts/`):** licensed under **[GNU GPL v3.0](LICENSE-CODE)**.
+- **Classical & third-party works:** Historical pre-modern *mutūn* remain in the public domain; modern editions, *taḥqīq*, or third-party translations remain subject to their respective rights holders. Contributors must never upload copyrighted modern books without permission.
 
 ## Analytics
 
@@ -207,12 +228,12 @@ The badges at the top report live GitHub stars, forks, watchers, open issues, an
 
 | Measure | Current snapshot |
 |---|---:|
-| Markdown documents (excluding this README) | 24 |
-| Core study areas | 3 — fiqh, logic, Arabic grammar |
-| Languages represented | 3 — Arabic, English, Malayalam |
-| Main content groups | 3 — study texts, articles, and speeches |
+| Markdown files across repository | 523 |
+| Core study folders under `Texts/` | 10 (`Adhkar-wa-Awrad`, `Balagha`, `Fiqh`, `Mantiq`, `Nahw`, `Sarf`, `Tasawwuf`, `favorite`, `khutuba`, `quran`) |
+| Primary languages represented | 3 — Arabic, English, Malayalam |
+| Additional content folders | `Articles/`, `Conversation/`, `Poem/`, `Song/`, `debate/`, `games/`, `speech/` |
 
-Counts describe the current repository layout and will change as the collection grows. The next useful quality indicators are source coverage, review status, and the completeness of each item's edition record; these are not yet tracked centrally.
+Counts describe the current repository layout on disk and include unreviewed drafts, duplicates, and supplementary files. Verification status and duplicate cleanup remain active priorities—see [DISCLAIMER.md](DISCLAIMER.md).
 
 ## Sources and editorial notes
 
@@ -239,12 +260,15 @@ The repository history currently credits the project to this maintainer. Additio
 ## Quick links
 
 - [Browse all files](https://github.com/NavarMP/Kanz-al-Tahqiq/tree/main)
+- [Disclaimer & Editorial Status](DISCLAIMER.md)
+- [Contributing Guide](CONTRIBUTING.md) · [How to Support](SUPPORT.md) · [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Licensing & Rights Guide](LICENSING.md)
 - [Read the study texts](Texts/)
 - [Read the articles](Articles/)
-- [Read the speeches](speeches/)
+- [Read the speeches](speech/)
 - [Master Prompt Engineering Playbook](PROMPT_MASTER_SHEET.md)
 - [Arabic-English Transliteration Master Sheet](TRANSLITERATION_MASTER_SHEET.md)
-- [Open an issue or suggest a source](https://github.com/NavarMP/Kanz-al-Tahqiq/issues/new)
+- [Report an error or open an issue](https://github.com/NavarMP/Kanz-al-Tahqiq/issues/new/choose)
 - [View pull requests](https://github.com/NavarMP/Kanz-al-Tahqiq/pulls)
 - [Project maintainer: Muḥammed Navār](https://github.com/NavarMP)
 - **Telegram / other community channel:** no verified project channel is currently linked in this repository. If one is established, add its official URL here.
