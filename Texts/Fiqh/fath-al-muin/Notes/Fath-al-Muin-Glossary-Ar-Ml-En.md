@@ -223,7 +223,7 @@ The supplied Arabic file runs from the introduction through the funerary section
 | اِلْتَفَتَ – يَلْتَفِتُ (ل ف ت) | മുഖമോ നോട്ടമോ തിരിക്കുക | To turn one’s face or gaze | Used for turning during prayer and for turning while giving the call. |
 | رَجَّعَ – يُرَجِّعُ (ر ج ع) | ശഹാദത്ത് വാക്യങ്ങൾ മന്ദമായി ആവർത്തിച്ചശേഷം ഉറക്കെ ചൊല്ലുക | To repeat the testimony phrases quietly, then aloud | This is the specific adhan practice called الترجيع. |
 | ثَوَّبَ – يُثَوِّبُ (ث و ب) | സുബ്ഹ് ബാങ്കിൽ അധികവാക്യം ചൊല്ലുക | To add the dawn call phrase | Used for الصلاة خير من النوم in the dawn adhān. |
-| حَوْقَلَ – يُحَوْقِلُ (ح و ق ل) | لا حول ولا قوة إلا بالله എന്നു ചൊല്ലുക | To say “lā ḥawla wa-lā quwwata illā bi-llāh” | The listener says this in response to the adhān’s two hayʿalah phrases. |
+| حَوْقَلَ – يُحَوْقِلُ (ح و ق ل) | لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ എന്നു ചൊല്ലുക | To say “lā ḥawla wa-lā quwwata illā bi-llāh” | The listener says this in response to the adhān’s two hayʿalah phrases. |
 | تَخَطَّى – يَتَخَطَّى (خ ط و) | ആളുകളെ ചവിട്ടിക്കടന്ന് മുന്നേറുക | To step over people | Used for crossing over seated congregants to reach a gap. |
 | آثَرَ – يُؤْثِرُ (أ ث ر) | മറ്റൊരാൾക്ക് സ്വന്തം സ്ഥാനം വിട്ടുകൊടുക്കുക | To prefer another; yield one’s place | The text discusses giving one’s prayer place to someone else. |
 | أَقامَ شخصًا عن مكانه (ق و م) | ഒരാളെ അവന്റെ സ്ഥാനത്തുനിന്ന് എഴുന്നേൽപ്പിക്കുക | To make someone leave his seat | The Friday etiquette section prohibits this without consent. |

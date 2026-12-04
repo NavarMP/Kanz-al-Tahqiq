@@ -15,7 +15,7 @@
   <tr>
     <th style="text-align: center;">م</th>
     <th style="text-align: right;">التكبيرة والدعاء المسنون</th>
-    <th style="text-align: right;">المصدر والتخريج</th>
+    <th style="text-align: right;">المَصْدَرُ وَالتَّخْرِيجُ</th>
     <th style="text-align: center;">المحل الفقهي</th>
     <th style="text-align: center;">الانتقال السريع</th>
   </tr>

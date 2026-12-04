@@ -2,7 +2,7 @@
 ## ബന്ധിതവും വിഭക്തവുമായ വ്യവസ്ഥാവാക്യങ്ങൾ — Conditional Propositions: Hypothetical & Disjunctive
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 12. القضايا الموجهة المركبة](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/12-al-qadaya-al-muwajjahah-al-murakkabah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 14. الشرطية المخصوصة والمحصورة ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/14-al-shartiyyah-al-mahsurah-wal-aswar.md)
+[⏮️ മുൻ അധ്യായം: 12. القَضَايَا المُوَجَّهَةُ المُرَكَّبَةُ](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/12-al-qadaya-al-muwajjahah-al-murakkabah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 14. الشرطية المخصوصة والمحصورة ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/14-al-shartiyyah-al-mahsurah-wal-aswar.md)
 
 ---
 
@@ -155,4 +155,4 @@ flowchart TD
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 12. القضايا الموجهة المركبة](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/12-al-qadaya-al-muwajjahah-al-murakkabah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 14. الشرطية المخصوصة والمحصورة ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/14-al-shartiyyah-al-mahsurah-wal-aswar.md)
+[⏮️ മുൻ അധ്യായം: 12. القَضَايَا المُوَجَّهَةُ المُرَكَّبَةُ](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/12-al-qadaya-al-muwajjahah-al-murakkabah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 14. الشرطية المخصوصة والمحصورة ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/14-al-shartiyyah-al-mahsurah-wal-aswar.md)

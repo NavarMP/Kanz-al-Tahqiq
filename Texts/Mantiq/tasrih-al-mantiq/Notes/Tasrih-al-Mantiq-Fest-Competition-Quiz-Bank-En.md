@@ -151,7 +151,7 @@ flowchart LR
     - **Technical Rationale**: Every *Sayf* is an authentic *Ḥusām* in denotative extension (*Miṣdāq*).
 
 16. **Prompt**: The formal ratio between: **"Inanimate Object"** (*al-Jamād* - الجماد) and **"Rational"** (*al-Nāṭiq* - الناطق).
-    - **Correct Answer**: **Total Disparity (*al-Tabāyun al-Kullī* - التباين الكلي)**.
+    - **Correct Answer**: **Total Disparity (*al-Tabāyun al-Kullī* - التَّبَايُنُ الكُلِّيّ)**.
     - **Technical Rationale**: Mutual exclusion; no single external entity can embody both concepts simultaneously ($A \cap B = \emptyset$).
 
 17. **Prompt**: The ratio between the contradictories of two terms standing in Absolute Generality: **"Non-Animal"** and **"Non-Human"**.
@@ -167,7 +167,7 @@ flowchart LR
     - **Technical Rationale**: The contradictory of a Universal Affirmative ($A$) is always a Particular Negative ($O$).
 
 19. **Prompt**: What is the valid Simple Conversion (*al-ʿAks al-Mustawī* - العكس المستوي) of: *"Every human is an animal"*?
-    - **Correct Answer**: **"Some animals are humans" (*Baʿḍ al-ḥayawān insān* - بعض الحيوان إنسان)**.
+    - **Correct Answer**: **"Some animals are humans" (*Baʿḍ al-ḥayawān insān* - بَعْضُ الْحَيَوَانِ إِنْسَانٌ)**.
     - **Technical Rationale**: A Universal Affirmative ($A$) converts only into a Particular Affirmative ($I$); it cannot convert into a Universal Affirmative without illicit distribution of the predicate.
 
 20. **Prompt**: What is the simple conversion of a Particular Negative proposition ($O$ - السالبة الجزئية): *"Some animals are not humans"*?

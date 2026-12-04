@@ -2,7 +2,7 @@
 ## നിഷേധപദം ചേർന്ന വിധിവാക്യങ്ങൾ — Metathetic / Negated-Term Propositions
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 09. القضية الحملية والمحصورات](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/09-al-qadiyyah-al-hamliyyah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 11. القضايا الموجهة البسيطة ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/11-al-qadaya-al-muwajjahah-al-basitah.md)
+[⏮️ മുൻ അധ്യായം: 09. الْقَضِيَّةُ الْحَمْلِيَّةُ وَالْمَحْصُورَاتُ](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/09-al-qadiyyah-al-hamliyyah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 11. القَضَايَا المُوَجَّهَةُ البَسِيطَةُ ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/11-al-qadaya-al-muwajjahah-al-basitah.md)
 
 ---
 
@@ -114,4 +114,4 @@ flowchart TD
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 09. القضية الحملية والمحصورات](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/09-al-qadiyyah-al-hamliyyah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 11. القضايا الموجهة البسيطة ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/11-al-qadaya-al-muwajjahah-al-basitah.md)
+[⏮️ മുൻ അധ്യായം: 09. الْقَضِيَّةُ الْحَمْلِيَّةُ وَالْمَحْصُورَاتُ](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/09-al-qadiyyah-al-hamliyyah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 11. القَضَايَا المُوَجَّهَةُ البَسِيطَةُ ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/11-al-qadaya-al-muwajjahah-al-basitah.md)

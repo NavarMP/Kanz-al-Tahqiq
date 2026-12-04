@@ -376,7 +376,7 @@ In syllogism mood notation, the first letter is the minor premise and the second
 | Third | AA→I; IA→I; AI→I; AE→O; IE→O; AO→O |
 | Fourth | AA→I; AI→I; EA→E; AE→O; IE→O; OA→O; AO→O; EI→O |
 
-These are the forms as arranged in the supplied text. Particular conclusions in some figures depend on the traditional existential assumptions discussed under **الافتراض الوجودي**; the table records the matn’s curriculum rather than silently converting it into a modern system.
+These are the forms as arranged in the supplied text. Particular conclusions in some figures depend on the traditional existential assumptions discussed under **الِافْتِرَاض الوُجُودِيّ**; the table records the matn’s curriculum rather than silently converting it into a modern system.
 
 ## 17. Coverage and source note
 
@@ -384,19 +384,19 @@ This reference follows the 25 chapter headings in the supplied Arabic matn, from
 
 | Matn chapter | Arabic heading | Glossary section |
 |---:|---|---:|
-| 1 | التصديق والتصور | 1 |
-| 2 | أنواع الدلالات | 2 |
-| 3 | المركب والمفرد | 2 |
-| 4 | أنواع المفرد باعتبار المعنى | 3 |
+| 1 | التَّصْدِيقُ وَالتَّصَوُّرُ | 1 |
+| 2 | أَنْوَاعُ الدَّلَالَاتِ | 2 |
+| 3 | الْمُرَكَّبُ وَالْمُفْرَدُ | 2 |
+| 4 | أَنْوَاعُ الْمُفْرَدِ بِاعْتِبَارِ الْمَعْنَى | 3 |
 | 5 | الكليات الخمس | 4 |
-| 6 | النسب الأربع بين الكليات | 5 |
+| 6 | النِّسَبُ الْأَرْبَعُ بَيْنَ الْكُلِّيَّاتِ | 5 |
 | 7 | المعرف | 6 |
-| 8 | القضية الحملية والشرطية | 7 |
-| 9 | القضية المعدولة | 7 |
-| 10 | القضايا الموجهة | 8 |
-| 11 | القضايا المركبة | 8 |
-| 12 | القضايا المتصلة والمنفصلة | 9 |
-| 13 | الشرطية المخصوصة والمحـصورة والمهملة | 9 |
+| 8 | الْقَضِيَّةُ الْحَمْلِيَّةُ وَالشَّرْطِيَّةُ | 7 |
+| 9 | الْقَضِيَّةُ الْمَعْدُولَةُ | 7 |
+| 10 | الْقَضَايَا الْمُوَجَّهَةُ | 8 |
+| 11 | الْقَضَايَا الْمُرَكَّبَةُ | 8 |
+| 12 | الْقَضَايَا الْمُتَّصِلَةُ وَالْمُنْفَصِلَةُ | 9 |
+| 13 | الشَّرْطِيَّةُ الْمَخْصُوصَةُ وَالْمَحْـصُورَةُ وَالْمُهْمَلَةُ | 9 |
 | 14 | التناقض | 10 |
 | 15 | العكس المستوي | 10 |
 | 16 | عكس النقيض | 10 |

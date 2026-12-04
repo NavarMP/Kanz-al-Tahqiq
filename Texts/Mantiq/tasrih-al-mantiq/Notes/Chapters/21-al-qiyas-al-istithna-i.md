@@ -2,7 +2,7 @@
 ## ഒഴിവാക്കൽ അനുമാനം — Exceptive Syllogisms: Modus Ponens, Modus Tollens & Disjunctive Rules
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 20. القياس الشرطي الاقتراني](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/20-al-qiyas-al-sharti.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 22. الاستقراء والتمثيل ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/22-al-istiqra-wal-tamthil.md)
+[⏮️ മുൻ അധ്യായം: 20. القِيَاسُ الشَّرْطِيُّ الاِقْتِرَانِيُّ](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/20-al-qiyas-al-sharti.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 22. الاِسْتِقْرَاءُ وَالتَّمْثِيلُ ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/22-al-istiqra-wal-tamthil.md)
 
 ---
 
@@ -151,4 +151,4 @@ flowchart TD
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 20. القياس الشرطي الاقتراني](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/20-al-qiyas-al-sharti.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 22. الاستقراء والتمثيل ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/22-al-istiqra-wal-tamthil.md)
+[⏮️ മുൻ അധ്യായം: 20. القِيَاسُ الشَّرْطِيُّ الاِقْتِرَانِيُّ](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/20-al-qiyas-al-sharti.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 22. الاِسْتِقْرَاءُ وَالتَّمْثِيلُ ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/22-al-istiqra-wal-tamthil.md)

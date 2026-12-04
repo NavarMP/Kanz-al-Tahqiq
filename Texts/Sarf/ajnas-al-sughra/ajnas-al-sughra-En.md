@@ -1,4 +1,4 @@
-# Kitāb al-Ajnās al-Ṣughrā (كتاب الأجناس الصغرى)
+# Kitāb al-Ajnās al-Ṣughrā (كِتَابُ الْأَجْنَاسِ الصُّغْرَى)
 ### *An Academic Translation & Structural Grammatical Exposition*
 *Author: al-Shaykh Dādā ʿAlī ibn al-Shaykh Qāsim (d. 1127 AH / 1715 CE)*  
 *Discipline: ʿIlm al-Ṣarf (Arabic Morphology) · Kanz al-Taḥqīq Library*

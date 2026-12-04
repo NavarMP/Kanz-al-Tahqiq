@@ -27,7 +27,7 @@ flowchart TD
         A --> C["التصديق (Assent)"]
         B --> D["الألفاظ والدلالة (Semiotics)"]
         B --> E["الكليات الخمس (Predicables)"]
-        B --> F["المعرّف: الحد والرسم (Definition)"]
+        B --> F["الْمُعَرّفُ: الحَدُّ وَالرَّسْمُ (Definition)"]
         C --> G["القضايا والموجهات (Propositions & Modalities)"]
         C --> H["القياس البرهاني (Syllogism & Proof)"]
     end
@@ -108,7 +108,7 @@ graph TD
 Classical logic divides propositions into **Categorical** (*Ḥamliyyah* / വിധേയ-വിധേയക വാക്യങ്ങൾ / $S$ is $P$) and **Conditional** (*Sharṭiyyah* / നിബന്ധനാ വാക്യങ്ങൾ). In modern propositional calculus, all compound assertions are constructed using truth-functional connectives:
 
 1. **Conjunctive Propositions (*al-Sharṭiyyah al-Muttaṣilah* / സംയോജകം):**
-   * Classical form: *"Whenever the sun rises, the day is present"* (كلما كانت الشمس طالعة فالنهار موجود).
+   * Classical form: *"Whenever the sun rises, the day is present"* (كُلَّمَا كَانَتِ الشَّمْسُ طَالِعَةً فَالنَّهَارُ مَوْجُودٌ).
    * Modern Material Implication: $P \to Q \equiv \neg P \vee Q$.
    * Avicennian Intensional Implication (*Luzūmiyyah* / ലുസൂമിയ്യ): Avicenna explicitly rejected mere material truth-functionality, requiring a genuine causal or rational nexus between antecedent (*muqaddam*) and consequent (*tālī*). This directly anticipates modern **Relevance Logic**.
 
@@ -252,7 +252,7 @@ THE FOUR LOGICAL RELATIONS (النسب الأربع) IN EXTENSIONAL SET THEORY
    A = B  ⟺  (A ⊆ B) ∧ (B ⊆ A)
    Example: الإنسان (Human) vs الناطق (Rational)
 
-2. العموم والخصوص المطلق (Total Inclusion / Proper Subset):
+2. العُمُوم وَالخُصُوص المُطْلَق (Total Inclusion / Proper Subset):
    A ⊂ B  or  B ⊂ A
    Example: الحيوان (Animal) vs الإنسان (Human)
 
@@ -260,7 +260,7 @@ THE FOUR LOGICAL RELATIONS (النسب الأربع) IN EXTENSIONAL SET THEORY
    (A ∩ B ≠ ∅) ∧ (A \ B ≠ ∅) ∧ (B \ A ≠ ∅)
    Example: الأبيض (White) vs الحيوان (Animal)
 
-4. التباين الكلي (Complete Disjointness / Mutually Exclusive):
+4. التَّبَايُنُ الكُلِّيّ (Complete Disjointness / Mutually Exclusive):
    A ∩ B = ∅
    Example: الحجر (Stone) vs الإنسان (Human)
 ========================================================================================
@@ -396,14 +396,14 @@ graph TD
     A["القضايا الموجهة (Modal Propositions)"] --> B["البسائط (Simple Modals - 8)"]
     A --> C["المركبات (Compound Modals - 7)"]
     
-    B --> B1["الضرورية المطلقة (Absolute Necessary)"]
-    B --> B2["المشروطة العامة (General Conditioned)"]
-    B --> B3["الدائمة المطلقة (Absolute Perpetual)"]
-    B --> B4["العرفية العامة (General Conventional)"]
-    B --> B5["الوقتية المطلقة (Absolute Temporal)"]
-    B --> B6["المنتشرة المطلقة (Absolute Dispersed)"]
-    B --> B7["المطلقة العامة (General Absolute)"]
-    B --> B8["الممكنة العامة (General Possible)"]
+    B --> B1["الضَّرُورِيَّة المُطْلَقَة (Absolute Necessary)"]
+    B --> B2["المَشْرُوطَة العَامَّة (General Conditioned)"]
+    B --> B3["الدَّائِمَة المُطْلَقَة (Absolute Perpetual)"]
+    B --> B4["العُرْفِيَّة العَامَّة (General Conventional)"]
+    B --> B5["الوَقْتِيَّة المُطْلَقَة (Absolute Temporal)"]
+    B --> B6["المُنْتَشِرَة المُطْلَقَة (Absolute Dispersed)"]
+    B --> B7["المُطْلَقَة العَامَّة (General Absolute)"]
+    B --> B8["المُمْكِنَة العَامَّة (General Possible)"]
 ```
 
 ### 6.1 The 8 Simple Modals (*al-Basā’iṭ*) and Their Modern Formal Semantics
@@ -415,22 +415,22 @@ Classical Islamic logic introduced precise relational qualifiers that combine te
 
 | Modal Proposition | Classical Arabic Formula | Formal Symbolic Semantics | Rigorous Analytical Definition |
 | :--- | :--- | :--- | :--- |
-| **1. Absolute Necessary (*al-Ḍarūriyyah al-Muṭlaqah*)** | الضرورية المطلقة | $\Box \forall t. P(S)$ as long as $S$ exists | The predicate is necessary for the subject's essence as long as the essence exists (e.g., *Human is necessarily an animal*). |
-| **2. General Conditioned (*al-Mashrūṭah al-‘Āmmah*)** | المشروطة العامة | $\Box (D(S) \to P(S))$ | Necessity is conditioned upon the subject retaining a specific descriptive attribute (e.g., *A writer’s fingers are moving necessarily as long as he is writing*). |
-| **3. Absolute Perpetual (*al-Dā’imah al-Muṭlaqah*)** | الدائمة المطلقة | $\forall t. P(S)$ | The predicate belongs to the subject always in external reality without modal necessity (e.g., *Every celestial sphere is perpetual in motion*). |
-| **4. General Conventional (*al-‘Urfiyyah al-‘Āmmah*)** | العرفية العامة | $\forall t (D(S) \to P(S))$ | Perpetuity conditioned upon the subject retaining a descriptive attribute (e.g., *Every walking entity moves its legs perpetually while walking*). |
-| **5. Absolute Temporal (*al-Waqtiyyah al-Muṭlaqah*)** | الوقتية المطلقة | $\exists t_k. P(S, t_k)$ | Necessity locked to a specific determined time window (e.g., *The moon is necessarily eclipsed during the time of Earth-shadow alignment*). |
-| **6. Absolute Dispersed (*al-Muntashirah al-Muṭlaqah*)** | المنتشرة المطلقة | $\exists t. P(S, t)$ | Necessity at an undetermined, dispersed moment in time (e.g., *A living being necessarily breathes at some undetermined moment*). |
-| **7. General Absolute (*al-Muṭlaqah al-‘Āmmah*)** | المطلقة العامة | $P(S) \text{ at least once}$ | Actual factual realization at least once in time without necessity or perpetuity (e.g., *Every human is laughing in actuality*). |
-| **8. General Possible (*al-Mumkinah al-‘Āmmah*)** | الممكنة العامة | $\neg \Box \neg P(S) \equiv \Diamond P(S)$ | Negation of the absolute necessity of the contradictory (e.g., *Every human is possibly a writer*). |
+| **1. Absolute Necessary (*al-Ḍarūriyyah al-Muṭlaqah*)** | الضَّرُورِيَّة المُطْلَقَة | $\Box \forall t. P(S)$ as long as $S$ exists | The predicate is necessary for the subject's essence as long as the essence exists (e.g., *Human is necessarily an animal*). |
+| **2. General Conditioned (*al-Mashrūṭah al-‘Āmmah*)** | المَشْرُوطَة العَامَّة | $\Box (D(S) \to P(S))$ | Necessity is conditioned upon the subject retaining a specific descriptive attribute (e.g., *A writer’s fingers are moving necessarily as long as he is writing*). |
+| **3. Absolute Perpetual (*al-Dā’imah al-Muṭlaqah*)** | الدَّائِمَة المُطْلَقَة | $\forall t. P(S)$ | The predicate belongs to the subject always in external reality without modal necessity (e.g., *Every celestial sphere is perpetual in motion*). |
+| **4. General Conventional (*al-‘Urfiyyah al-‘Āmmah*)** | العُرْفِيَّة العَامَّة | $\forall t (D(S) \to P(S))$ | Perpetuity conditioned upon the subject retaining a descriptive attribute (e.g., *Every walking entity moves its legs perpetually while walking*). |
+| **5. Absolute Temporal (*al-Waqtiyyah al-Muṭlaqah*)** | الوَقْتِيَّة المُطْلَقَة | $\exists t_k. P(S, t_k)$ | Necessity locked to a specific determined time window (e.g., *The moon is necessarily eclipsed during the time of Earth-shadow alignment*). |
+| **6. Absolute Dispersed (*al-Muntashirah al-Muṭlaqah*)** | المُنْتَشِرَة المُطْلَقَة | $\exists t. P(S, t)$ | Necessity at an undetermined, dispersed moment in time (e.g., *A living being necessarily breathes at some undetermined moment*). |
+| **7. General Absolute (*al-Muṭlaqah al-‘Āmmah*)** | المُطْلَقَة العَامَّة | $P(S) \text{ at least once}$ | Actual factual realization at least once in time without necessity or perpetuity (e.g., *Every human is laughing in actuality*). |
+| **8. General Possible (*al-Mumkinah al-‘Āmmah*)** | المُمْكِنَة العَامَّة | $\neg \Box \neg P(S) \equiv \Diamond P(S)$ | Negation of the absolute necessity of the contradictory (e.g., *Every human is possibly a writer*). |
 
 ### 6.2 The 7 Compound Modals (*al-Murakkabāt*)
 A compound modal (*Murakkabah*) consists of an explicit simple modal (*juz’ mūjab/sālib*) conjoined with an implicit negation of necessity (*al-lā-ḍarūrah*) or perpetuity (*al-lā-dawām*):
 
-1. **Special Conditioned (*al-Mashrūṭah al-Khāṣṣah* - المشروطة الخاصة):** General Conditioned + Non-perpetuity of the predicate's essence ($\text{Mashrūṭah ‘Āmmah} \wedge \text{Lā-Dawām Dhātī}$).
-2. **Special Conventional (*al-‘Urfiyyah al-Khāṣṣah* - العرفية الخاصة):** General Conventional + Non-perpetuity of the predicate's essence.
-3. **Non-Necessary Existential (*al-Wujūdiyyah al-Lā-Ḍarūriyyah* - الوجودية اللاضرورية):** General Absolute + Negation of necessity of the predicate ($\text{Actual} \wedge \neg\Box P$).
-4. **Non-Perpetual Existential (*al-Wujūdiyyah al-Lā-Dā’imah* - الوجودية اللادائمة):** General Absolute + Negation of perpetuity of the predicate ($\text{Actual} \wedge \neg\forall t. P$).
+1. **Special Conditioned (*al-Mashrūṭah al-Khāṣṣah* - المَشْرُوطَة الخَاصَّة):** General Conditioned + Non-perpetuity of the predicate's essence ($\text{Mashrūṭah ‘Āmmah} \wedge \text{Lā-Dawām Dhātī}$).
+2. **Special Conventional (*al-‘Urfiyyah al-Khāṣṣah* - العُرْفِيَّة الخَاصَّة):** General Conventional + Non-perpetuity of the predicate's essence.
+3. **Non-Necessary Existential (*al-Wujūdiyyah al-Lā-Ḍarūriyyah* - الوُجُودِيَّة اللَّاضَرُورِيَّة):** General Absolute + Negation of necessity of the predicate ($\text{Actual} \wedge \neg\Box P$).
+4. **Non-Perpetual Existential (*al-Wujūdiyyah al-Lā-Dā’imah* - الوُجُودِيَّة اللَّادَائِمَة):** General Absolute + Negation of perpetuity of the predicate ($\text{Actual} \wedge \neg\forall t. P$).
 5. **Special Temporal (*al-Waqtiyyah al-Khāṣṣah* - الوقتية الخاصة):** Absolute Temporal + Non-perpetual outside of that specific time window.
 6. **Special Dispersed (*al-Muntashirah al-Khāṣṣah* - المنتشرة الخاصة):** Absolute Dispersed + Non-perpetual outside of that dispersed time.
 7. **Special Possible (*al-Mumkinah al-Khāṣṣah* - الممكنة الخاصة):** Negation of both the necessity of existence and the necessity of non-existence ($\Diamond P \wedge \Diamond \neg P$ / Contingency / ഇരട്ട സാധ്യത).

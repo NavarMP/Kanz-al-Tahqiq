@@ -2,7 +2,7 @@
 ## ലളിത മോഡൽ വിധിവാക്യങ്ങൾ — Modal Logic I: The Eight Simple Modal Propositions
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 10. القضية المعدولة والمحصلة](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/10-al-qadiyyah-al-ma-dulah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 12. القضايا الموجهة المركبة ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/12-al-qadaya-al-muwajjahah-al-murakkabah.md)
+[⏮️ മുൻ അധ്യായം: 10. الْقَضِيَّةُ الْمَعْدُولَةُ وَالْمُحَصَّلَةُ](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/10-al-qadiyyah-al-ma-dulah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 12. القَضَايَا المُوَجَّهَةُ المُرَكَّبَةُ ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/12-al-qadaya-al-muwajjahah-al-murakkabah.md)
 
 ---
 
@@ -127,11 +127,11 @@ flowchart TD
 
 | ക്രമം | നാമം (Arabic) | നിബന്ധന (Condition) | ഉദാഹരണം | മോഡൽ സിംബൽ |
 |:---:|---|---|---|---|
-| **1** | ضرورية مطلقة | സത്ത ഉള്ളിടത്തോളം അനിവാര്യം | എല്ലാ മനുഷ്യരും അനിവാര്യമായും ജീവിയാണ് | $\Box \forall x (S(x) \rightarrow P(x))$ |
+| **1** | ضَرُورِيَّةٌ مُطْلَقَةٌ | സത്ത ഉള്ളിടത്തോളം അനിവാര്യം | എല്ലാ മനുഷ്യരും അനിവാര്യമായും ജീവിയാണ് | $\Box \forall x (S(x) \rightarrow P(x))$ |
 | **2** | مشروطة عامة | വിശേഷണം ഉള്ളിടത്തോളം അനിവാര്യം | എഴുതുമ്പോൾ വിരൽ ചലിക്കുന്നത് അനിവാര്യം | $\Box_W (S \rightarrow P)$ |
 | **3** | وقتية مطلقة | നിശ്ചിത സമയത്ത് അനിവാര്യം | ഗ്രഹണ സമയത്ത് ചന്ദ്രന് ഗ്രഹണമുണ്ടാകൽ | $\Box_{t_0} (S \rightarrow P)$ |
 | **4** | منتشرة مطلقة | ഏതെങ്കിലും സമയത്ത് അനിവാര്യം | ഏതെങ്കിലും സമയത്ത് മനുഷ്യൻ ശ്വാസമെടുക്കൽ | $\Box_{\exists t} (S \rightarrow P)$ |
-| **5** | دائمة مطلقة | സത്ത ഉള്ളിടത്തോളം സദാ നിലനിൽക്കുന്നത് | ആകാശഗോളങ്ങൾ സദാ ചലിക്കുന്നത് | $\text{Always } (S \rightarrow P)$ |
+| **5** | دَائِمَةٌ مُطْلَقَةٌ | സത്ത ഉള്ളിടത്തോളം സദാ നിലനിൽക്കുന്നത് | ആകാശഗോളങ്ങൾ സദാ ചലിക്കുന്നത് | $\text{Always } (S \rightarrow P)$ |
 | **6** | عرفية عامة | വിശേഷണം ഉള്ളിടത്തോളം സദാ നിലനിൽക്കുന്നത് | എഴുത്തുകാരന്റെ വിരലുകൾ സദാ ചലിക്കുന്നത് | $\text{Always}_W (S \rightarrow P)$ |
 | **7** | مطلقة عامة | പ്രായോഗികമായി ഒരുകാലത്ത് ഉണ്ടായത് | മനുഷ്യൻ പ്രായോഗികമായി ചിരിക്കുന്നവനാണ് | $\text{Actually } (S \rightarrow P)$ |
 | **8** | ممكنة عامة | എതിർവശം അസാധ്യമല്ല എന്ന് മാത്രം | മനുഷ്യൻ എഴുതാൻ സാധ്യതയുള്ളവനാണ് | $\Diamond (S \rightarrow P)$ |
@@ -168,4 +168,4 @@ flowchart TD
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 10. القضية المعدولة والمحصلة](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/10-al-qadiyyah-al-ma-dulah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 12. القضايا الموجهة المركبة ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/12-al-qadaya-al-muwajjahah-al-murakkabah.md)
+[⏮️ മുൻ അധ്യായം: 10. الْقَضِيَّةُ الْمَعْدُولَةُ وَالْمُحَصَّلَةُ](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/10-al-qadiyyah-al-ma-dulah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 12. القَضَايَا المُوَجَّهَةُ المُرَكَّبَةُ ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/12-al-qadaya-al-muwajjahah-al-murakkabah.md)

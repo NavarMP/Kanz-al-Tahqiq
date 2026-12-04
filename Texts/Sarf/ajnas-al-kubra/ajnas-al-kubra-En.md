@@ -1,4 +1,4 @@
-# Kitāb al-Ajnās al-Kubrā (كتاب الأجناس الكبرى)
+# Kitāb al-Ajnās al-Kubrā (كِتَابُ الْأَجْنَاسِ الْكُبْرَى)
 ### *An Academic Translation & Structural Grammatical Commentary*
 *Author: al-Shaykh Dādā ʿAlī ibn al-Shaykh Qāsim (d. 1127 AH / 1715 CE)*  
 *Discipline: ʿIlm al-Ṣarf (Arabic Morphology) · Kanz al-Taḥqīq Library*

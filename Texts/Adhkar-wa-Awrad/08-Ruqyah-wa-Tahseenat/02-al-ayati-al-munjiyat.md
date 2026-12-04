@@ -51,7 +51,7 @@
   <tr>
     <td style="text-align: center;"><b>٠٥</b></td>
     <td><b>الآيَةُ الخَامِسَةُ</b></td>
-    <td>سورة العنكبوت: 60</td>
+    <td>سُورَةُ العَنْكَبُوت: 60</td>
     <td style="text-align: center;">الرزق والسمع والعلم</td>
     <td style="text-align: center;"><a href="#dhikr-05">📖 اذهب</a></td>
   </tr>

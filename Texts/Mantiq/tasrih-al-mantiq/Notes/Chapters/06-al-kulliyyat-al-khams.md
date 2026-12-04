@@ -2,7 +2,7 @@
 ## അഞ്ച് കുല്ലിയ്യാത്തുകൾ — The Porphyrian Tree: The Five Universals (Predicables)
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 05. أنواع المفرد باعتبار المعنى](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/05-anwa-al-mufrad-kulli-wa-juz-i.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 07. النسب الأربع بين الكليات ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/07-al-nisab-al-arba.md)
+[⏮️ മുൻ അധ്യായം: 05. أَنْوَاعُ الْمُفْرَدِ بِاعْتِبَارِ الْمَعْنَى](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/05-anwa-al-mufrad-kulli-wa-juz-i.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 07. النِّسَبُ الْأَرْبَعُ بَيْنَ الْكُلِّيَّاتِ ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/07-al-nisab-al-arba.md)
 
 ---
 
@@ -164,4 +164,4 @@ flowchart TD
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 05. أنواع المفرد باعتبار المعنى](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/05-anwa-al-mufrad-kulli-wa-juz-i.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 07. النسب الأربع بين الكليات ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/07-al-nisab-al-arba.md)
+[⏮️ മുൻ അധ്യായം: 05. أَنْوَاعُ الْمُفْرَدِ بِاعْتِبَارِ الْمَعْنَى](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/05-anwa-al-mufrad-kulli-wa-juz-i.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 07. النِّسَبُ الْأَرْبَعُ بَيْنَ الْكُلِّيَّاتِ ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/07-al-nisab-al-arba.md)

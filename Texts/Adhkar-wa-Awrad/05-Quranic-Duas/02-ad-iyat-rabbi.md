@@ -45,21 +45,21 @@
     <td style="text-align: center;"><b>٠٤</b></td>
     <td><b>أَيُّوبُ عَلَيْهِ السَّلَامُ</b></td>
     <td><a href="#dhikr-04">﴿أَنِّي مَسَّنِيَ الضُّرُّ﴾</a></td>
-    <td style="text-align: center;">سورة الأنبياء: 83</td>
+    <td style="text-align: center;">سُورَةُ الأَنْبِيَاء: 83</td>
     <td style="text-align: center;"><a href="#dhikr-04">📖 اذهب</a></td>
   </tr>
   <tr>
     <td style="text-align: center;"><b>٠٥</b></td>
     <td><b>يُونُسُ (ذُو النُّونِ) عَلَيْهِ السَّلَامُ</b></td>
     <td><a href="#dhikr-05">﴿لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ﴾</a></td>
-    <td style="text-align: center;">سورة الأنبياء: 87</td>
+    <td style="text-align: center;">سُورَةُ الأَنْبِيَاء: 87</td>
     <td style="text-align: center;"><a href="#dhikr-05">📖 اذهب</a></td>
   </tr>
   <tr>
     <td style="text-align: center;"><b>٠٦</b></td>
     <td><b>زَكَرِيَّا عَلَيْهِ السَّلَامُ</b></td>
     <td><a href="#dhikr-06">﴿رَبِّ لَا تَذَرْنِي فَرْدًا﴾</a></td>
-    <td style="text-align: center;">سورة الأنبياء: 89</td>
+    <td style="text-align: center;">سُورَةُ الأَنْبِيَاء: 89</td>
     <td style="text-align: center;"><a href="#dhikr-06">📖 اذهب</a></td>
   </tr>
 </tbody>
