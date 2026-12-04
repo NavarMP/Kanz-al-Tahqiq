@@ -23,7 +23,7 @@
 <tbody>
   <tr>
     <td style="text-align: center;"><b>٠١</b></td>
-    <td><a href="01-ad-iyat-rabbana.md"><b>أدعية «رَبَّنَا» القرآنية الجامعة</b></a></td>
+    <td><a href="01-ad-iyat-rabbana.md"><b>أَدْعِيَةُ «رَبَّنَا» القُرْآنِيَّةُ الجَامِعَةُ</b></a></td>
     <td>تضرعات الربوبية الأربعون، صلاح الدارين، الثبات، والمغفرة</td>
     <td style="text-align: center;">٦ مواضع رئيسية</td>
     <td style="text-align: center;"><a href="01-ad-iyat-rabbana.md">📖 مطالعة</a></td>

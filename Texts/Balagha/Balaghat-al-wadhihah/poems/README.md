@@ -19,7 +19,7 @@
 ### ٢. شواهد علم البيان (01-bayan)
 - 🌟 [التشبيه وأركانه وأقسامه (184 بيتاً)](01-bayan/01-tashbih.md)
 - 🔍 [الحقيقة والمجاز اللغوي](01-bayan/02-majaz-lughawi.md)
-- 💎 [الاستعارة التصريحية والمكنية](01-bayan/03-istiara-tasrihiyya-makniyya.md)
+- 💎 [الِاسْتِعَارَةُ التَّصْرِيحِيَّةُ وَالْمَكْنِيَّةُ](01-bayan/03-istiara-tasrihiyya-makniyya.md)
 - 📜 [الِاسْتِعَارَةَ الْأَصْلِيَّةَ وَالتَّبَعِيَّةَ](01-bayan/04-istiara-asliyya-tabiiyya.md)
 - 🌿 [الاستعارة المرشحة والمجردة والمطلقة](01-bayan/05-istiara-murashshaha-mujarrada.md)
 - 🏛️ [الاستعارة التمثيلية والأمثال](01-bayan/06-istiara-tamthiliyya.md)
@@ -31,7 +31,7 @@
 - 📜 [تَقْسِيمُ الْكَلَامِ إِلَى خَبَرٍ وَإِنْشَاءٍ](02-maani/01-khabar-wa-insha.md)
 - 🎯 [أغراض إلقاء الخبر](02-maani/02-aghrad-al-khabar.md)
 - ⚖️ [أضرب الخبر (ابتدائي، طلبي، إنكاري)](02-maani/03-adrub-al-khabar.md)
-- 🔄 [خروج الخبر عن مقتضى الظاهر](02-maani/04-khuruj-al-khabar.md)
+- 🔄 [خُرُوجُ الْخَبَرِ عَنْ مُقْتَضَى الظَّاهِرِ](02-maani/04-khuruj-al-khabar.md)
 - 📢 [الْإِنْشَاءُ الطَّلَبِيُّ: الْأَمْرُ، النَّهْيُ، الِاسْتِفْهَامُ، التَّمَنِّي، النِّدَاءُ](02-maani/05-al-insha-al-talabi.md)
 - 🔒 [القصر وطرقه وأقسامه](02-maani/06-al-qasr.md)
 - 🔗 [الفصل والوصل ومواضعهما](02-maani/07-al-fasl-wa-al-wasl.md)
@@ -56,7 +56,7 @@
 
 ## 🔗 الروابط المرتبطة بمكتبة البلاغة
 - 📖 [النص الكامل المحقق لكتاب «البلاغة الواضحة»](../balagha-al-wadhihah.md)
-- 📜 [كتاب قواعد البلاغة](../qawaid-al-balagha/qawaid-al-balagha.md)
-- 🌸 [روضة الفرائد وزهرة الفوائد](../../favorite/README.md)
+- 📜 [كِتَابُ قَوَاعِدِ الْبَلَاغَةِ](../qawaid-al-balagha/qawaid-al-balagha.md)
+- 🌸 [رَوْضَةُ الفَرَائِدِ وَزَهْرَةُ الفَوَائِدِ](../../favorite/README.md)
 
 </div>

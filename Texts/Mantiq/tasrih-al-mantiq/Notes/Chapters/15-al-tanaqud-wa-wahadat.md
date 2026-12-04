@@ -2,7 +2,7 @@
 ## വൈരുദ്ധ്യവും എട്ട് ഏകതകളും — Contradiction, The Square of Opposition & The Eight Unities
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 14. الشرطية المخصوصة والمحصورة](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/14-al-shartiyyah-al-mahsurah-wal-aswar.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 16. العكس المستوي وأحكامه ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/16-al-aks-al-mustawi.md)
+[⏮️ മുൻ അധ്യായം: 14. الشرطية المخصوصة والمحصورة](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/14-al-shartiyyah-al-mahsurah-wal-aswar.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 16. العَكْسُ المُسْتَوِي وَأَحْكَامُهُ ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/16-al-aks-al-mustawi.md)
 
 ---
 
@@ -159,4 +159,4 @@ flowchart TD
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 14. الشرطية المخصوصة والمحصورة](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/14-al-shartiyyah-al-mahsurah-wal-aswar.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 16. العكس المستوي وأحكامه ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/16-al-aks-al-mustawi.md)
+[⏮️ മുൻ അധ്യായം: 14. الشرطية المخصوصة والمحصورة](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/14-al-shartiyyah-al-mahsurah-wal-aswar.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 16. العَكْسُ المُسْتَوِي وَأَحْكَامُهُ ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/16-al-aks-al-mustawi.md)

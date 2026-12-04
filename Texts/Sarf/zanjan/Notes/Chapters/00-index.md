@@ -44,7 +44,7 @@ flowchart TD
 ## 3. അധ്യായങ്ങളുടെ പൂർണ്ണ പട്ടിക (Complete Chapter Navigator)
 
 ### ഭാഗം 1: പ്രാരംഭ തത്വങ്ങളും അടിസ്ഥാന വിഭജനങ്ങളും (Foundations & Classifications)
-- [**01. المبادئ العشرة ونشأة علم الصرف** (സ്വറഫ് ശാസ്ത്രത്തിന്റെ 10 പ്രമാണങ്ങളും ഉത്ഭവചരിത്രവും / Epistemology & 10 Canonical Principles)](file:///Users/apple/Desktop/docs/Kanz-al-Tahqiq/Kanz-al-Tahqiq-pub/Texts/Sarf/zanjan/Notes/Chapters/01-muqaddimah-wa-mabadi.md)
+- [**01. المَبَادِئُ العَشَرَةُ وَنَشْأَةُ عِلْمِ الصَّرْفِ** (സ്വറഫ് ശാസ്ത്രത്തിന്റെ 10 പ്രമാണങ്ങളും ഉത്ഭവചരിത്രവും / Epistemology & 10 Canonical Principles)](file:///Users/apple/Desktop/docs/Kanz-al-Tahqiq/Kanz-al-Tahqiq-pub/Texts/Sarf/zanjan/Notes/Chapters/01-muqaddimah-wa-mabadi.md)
 - [**02. خطبة المتن وحقيقة التصريف** (മത്‌നിന്റെ ആമുഖവും തസ്‌രീഫിന്റെ നിർവചനവും / Prologue & Definition of Tasrif)](file:///Users/apple/Desktop/docs/Kanz-al-Tahqiq/Kanz-al-Tahqiq-pub/Texts/Sarf/zanjan/Notes/Chapters/02-khutbah-wa-haqiqat-tasrif.md)
 - [**03. أبواب الثلاثي المجرد الستة** (മുജർറദായ മൂന്നക്ഷര ക്രിയകളുടെ 6 ബാബുകൾ / The 6 Doors of Bare Triliterals)](file:///Users/apple/Desktop/docs/Kanz-al-Tahqiq/Kanz-al-Tahqiq-pub/Texts/Sarf/zanjan/Notes/Chapters/03-abwab-al-thulathi-al-mujarrad.md)
 - [**04. الثلاثي المزيد فيه ودلالات الزيادة** (മസീദായ മൂന്നക്ഷര ക്രിയകളും അധികാക്ഷരങ്ങളുടെ അർത്ഥങ്ങളും / Augmented Triliterals)](file:///Users/apple/Desktop/docs/Kanz-al-Tahqiq/Kanz-al-Tahqiq-pub/Texts/Sarf/zanjan/Notes/Chapters/04-al-thulathi-al-mazid-fih.md)

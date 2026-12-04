@@ -15,7 +15,7 @@
   <tr>
     <th style="text-align: center;">م</th>
     <th style="text-align: right;">الموضع والزيارة</th>
-    <th style="text-align: right;">المصدر والتخريج</th>
+    <th style="text-align: right;">المَصْدَرُ وَالتَّخْرِيجُ</th>
     <th style="text-align: center;">المقصد والغاية</th>
     <th style="text-align: center;">الانتقال السريع</th>
   </tr>

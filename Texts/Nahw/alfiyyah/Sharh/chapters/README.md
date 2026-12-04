@@ -13,7 +13,7 @@
 
 ### جدول الفصول المفرقة والروابط المتناظرة
 
-| م | الباب النحوي | English Title | نطاق الأبيات | عدد الأبيات | مطالعة الشرح | المتن المقابل |
+| م | الباب النحوي | English Title | نِطَاقُ الْأَبْيَاتِ | عَدَدُ الْأَبْيَاتِ | مُطَالَعَةُ الشَّرْحِ | المتن المقابل |
 | :-: | :--- | :--- | :-: | :-: | :---: | :---: |
 | **00** | [مقدمات الكتاب وتراجم الشارحين](00-muqaddimat-al-kitab-wa-al-tarajim.md) | Preliminaries & Biographies | مقدمات | — | [📖 الشرح](00-muqaddimat-al-kitab-wa-al-tarajim.md) | — |
 | **01** | [مُقَدِّمَةُ النَّاظِمِ](01-muqaddimat-al-nazim.md) | Author's Introduction | [1 – 7] | 7 | [📖 الشرح](01-muqaddimat-al-nazim.md) | [📜 المتن](../../chapters/01-muqaddimat-al-nazim.md) |
@@ -37,7 +37,7 @@
 | **19** | [اشْتِغَالُ العَامِلِ عَنِ المَعْمُولِ](19-ishtighal-al-amil.md) | Preoccupation of the Governor (Ishtighal) | [255 – 266] | 12 | [📖 الشرح](19-ishtighal-al-amil.md) | [📜 المتن](../../chapters/19-ishtighal-al-amil.md) |
 | **20** | [تَعَدِّي الفِعْلِ وَلُزُومُهُ](20-taaddi-al-fil-wa-luzumuh.md) | Transitivity and Intransitivity of Verbs | [267 – 277] | 11 | [📖 الشرح](20-taaddi-al-fil-wa-luzumuh.md) | [📜 المتن](../../chapters/20-taaddi-al-fil-wa-luzumuh.md) |
 | **21** | [التَّنَازُعُ فِي العَمَلِ](21-al-tanazu-fi-al-amal.md) | Contestation of Government (Tanazu') | [278 – 285] | 8 | [📖 الشرح](21-al-tanazu-fi-al-amal.md) | [📜 المتن](../../chapters/21-al-tanazu-fi-al-amal.md) |
-| **22** | [المصادر والمراجع والإحالات](22-al-masadir-wa-al-maraji.md) | Bibliography & Citations | مراجع | — | [📖 الفهرس](22-al-masadir-wa-al-maraji.md) | — |
+| **22** | [الْمَصَادِرُ وَالْمَرَاجِعُ وَالْإِحَالَاتُ](22-al-masadir-wa-al-maraji.md) | Bibliography & Citations | مراجع | — | [📖 الفهرس](22-al-masadir-wa-al-maraji.md) | — |
 
 ---
 

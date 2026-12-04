@@ -2,7 +2,7 @@
 ## അറിവ്: തസവ്വുറും തസ്ദീഖും — Epistemology of Cognition: Conception & Assent
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 01. خطبة الكتاب](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/01-muqaddimah-wa-khutbah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 03. أنواع الدلالات الست ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/03-anwa-al-dalalat.md)
+[⏮️ മുൻ അധ്യായം: 01. خُطْبَةُ الْكِتَابِ](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/01-muqaddimah-wa-khutbah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 03. أنواع الدلالات الست ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/03-anwa-al-dalalat.md)
 
 ---
 
@@ -66,7 +66,7 @@ By this criterion, cognitive divisions are fourfold:
 
 | അറബിക് പദം (Arabic) | ലിപ്യന്തരണം (Transliteration) | മലയാള അർത്ഥം (Malayalam Equivalent) | English Logic Term | സാങ്കേതിക വിവരണം (Scholastic Definition) |
 |---|---|---|---|---|
-| **العِلْم** | *al-ʿIlm* | അറിവ് / ജ്ഞാനം | Cognition / Knowledge | ബുദ്ധിയിൽ പ്രതിഫലിക്കുന്ന വസ്തുവിന്റെ അമൂർത്തമായ ചിത്രം (الصورة الحاصلة عند العقل). |
+| **العِلْم** | *al-ʿIlm* | അറിവ് / ജ്ഞാനം | Cognition / Knowledge | ബുദ്ധിയിൽ പ്രതിഫലിക്കുന്ന വസ്തുവിന്റെ അമൂർത്തമായ ചിത്രം (الصُّورَةِ الْحَاصِلَةِ عِنْدَ الْعَقْلِ). |
 | **التَّصَوُّر** | *al-Taṣawwur* | തസവ്വുർ / ധാരണ | Conception / Simple Apprehension | ഒരു വസ്തുവിൻമേൽ എന്തെങ്കിലും ഉണ്ടെന്നോ ഇല്ലെന്നോ വിധിക്കാതെ അതിനെ മാത്രം മനസ്സിലാക്കൽ. |
 | **التَّصْدِيق** | *al-Taṣdīq* | തസ്ദീഖ് / സ്ഥിരീകരണം | Assent / Propositional Judgment | വിഷയവും വിധിയും തമ്മിലുള്ള ഖബരിയ്യ ബന്ധത്തെ യാഥാർത്ഥ്യമെന്നോ അല്ലെന്നോ അംഗീകരിക്കൽ. |
 | **المَحْكُومُ عَلَيْهِ** | *al-Maḥkūm ʿalayhi* | മൗദൂഅ് / വിഷയം | Subject term | വിധി കൽപ്പിക്കപ്പെടുന്ന പ്രധാന പദം (ഉദാ: സൈദ്). |
@@ -149,4 +149,4 @@ flowchart TD
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 01. خطبة الكتاب](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/01-muqaddimah-wa-khutbah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 03. أنواع الدلالات الست ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/03-anwa-al-dalalat.md)
+[⏮️ മുൻ അധ്യായം: 01. خُطْبَةُ الْكِتَابِ](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/01-muqaddimah-wa-khutbah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 03. أنواع الدلالات الست ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/03-anwa-al-dalalat.md)

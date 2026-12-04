@@ -15,7 +15,7 @@
   <tr>
     <th style="text-align: center;">م</th>
     <th style="text-align: right;">الورد والشعيرة</th>
-    <th style="text-align: right;">المصدر والتخريج</th>
+    <th style="text-align: right;">المَصْدَرُ وَالتَّخْرِيجُ</th>
     <th style="text-align: center;">المقصد</th>
     <th style="text-align: center;">الانتقال السريع</th>
   </tr>

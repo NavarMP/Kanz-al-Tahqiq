@@ -2,7 +2,7 @@
 ## സംയുക്ത മോഡൽ വിധിവാക്യങ്ങൾ — Modal Logic II: The Seven Compound Modal Propositions
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 11. القضايا الموجهة البسيطة](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/11-al-qadaya-al-muwajjahah-al-basitah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 13. القضايا الشرطية ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/13-al-qadaya-al-shartiyyah.md)
+[⏮️ മുൻ അധ്യായം: 11. القَضَايَا المُوَجَّهَةُ البَسِيطَةُ](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/11-al-qadaya-al-muwajjahah-al-basitah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 13. القضايا الشرطية ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/13-al-qadaya-al-shartiyyah.md)
 
 ---
 
@@ -142,4 +142,4 @@ flowchart TD
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 11. القضايا الموجهة البسيطة](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/11-al-qadaya-al-muwajjahah-al-basitah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 13. القضايا الشرطية ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/13-al-qadaya-al-shartiyyah.md)
+[⏮️ മുൻ അധ്യായം: 11. القَضَايَا المُوَجَّهَةُ البَسِيطَةُ](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/11-al-qadaya-al-muwajjahah-al-basitah.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 13. القضايا الشرطية ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/13-al-qadaya-al-shartiyyah.md)

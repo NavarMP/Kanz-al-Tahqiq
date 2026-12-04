@@ -2,7 +2,7 @@
 ## സംയുക്തവും ഏകവുമായ പ്രയോഗങ്ങൾ — Composite Expressions & Simple Terms
 
 <!-- Top Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 03. أنواع الدلالات الست](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/03-anwa-al-dalalat.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 05. أنواع المفرد باعتبار المعنى ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/05-anwa-al-mufrad-kulli-wa-juz-i.md)
+[⏮️ മുൻ അധ്യായം: 03. أنواع الدلالات الست](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/03-anwa-al-dalalat.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 05. أَنْوَاعُ الْمُفْرَدِ بِاعْتِبَارِ الْمَعْنَى ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/05-anwa-al-mufrad-kulli-wa-juz-i.md)
 
 ---
 
@@ -148,4 +148,4 @@ flowchart TD
 ---
 
 <!-- Bottom Navigation Bar -->
-[⏮️ മുൻ അധ്യായം: 03. أنواع الدلالات الست](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/03-anwa-al-dalalat.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 05. أنواع المفرد باعتبار المعنى ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/05-anwa-al-mufrad-kulli-wa-juz-i.md)
+[⏮️ മുൻ അധ്യായം: 03. أنواع الدلالات الست](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/03-anwa-al-dalalat.md) | [📑 സൂചിക / Master Index](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/00-index.md) | [അടുത്ത അധ്യായം: 05. أَنْوَاعُ الْمُفْرَدِ بِاعْتِبَارِ الْمَعْنَى ⏭️](file:///Users/apple/Desktop/docs:books/Kanz-al-Tahqiq/Texts/Mantiq/tasrih-al-mantiq/Notes/Chapters/05-anwa-al-mufrad-kulli-wa-juz-i.md)

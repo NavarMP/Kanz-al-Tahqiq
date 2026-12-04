@@ -70,7 +70,7 @@
   </tr>
   <tr>
     <td style="text-align: center;"><b>٠٧</b></td>
-    <td><a href="07-Seasonal-Awrad/README.md"><b>أوراد المناسبات والشهور الفاضلة</b></a></td>
+    <td><a href="07-Seasonal-Awrad/README.md"><b>أَوْرَادُ المُنَاسَبَاتِ وَالشُّهُورِ الفَاضِلَةِ</b></a></td>
     <td>الجمعة، رمضان وليلة القدر، عشر ذي الحجة وعرفة، ودعاء ختم القرآن</td>
     <td style="text-align: center;"><a href="07-Seasonal-Awrad/README.md">📖 مطالعة</a></td>
   </tr>
@@ -114,9 +114,9 @@
 
 ---
 
-## 🔗 الارتباط بالمكتبة الكبرى
-- 📚 [العودة إلى فهرس النصوص العام (Texts/README.md)](../README.md)
-- 🌸 [روضة الفرائد وزهرة الفوائد (Texts/favorite/README.md)](../favorite/README.md)
+## 🔗 الِارْتِبَاطُ بِالمَكْتَبَةِ الكُبْرَى
+- 📚 [العَوْدَةُ إِلَى فِهْرِسِ النُّصُوصِ العَامِّ (Texts/README.md)](../README.md)
+- 🌸 [رَوْضَةُ الفَرَائِدِ وَزَهْرَةُ الفَوَائِدِ (Texts/favorite/README.md)](../favorite/README.md)
 - 📖 [المصحف الشريف كاملاً (Texts/quran/Quran-Complete.md)](../quran/Quran-Complete.md)
 
 </div>

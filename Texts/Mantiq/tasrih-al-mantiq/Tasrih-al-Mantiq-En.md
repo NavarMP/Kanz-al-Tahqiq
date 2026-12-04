@@ -4,19 +4,19 @@ In the name of God, the Most Compassionate, the Most Merciful.
 
 Praise belongs to God, who endowed humankind with articulate speech and fashioned it in a comely form. May blessings and peace be upon the best of those whom He sent with the Book distinguished by eloquent expression, and upon his family and companions, the finest family and companions.
 
-## Assent and Conception (التصديق والتصور)
+## Assent and Conception (التَّصْدِيقُ وَالتَّصَوُّرُ)
 
 Know that knowledge—the image formed in the intellect—if it is assent to a declarative relation, is assent; otherwise, it is conception. A relation is the ascription of one thing to another, whether affirmatively or negatively. Assent therefore requires three conceptions: the conception of the subject, the predicate, and the relation, as in assenting to “Zayd is standing”: one must conceive Zayd, conceive “standing,” and conceive the relation between them.
 
 Each of the two—conception and assent—is either immediate or inferential. The immediate is what does not depend on reflection and thought; the inferential is its opposite. In this respect there are four kinds: immediate conception, such as conceiving heat; inferential conception, such as conceiving the reality of jinn; immediate assent, such as assenting that “the sun is shining”; and inferential assent, such as assenting that “the world came into being.”
 
-## Kinds of Signification (أنواع الدلالات)
+## Kinds of Signification (أَنْوَاعُ الدَّلَالَاتِ)
 
 Signification—whereby knowing one thing entails knowing another—is either verbal or nonverbal. Each of these is conventional if established by the act of a convention-maker, as when “Zayd” signifies the person himself, or the four indicators signify what they indicate; natural if required by nature, as “ah, ah” signifies chest pain, and a rapid pulse signifies fever; or rational if required by reason, as hearing the word “dayz” from behind a wall signifies that someone is speaking, and as a made object signifies the existence of its maker.
 
 The signification relevant here is conventional verbal signification. According to whether a word signifies the whole meaning for which it was assigned, it is correspondence: for example, the word “human” signifies a rational animal. Its signification of part of that meaning—animal alone or rational alone—is inclusion. Its signification of an external concomitant is implication, as when “human” signifies the capacity to write.
 
-## Composite and Simple Expressions (المركب والمفرد)
+## Composite and Simple Expressions (الْمُرَكَّبُ وَالْمُفْرَدُ)
 
 An expression signifies by correspondence when its part is intended to signify part of its meaning, as in “stone-thrower”; it is then composite. It is complete if it can serve as a complete utterance in communication, and incomplete otherwise. A complete utterance, if it can be true or false, is a report and a proposition. If it cannot, it is performative: if it requests an action, it is a command; if it requests that an action be left, it is a prohibition; if it seeks understanding, it is a question; otherwise, it is a wish, hope, exclamation, or call.
 
@@ -24,7 +24,7 @@ An incomplete expression is restrictive if its second part qualifies its first b
 
 A simple expression, if it does not stand independently in meaning, is a particle. If it does stand independently, then if its form signifies a particular time among the three times, it is a verb; otherwise it is a noun. The first is not fit to be either subject or predicate; the second is fit only to be a predicate; and the third is fit to be either.
 
-## Types of Simple Terms by Meaning (أنواع المفرد باعتبار المعنى)
+## Types of Simple Terms by Meaning (أَنْوَاعُ الْمُفْرَدِ بِاعْتِبَارِ الْمَعْنَى)
 
 A single expression with one meaning is either such that conceiving it prevents it from applying truly to many individuals—in which case it is a proper name and a particular, like “Zayd”—or it is not. If the meaning applies equally to all its individuals, it is a univocal universal, as the reality of “human” applies equally to each individual—Zayd, ʿAmr, Bakr, and others. Otherwise it is an analogical universal, such as existence: it applies to the Necessary Existent, exalted is He, in a prior and more primary way than it applies to the possible.
 
@@ -48,7 +48,7 @@ If a universal lies outside the reality of its individuals and is particular to 
 
 Each of these two—property and common accident—is necessary if it cannot be separated from its subject; otherwise it is separable. The necessary property is potential writing with respect to human individuals; the separable property is actual writing. The necessary common accident is potential walking with respect to animal individuals; the separable common accident is actual walking.
 
-## The Four Relations between Universals (النسب الأربع بين الكليات)
+## The Four Relations between Universals (النِّسَبُ الْأَرْبَعُ بَيْنَ الْكُلِّيَّاتِ)
 
 If two universals agree in their whole extension in both directions, they are equal, like “human” and “rational”; their contradictories are also equal, like “nonhuman” and “nonrational.” If they agree in their whole extension in only one direction, they stand in absolute generality and specificity, like “animal” and “human”; their contradictories are related in the reverse way, like “non-animal” and “nonhuman.”
 
@@ -60,7 +60,7 @@ Between the contradictories of terms related by generality and specificity in on
 
 A definition of a thing is what, when conceived, gives conception of that thing. It has four kinds. First, the complete definition: a composition of the proximate genus and proximate differentia, as “rational animal” in defining human. Second, the deficient definition: a composition of the remote genus and proximate differentia, as “rational body,” or the proximate differentia alone, as “rational.” Third, the complete description: a composition of the proximate genus and property, as “laughing animal.” Fourth, the deficient description: a composition of the remote genus and property, as “laughing body,” or the property alone, as “laughing.”
 
-## Categorical and Conditional Propositions (القضية الحملية والشرطية)
+## Categorical and Conditional Propositions (الْقَضِيَّةُ الْحَمْلِيَّةُ وَالشَّرْطِيَّةُ)
 
 In the domain of assent, a proposition is an utterance that, by its meaning, admits of truth or falsehood; or an utterance whose speaker may properly be called truthful or false. If its judgment affirms that the predicate belongs to the subject, or denies that it belongs to it, it is categorical, whether affirmative or negative, as “Zayd is standing” and “Zayd is not standing.” Otherwise it is conditional.
 
@@ -70,15 +70,15 @@ A categorical proposition is singular if its subject is particular, as “Zayd i
 
 In the sciences, the quantified proposition is the one considered. It has four kinds. The universal affirmative has the quantifiers “every” and the all-inclusive “al-”; examples are “Every human is an animal” and “An animal walks.” The particular affirmative has the quantifiers “some” and “one”; examples are “Some animal is human” and “One of the humans came to me.” The universal negative has the quantifiers “nothing,” “not one,” and an indefinite noun under negation; examples are “Nothing among humans is stone,” “Not one of them is inanimate,” and “There is no man in the house.” The particular negative has the forms “not all,” “not some,” and “some are not”; examples are “Not every animal is human,” “Not some of them are human,” and “Some of them are not human.”
 
-## The Negated-Term Proposition (القضية المعدولة)
+## The Negated-Term Proposition (الْقَضِيَّةُ الْمَعْدُولَةُ)
 
 A negation particle such as “not” or “is not” may be made part of a term. If it is part of the subject, the proposition is a negated-subject proposition, as “The nonliving is inanimate.” If it is part of the predicate, it is a negated-predicate proposition, as “Inanimate matter is nonliving.” If it is part of both, it is a double-negated proposition, as “The nonliving is not learned.”
 
-## Modal Propositions (القضايا الموجهة)
+## Modal Propositions (الْقَضَايَا الْمُوَجَّهَةُ)
 
 Know that, in reality, the relation of predicate to subject—whether affirmative or negative—is qualified by some mode, such as necessity, permanence, possibility, impossibility, and other modes. A proposition qualified by these real modes is called modal, and the expression that indicates its mode is called its modality. Such a proposition is either simple, whose reality is solely affirmative or solely negative, or compound, whose reality combines affirmation and negation.
 
-### Simple Modal Propositions (القضايا البسيطة)
+### Simple Modal Propositions (الْقَضَايَا الْبَسِيطَةُ)
 
 There are eight simple modal propositions.
 
@@ -91,7 +91,7 @@ There are eight simple modal propositions.
 7. The general absolute proposition: one in which affirmation or denial holds actually—that is, in one of the three times. Example: “Every human is actually laughing”; “No human is actually laughing.”
 8. The general possible proposition: one in which necessity is denied of the relation on the opposite side. Example: “Every human can write in the general sense of possibility”; “No human can write in the general sense of possibility.”
 
-## Compound Modal Propositions (القضايا المركبة)
+## Compound Modal Propositions (الْقَضَايَا الْمُرَكَّبَةُ)
 
 Compound propositions are made from two propositions, one of which is expressly stated. They differ in affirmation and negation, but agree in universality and particularity, making seven kinds. Since whether the compound is affirmative or negative depends on its first part, two examples are given for each.
 
@@ -103,7 +103,7 @@ Compound propositions are made from two propositions, one of which is expressly 
 6. The existential non-permanent proposition is the general absolute proposition restricted by non-permanence in itself. Example: “Every human actually laughs, but not always”—affirmative; “No human actually laughs, but not always”—negative.
 7. The special possible proposition is one in which necessity in itself is denied for both the agreeing and opposing sides. It is therefore composed of two general possibilities. Example: “Every human can write in the special sense of possibility”; “No human can write in the special sense of possibility.” That is, “Every human can write in the general sense of possibility” and “No human can write in the general sense of possibility” on the affirmative side, and the reverse on the negative side. The difference between the affirmative and negative forms is only verbal.
 
-## Connected and Disconnected Conditional Propositions (القضايا المتصلة والمنفصلة)
+## Connected and Disconnected Conditional Propositions (الْقَضَايَا الْمُتَّصِلَةُ وَالْمُنْفَصِلَةُ)
 
 A chapter on conditional propositions: if the judgment in a conditional proposition is that the consequent necessarily follows from the antecedent, or that it does not, the proposition is a necessary connected conditional. Its affirmative form is “Whenever the sun rises, daylight exists”; its negative form is “It is not at all the case that whenever the sun rises, night exists.”
 
@@ -117,7 +117,7 @@ If the two parts cannot both be false, it is an inclusive disjunction. The affir
 
 Each of these three disjunctive kinds is adversarial if its incompatibility is judged by the nature of the two parts, as the incompatibility of evenness and oddness. If the incompatibility is not due to their natures but to mere coincidence, as the incompatibility between a human’s being black and being a writer, it is coincidental.
 
-## Specified, Quantified, and Unquantified Conditional Propositions (الشرطية المخصوصة والمحـصورة والمهملة)
+## Specified, Quantified, and Unquantified Conditional Propositions (الشَّرْطِيَّةُ الْمَخْصُوصَةُ وَالْمَحْـصُورَةُ وَالْمُهْمَلَةُ)
 
 A conditional proposition is specified if its judgment applies under a particular circumstance, as “If you visit me today, I will honor you,” and “On this day Zayd will either die or recover.”
 

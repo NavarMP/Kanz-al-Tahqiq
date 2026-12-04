@@ -23,14 +23,14 @@
 <tbody>
   <tr>
     <td style="text-align: center;"><b>٠١</b></td>
-    <td><a href="01-al-ruqyah-al-shar-iyyah.md"><b>الرقية الشرعية الكاملة</b></a></td>
+    <td><a href="01-al-ruqyah-al-shar-iyyah.md"><b>الرُّقْيَةُ الشَّرْعِيَّةُ الكَامِلَةُ</b></a></td>
     <td>الفاتحة، آيات الشفاء الست، رقية جبريل، ودعاء كشف البأس</td>
     <td style="text-align: center;">٤ أصول كبرى</td>
     <td style="text-align: center;"><a href="01-al-ruqyah-al-shar-iyyah.md">📖 مطالعة</a></td>
   </tr>
   <tr>
     <td style="text-align: center;"><b>٠٢</b></td>
-    <td><a href="02-al-ayati-al-munjiyat.md"><b>الآيات المنجيات السبع</b></a></td>
+    <td><a href="02-al-ayati-al-munjiyat.md"><b>الآيَاتُ المُنْجِيَاتُ السَّبْعُ</b></a></td>
     <td>آيات الحفظ والتوكل وصرف الضر من سور التنزيل السبع</td>
     <td style="text-align: center;">٧ آيات كريمة</td>
     <td style="text-align: center;"><a href="02-al-ayati-al-munjiyat.md">📖 مطالعة</a></td>

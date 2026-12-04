@@ -23,14 +23,14 @@
 <tbody>
   <tr>
     <td style="text-align: center;"><b>٠١</b></td>
-    <td><a href="01-munajat-al-aimmah.md"><b>مناجاة الأئمة والعارفين</b></a></td>
+    <td><a href="01-munajat-al-aimmah.md"><b>مُنَاجَاةُ الأَئِمَّةِ وَالعَارِفِينَ</b></a></td>
     <td>مناجاة التائبين لزين العابدين، الشافعي عند الاحتضار، وأبو العتاهية</td>
     <td style="text-align: center;">٣ أئمة كبار</td>
     <td style="text-align: center;"><a href="01-munajat-al-aimmah.md">📖 مطالعة</a></td>
   </tr>
   <tr>
     <td style="text-align: center;"><b>٠٢</b></td>
-    <td><a href="02-shawahid-al-tawhid-wa-al-zuhd.md"><b>شواهد التوحيد والزهد (شواهد البيوت)</b></a></td>
+    <td><a href="02-shawahid-al-tawhid-wa-al-zuhd.md"><b>شَوَاهِدُ التَّوْحِيدِ وَالزُّهْدِ (شَوَاهِدُ البُيُوتِ)</b></a></td>
     <td>شواهد بحور الطويل والوافر والبسيط مع روابط الديوان وعالم الأدب</td>
     <td style="text-align: center;">٣ شواهد شعرية</td>
     <td style="text-align: center;"><a href="02-shawahid-al-tawhid-wa-al-zuhd.md">📖 مطالعة</a></td>
